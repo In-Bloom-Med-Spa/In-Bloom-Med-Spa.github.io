@@ -1,0 +1,106 @@
+---
+import site from "../data/site.json";
+import services from "../data/services.json";
+const path = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+const nav = [
+  { label: "Treatments", href: "/treatments", children: [
+      ...services.map((s) => ({ label: s.short, href: `/${s.slug}` })),
+      { label: "All treatments & pricing", href: "/treatments" },
+    ] },
+  { label: "Memberships", href: "/memberships" },
+  { label: "About", href: "/about", children: [
+      { label: "Our story", href: "/about" },
+      { label: "Meet the team", href: "/team" },
+      { label: "Dr. Beloso, Medical Director", href: "/about_dr_beloso" },
+    ] },
+  { label: "Institute", href: "/in_bloom_institute" },
+  { label: "Room Rentals", href: "/treatment_room_rentals" },
+  { label: "Gift Cards", href: "/gift_cards" },
+  { label: "Contact", href: "/contact" },
+];
+const isActive = (href) => path === href || (href !== "/" && path.startsWith(href));
+---
+<header class="site-header">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bar">
+    <a href={site.phoneHref}>{site.phone}</a>
+    <span class="hide-sm">{site.address.street}, {site.address.city}, {site.address.state}</span>
+  </div>
+  <div class="wrap nav-wrap">
+    <a href="/" class="brand" aria-label="In Bloom Aesthetics + Med Spa home">
+      <img src="/img/logo-800.png" alt="In Bloom Aesthetics + Med Spa" width="800" height="290" />
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">
+      <span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        {nav.map((item) => (
+          <li class={item.children ? "has-sub" : ""}>
+            <a href={item.href} aria-current={isActive(item.href) ? "page" : undefined}>{item.label}</a>
+            {item.children && (
+              <ul class="sub">
+                {item.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ul>
+      <a class="btn" href={site.links.book} target="_blank" rel="noopener">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar { background: var(--ink); color: #fff; font-family: var(--font-kicker); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; display: flex; justify-content: center; gap: 2rem; padding: .45rem 1rem; }
+  .bar a { color: #fff; text-decoration: none; }
+  .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 0; }
+  .brand img { width: 170px; height: auto; }
+  nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .2rem; align-items: center; }
+  nav a { font-family: var(--font-kicker); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--ink); font-weight: 600; }
+  nav > ul > li > a { padding: .7rem .6rem; display: block; border-bottom: 2px solid transparent; }
+  nav > ul > li > a[aria-current="page"] { border-color: var(--blush); }
+  nav > ul > li > a:hover { color: var(--rose-text); }
+  nav { display: flex; align-items: center; gap: 1rem; }
+  nav a.btn { color: #fff; padding: .85rem 1.3rem; }
+  nav a.btn:hover { color: var(--ink); }
+  .has-sub { position: relative; }
+  .sub { list-style: none; margin: 0; padding: .6rem; position: absolute; top: 100%; left: -.4rem; min-width: 250px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(6px); transition: .18s; }
+  .has-sub:hover .sub, .has-sub:focus-within .sub { opacity: 1; visibility: visible; transform: none; }
+  .sub a { display: block; padding: .55rem .8rem; border-radius: 8px; text-transform: none; letter-spacing: .02em; font-family: var(--font-body); font-weight: 450; font-size: 1rem; }
+  .sub a:hover { background: var(--blush-light); }
+  .menu-btn { display: none; background: none; border: 0; padding: .8rem; cursor: pointer; }
+  .bars, .bars::before, .bars::after { display: block; width: 26px; height: 2px; background: var(--ink); position: relative; transition: .2s; }
+  .bars::before, .bars::after { content: ""; position: absolute; left: 0; }
+  .bars::before { top: -8px; } .bars::after { top: 8px; }
+  .menu-btn[aria-expanded="true"] .bars { background: transparent; }
+  .menu-btn[aria-expanded="true"] .bars::before { top: 0; transform: rotate(45deg); }
+  .menu-btn[aria-expanded="true"] .bars::after { top: 0; transform: rotate(-45deg); }
+
+  @media (max-width: 1080px) {
+    .hide-sm { display: none; }
+    .brand img { width: 140px; }
+    .menu-btn { display: block; }
+    nav { position: fixed; inset: var(--hdr, 110px) 0 0 0; background: #fff; flex-direction: column; align-items: stretch; padding: 1rem 1.5rem 2rem; overflow-y: auto; display: none; }
+    nav.open { display: flex; }
+    nav > ul { flex-direction: column; align-items: stretch; }
+    nav > ul > li > a { padding: 1rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+    .sub { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: .2rem 0 .6rem 1rem; min-width: 0; }
+    .sub a { padding: .45rem 0; }
+    nav .btn { margin-top: 1rem; }
+  }
+</style>
+
+<script>
+  const btn = document.querySelector(".menu-btn");
+  const nav = document.getElementById("site-nav");
+  const header = document.querySelector(".site-header");
+  btn?.addEventListener("click", () => {
+    const open = btn.getAttribute("aria-expanded") === "true";
+    btn.setAttribute("aria-expanded", String(!open));
+    document.documentElement.style.setProperty("--hdr", header.getBoundingClientRect().bottom + "px");
+    nav.classList.toggle("open", !open);
+    document.body.style.overflow = open ? "" : "hidden";
+  });
+</script>

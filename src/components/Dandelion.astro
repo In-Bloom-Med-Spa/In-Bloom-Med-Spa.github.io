@@ -1,0 +1,30 @@
+---
+// Hand-drawn style dandelion with drifting seeds — the In Bloom motif.
+const { class: cls = "", seedsOnly = false } = Astro.props;
+const seeds = [
+  [150, 40, -20], [182, 70, 15], [118, 22, -40], [205, 34, 30], [172, 12, -5], [228, 78, 45], [96, 60, -60]
+];
+const rays = Array.from({ length: 22 }, (_, i) => (i * 360) / 22);
+---
+<svg class={cls} viewBox="0 0 260 260" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true">
+  {!seedsOnly && (
+    <g>
+      <path d="M78 250 C 80 210, 74 180, 70 150" stroke-width="2.2" />
+      <g transform="translate(70 128)">
+        {rays.map((a) => (
+          <g transform={`rotate(${a})`}>
+            <line x1="0" y1="0" x2="0" y2="-30" stroke-width="1" />
+            <path d="M0 -30 l-5 -7 M0 -30 l0 -9 M0 -30 l5 -7" stroke-width=".9" />
+          </g>
+        ))}
+        <circle r="4.5" fill="currentColor" stroke="none" />
+      </g>
+    </g>
+  )}
+  {seeds.map(([x, y, r]) => (
+    <g transform={`translate(${x} ${y}) rotate(${r})`}>
+      <line x1="0" y1="0" x2="0" y2="18" stroke-width="1" />
+      <path d="M0 0 l-6 -6 M0 0 l-2 -8 M0 0 l2 -8 M0 0 l6 -6" stroke-width=".9" />
+    </g>
+  ))}
+</svg>

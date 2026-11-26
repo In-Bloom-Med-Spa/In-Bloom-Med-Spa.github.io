@@ -1,0 +1,68 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Photo from "../components/Photo.astro";
+import CtaBand from "../components/CtaBand.astro";
+import ContactSection from "../components/ContactSection.astro";
+const learn = [
+  ["Advanced treatments", "DiamondGlow, Hydrafacial, microneedling, PRX Derm Perfexion, chemical peels and exosome therapy, learned hands-on and customized for each client."],
+  ["Building your business", "Forming your LLC, business banking, insurance and budgeting, everything you need to run a real practice with confidence."],
+  ["Branding & marketing", "Finding your voice, attracting the right clients and keeping them coming back."],
+  ["Your clientele", "A treatment room one day a week from day one, so you build a client base while you learn."],
+  ["Professional tools", "Access to machines, equipment and backbar supplies that would otherwise cost tens of thousands of dollars."],
+  ["Personal & spiritual growth", "Mentorship for the whole person: professional, financial, personal and spiritual."],
+];
+---
+<Base title="In Bloom Skincare Institute | Esthetician Mentorship" description="The In Bloom Skincare Institute: a premium 12-month, one-on-one mentorship for Florida-licensed estheticians in Fishhawk, Lithia FL. Advanced treatments, business training and your own clientele. $1,000/month.">
+  <section class="section cream">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">In Bloom Skincare Institute</span>
+        <h1>Master your craft. Build your business. Bloom.</h1>
+        <Swoosh />
+        <p class="lead">A 12-month, one-on-one mentorship for licensed estheticians who are ready for more than a job.</p>
+        <p>The approach is simple: <em>you watch me, I watch you, then you build your own clientele.</em> Jess doesn't believe in gatekeeping. She believes in building people up and sending them out. You'll leave with advanced skills, your own established business, a real client base and the option to keep renting space at In Bloom.</p>
+        <div class="btn-row"><a class="btn" href="#contact">Apply Today</a><a class="btn ghost" href="tel:+18139900063">Talk with Jess</a></div>
+      </div>
+      <Photo src="" alt="Jess mentoring an Institute student during a treatment" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="center narrow" style="margin-bottom:2.5rem"><span class="kicker">The curriculum</span><h2>What you'll learn</h2></div>
+      <div class="grid three">{learn.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
+    </div>
+  </section>
+
+  <section class="section blush">
+    <div class="wrap grid two">
+      <div class="card">
+        <span class="meta">Investment</span>
+        <h2 style="margin-bottom:.2rem">$1,000 <small class="muted" style="font-size:1rem;font-family:var(--font-body)">/ month for 12 months</small></h2>
+        <ul class="checklist" style="margin-top:1rem">
+          <li>Weekly one-on-one training with Jess</li>
+          <li>One day per week of treatment room rental to build your clientele</li>
+          <li>Use of machines and equipment</li>
+          <li>Access to backbar supplies</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="meta">Before you begin</span>
+        <h3>Requirements</h3>
+        <ul class="checklist"><li>A valid Florida Facial Specialist or Full Specialist license</li><li>Professional liability insurance</li></ul>
+        <h3 style="margin-top:1rem">Bring with you</h3>
+        <ul class="checklist"><li>Black scrubs</li><li>10 white top sheets</li><li>5 white gowns</li><li>5 white headbands</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow center">
+      <span class="kicker">How to apply</span>
+      <h2>Your next season starts with a conversation</h2>
+      <p>Fill out the form below and choose "In Bloom Skincare Institute," or book a consultation. Jess will reach out personally to talk about your goals and whether the Institute is the right fit.</p>
+    </div>
+  </section>
+  <ContactSection heading="Apply to the Institute" interest="In Bloom Skincare Institute" />
+</Base>

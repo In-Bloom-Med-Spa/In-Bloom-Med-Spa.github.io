@@ -1,0 +1,175 @@
+/* ==========================================================
+   In Bloom Aesthetics + Med Spa — site styles
+   Brand colors & fonts live in the :root block below.
+   ========================================================== */
+@import "@fontsource/italiana/400.css";
+@import "@fontsource/josefin-sans/400.css";
+@import "@fontsource/josefin-sans/600.css";
+@import "@fontsource-variable/jost";
+
+:root {
+  --ink: #2A2226;          /* warm near-black text */
+  --ink-soft: #5a4d52;
+  --blush: #E8B9B1;        /* brand blush */
+  --blush-light: #F6E3DF;
+  --blush-deep: #B9776D;   /* accents/links (AA on white for large text) */
+  --rose-text: #8E4F46;    /* AA-contrast rose for small text */
+  --cream: #FBF7F4;
+  --white: #ffffff;
+  --line: #eadcd7;
+
+  --font-display: "Italiana", Georgia, serif;
+  --font-kicker: "Josefin Sans", system-ui, sans-serif;
+  --font-body: "Jost Variable", "Jost", system-ui, sans-serif;
+
+  --wrap: 1160px;
+  --radius: 18px;
+  --shadow: 0 10px 30px -12px rgba(42, 34, 38, .18);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--ink); background: var(--white);
+  font-family: var(--font-body); font-size: 1.125rem; line-height: 1.7; font-weight: 380;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--rose-text); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--blush-deep); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.12; margin: 0 0 .5em; letter-spacing: .01em; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: 1.6rem; }
+p { margin: 0 0 1.1em; }
+
+.wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
+.narrow { max-width: 760px; }
+.center { text-align: center; }
+.center .narrow, .narrow.center { margin-inline: auto; }
+
+.kicker {
+  font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: .28em;
+  font-size: .8rem; font-weight: 600; color: var(--rose-text); margin: 0 0 1rem; display: block;
+}
+.swoosh { display: block; width: min(260px, 60%); height: 14px; margin: .2rem 0 1.4rem; color: var(--blush); }
+.center .swoosh { margin-inline: auto; }
+.lead { font-size: 1.25rem; color: var(--ink-soft); }
+
+.section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+.section.cream { background: var(--cream); }
+.section.blush { background: var(--blush-light); }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font-family: var(--font-kicker); font-weight: 600; text-transform: uppercase; letter-spacing: .16em;
+  font-size: .82rem; text-decoration: none; padding: 1rem 1.6rem; border-radius: 999px;
+  border: 1.5px solid var(--ink); background: var(--ink); color: var(--white);
+  transition: background .2s, color .2s, transform .2s; cursor: pointer; line-height: 1.2;
+}
+.btn:hover { background: var(--white); color: var(--ink); transform: translateY(-1px); }
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn.ghost:hover { background: var(--ink); color: var(--white); }
+.btn.blush { background: var(--blush); border-color: var(--blush); color: var(--ink); }
+.btn.blush:hover { background: var(--white); border-color: var(--ink); }
+.btn-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+.center .btn-row { justify-content: center; }
+
+/* Grids & cards */
+.grid { display: grid; gap: 1.5rem; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.split { display: grid; gap: clamp(2rem, 5vw, 4.5rem); grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 900px) { .split { grid-template-columns: 1.05fr .95fr; } .split.flip > :first-child { order: 2; } }
+
+.card {
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 2rem; display: flex; flex-direction: column;
+}
+.card h3 { margin-bottom: .35em; }
+.card .meta { font-family: var(--font-kicker); letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--rose-text); font-weight: 600; }
+.card p { color: var(--ink-soft); }
+.card .more { margin-top: auto; font-family: var(--font-kicker); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; color: var(--ink); text-decoration: none; }
+.card .more::after { content: " →"; }
+a.card { text-decoration: none; color: inherit; transition: box-shadow .25s, transform .25s; }
+a.card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+
+.checklist { list-style: none; padding: 0; margin: 0 0 1rem; }
+.checklist li { padding-left: 1.8rem; position: relative; margin-bottom: .55rem; }
+.checklist li::before {
+  content: ""; position: absolute; left: 0; top: .62em; width: .9rem; height: .9rem; border-radius: 50%;
+  background: var(--blush); box-shadow: inset 0 0 0 3px var(--white), 0 0 0 1px var(--blush);
+}
+.pill-list { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0; }
+.pill-list li { background: var(--blush-light); border-radius: 999px; padding: .3rem .9rem; font-size: .95rem; }
+
+/* Photo slot (shows a soft placeholder until a real photo is added) */
+.photo { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 5; background: var(--blush-light); position: relative; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo.placeholder { display: grid; place-items: center; background: radial-gradient(circle at 30% 20%, #fff 0, var(--blush-light) 55%, var(--blush) 140%); }
+.photo.placeholder svg { width: 55%; color: var(--ink); opacity: .55; }
+
+/* Quick facts strip */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 2rem 0; }
+.facts div { background: var(--white); padding: 1.1rem 1.3rem; }
+.facts dt { font-family: var(--font-kicker); text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; color: var(--rose-text); font-weight: 600; }
+.facts dd { margin: .2rem 0 0; font-size: 1.1rem; }
+
+/* Steps */
+.steps { counter-reset: step; list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.steps li { counter-increment: step; background: var(--white); border-radius: var(--radius); padding: 1.6rem; border: 1px solid var(--line); }
+.steps li::before { content: counter(step, decimal-leading-zero); font-family: var(--font-display); font-size: 2rem; color: var(--blush-deep); display: block; }
+.steps strong { display: block; font-weight: 500; font-size: 1.15rem; margin-bottom: .2rem; }
+.steps p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+
+/* Price list */
+.price-list { list-style: none; padding: 0; margin: 0; }
+.price-list li { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1.5rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.price-list .name { font-weight: 500; font-size: 1.15rem; }
+.price-list .price { font-family: var(--font-display); font-size: 1.5rem; white-space: nowrap; }
+.price-list .desc { grid-column: 1 / -1; color: var(--ink-soft); font-size: 1rem; margin: 0; }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--line); padding: 1.1rem 0; }
+.faq summary { cursor: pointer; font-weight: 500; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--font-display); font-size: 1.6rem; line-height: 1; color: var(--blush-deep); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: .7rem 0 0; color: var(--ink-soft); }
+
+/* Callout band */
+.band { background: var(--blush); padding: clamp(3rem, 7vw, 5rem) 0; position: relative; overflow: hidden; }
+.band .kicker { color: var(--ink); }
+.band .seeds { position: absolute; right: -40px; bottom: -30px; width: 280px; color: var(--ink); opacity: .22; pointer-events: none; }
+
+/* Forms */
+form .field { display: flex; flex-direction: column; gap: .35rem; margin-bottom: 1rem; }
+label { font-family: var(--font-kicker); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+input, select, textarea {
+  font: inherit; font-size: 1rem; color: var(--ink); padding: .85rem 1rem; border: 1px solid #d9c8c3; border-radius: 12px; background: var(--white);
+}
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--blush-deep); border-color: transparent; }
+.form-row { display: grid; gap: 0 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.hp { position: absolute; left: -9999px; }
+
+.map { border: 0; width: 100%; height: 100%; min-height: 320px; border-radius: var(--radius); filter: grayscale(.25) sepia(.08); }
+
+/* Utilities */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 100; border-radius: 8px; }
+.skip:focus { top: 1rem; }
+.muted { color: var(--ink-soft); }
+.note { font-size: .95rem; color: var(--ink-soft); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* Dandelion motif placements (global so they reach the SVG component) */
+.hero-seeds { position: absolute; left: -70px; top: 0; width: 320px; opacity: .1; color: var(--ink); pointer-events: none; }
+.mini { position: absolute; width: 140%; opacity: .15; color: var(--ink); }
+.gc-seeds { position: absolute; right: -20px; top: -30px; width: 160px; opacity: .25; color: var(--ink); }
+.grid.featured { grid-template-columns: 1fr; }
+@media (min-width: 760px) { .grid.featured { grid-template-columns: 1fr 1fr; } }
+
+/* On phones, hide empty photo spots so content comes first */
+@media (max-width: 899px) { .photo.placeholder { display: none; } }

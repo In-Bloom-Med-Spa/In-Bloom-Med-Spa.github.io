@@ -1,0 +1,50 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Photo from "../components/Photo.astro";
+import CtaBand from "../components/CtaBand.astro";
+import ContactSection from "../components/ContactSection.astro";
+---
+<Base title="About Us" description="Meet Jess Waldrop, LMA, founder of In Bloom Aesthetics + Med Spa in Fishhawk Ranch, Lithia FL. 27+ years in the cosmetic industry and a heart for helping people feel at home in their skin.">
+  <section class="section cream">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Our story</span>
+        <h1>A healing room in the heart of Fishhawk</h1>
+        <Swoosh />
+        <p class="lead">In Bloom started with a simple belief: everyone deserves to feel comfortable in their own skin, and nobody should feel intimidated getting there.</p>
+        <p>Think of us as the friend next door who always has the porch light on and the coffee ready. You don't have to dress up, you don't need to know the right terms, and you'll never feel judged here. We keep things simple, honest and real, with clear steps and real results.</p>
+      </div>
+      <Photo src="" alt="Jess Waldrop, LMA, founder of In Bloom Med Spa" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <span class="kicker">Meet the founder</span>
+      <h2>Jess Waldrop, LMA</h2>
+      <Swoosh />
+      <p>Jess has spent more than 27 years in the cosmetic industry. She began as a makeup artist and cosmetic tattoo artist, including years as a bridal makeup artist, before becoming a Licensed Medical Aesthetician in 2019 and opening In Bloom.</p>
+      <p>Today she personally performs DiamondGlow and Hydrafacial Syndeo facials, microneedling, PRX Derm Perfexion, chemical peels, dermaplaning and exosome therapy, using medical-grade lines like ZO Skin Health, SkinCeuticals, SkinMedica, Colorescience, WIQO and PCA Skin.</p>
+      <p>For Jess, In Bloom is more than a business. It's a calling. Faith is at the heart of how she cares for people, and many clients describe the spa as a place of peace. She's walked alongside clients through hard seasons, celebrated their wins and watched them grow in confidence, one visit at a time.</p>
+    </div>
+  </section>
+
+  <section class="section blush">
+    <div class="wrap grid three">
+      <div class="card"><span class="meta">Our philosophy</span><h3>Treated like family</h3><p>Personalized care, honest recommendations and no pressure, ever. We'll walk with you, not ahead of you.</p></div>
+      <div class="card"><span class="meta">Our expertise</span><h3>Results, not just pampering</h3><p>Medical-grade technology and products, chosen to create real, lasting change in your skin, with physician oversight from our medical director.</p></div>
+      <div class="card"><span class="meta">Our mission</span><h3>Grow. Heal. Bloom.</h3><p>We help our clients bloom, and we help women in aesthetics build thriving businesses of their own through our Institute and room rentals.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid two">
+      <a class="card" href="/team"><span class="meta">Under one roof</span><h3>Meet the team</h3><p>Estheticians, nurse practitioners, a PA and specialists, all independent professionals who call In Bloom home.</p><span class="more">Meet everyone</span></a>
+      <a class="card" href="/about_dr_beloso"><span class="meta">Medical oversight</span><h3>Dr. Ismael Beloso, D.O.</h3><p>Board-certified in family medicine and licensed in Florida, Dr. Beloso serves as In Bloom's medical director.</p><span class="more">About Dr. Beloso</span></a>
+    </div>
+  </section>
+
+  <CtaBand />
+  <ContactSection />
+</Base>

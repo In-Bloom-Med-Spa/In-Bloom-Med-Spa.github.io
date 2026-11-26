@@ -1,0 +1,64 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Photo from "../components/Photo.astro";
+import site from "../data/site.json";
+const amenities = ["Private treatment room", "Utilities included: electricity, water, sewer, garbage", "Wi-Fi and high-speed internet", "Sharps container and biomedical waste removal", "Secure facility access", "Client waiting area", "Break room and shared facilities", "Clean, professional spa environment", "Marketing opportunities through In Bloom", "Networking and exposure to our clientele"];
+const who = ["Estheticians & medical aestheticians", "Massage therapists", "Nurse practitioners & PAs", "Injection specialists", "Permanent makeup artists", "Lash & brow specialists", "Other beauty & wellness pros"];
+---
+<Base title="Treatment Room Rentals in Lithia, FL" description="Rent a fully equipped treatment room at In Bloom Med Spa in Fishhawk, Lithia FL. Full-time and part-time options from $433/month with utilities, biomedical waste removal and a supportive professional community.">
+  <section class="section cream">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Treatment Room Rentals</span>
+        <h1>A professional home for your business</h1>
+        <Swoosh />
+        <p class="lead">Grow or launch your independent practice in a beautiful, medical-grade space, surrounded by professionals who want to see you thrive.</p>
+        <p>At In Bloom you're not just renting four walls. You're joining a community. You run your own business on your own terms, with the support, shared clientele and encouragement that make growing so much easier.</p>
+        <p class="price-tag"><span>From $433</span> / month</p>
+        <div class="btn-row">
+          <a class="btn" href={site.links.roomTour} target="_blank" rel="noopener">Schedule a Tour</a>
+          <a class="btn ghost" href={`mailto:${site.roomRentalEmail}`}>Email Us</a>
+        </div>
+      </div>
+      <Photo src="" alt="A treatment room available to rent at In Bloom Med Spa" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid two">
+      <div class="card"><span class="meta">Full-time</span><h3>Your own dedicated room</h3><p>A treatment room that's yours alone, available 24/7.</p></div>
+      <div class="card"><span class="meta">Part-time</span><h3>Start one day a week</h3><p>Rent a room for as little as one day per week, then grow from there. Custom plans are available.</p></div>
+    </div>
+  </section>
+
+  <section class="section blush">
+    <div class="wrap grid two">
+      <div><span class="kicker">What's included</span><h2>Everything you need to focus on clients</h2><ul class="checklist">{amenities.map((a) => <li>{a}</li>)}</ul></div>
+      <div><span class="kicker">Who it's for</span><h2>Beauty & wellness professionals</h2><ul class="checklist">{who.map((a) => <li>{a}</li>)}</ul></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <span class="kicker">The details</span>
+      <h2>Rental terms</h2>
+      <ul class="checklist">
+        <li>Rent is due on the 1st of each month for both full-time and part-time rentals.</li>
+        <li>Renters keep their room and shared spaces clean and professional.</li>
+        <li>Any changes to the space need landlord approval.</li>
+        <li>Early termination requires 60 days' notice and a fee equal to two months' rent.</li>
+        <li>Renters must hold a valid license, carry liability insurance and follow local regulations.</li>
+      </ul>
+      <div class="card" style="margin-top:2rem">
+        <h3>Come take a look</h3>
+        <p>The best way to know if In Bloom feels like home is to see it. Book a tour online, email <a href={`mailto:${site.roomRentalEmail}`}>{site.roomRentalEmail}</a> or call or text <a href={site.phoneHref}>{site.phone}</a>.</p>
+        <div class="btn-row" style="margin-top:.4rem"><a class="btn" href={site.links.roomTour} target="_blank" rel="noopener">Schedule a Tour</a></div>
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  .price-tag { font-size: 1rem; color: var(--ink-soft); }
+  .price-tag span { font-family: var(--font-display); font-size: 2.4rem; color: var(--ink); }
+</style>

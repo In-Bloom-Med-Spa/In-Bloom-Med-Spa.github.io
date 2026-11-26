@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Dandelion from "../components/Dandelion.astro";
+import CtaBand from "../components/CtaBand.astro";
+import team from "../data/team.json";
+const initials = (n) => n.replace(/^B\. /, "B").split(" ").map((w) => w[0]).slice(0, 2).join("");
+---
+<Base title="Meet the Team" description="Meet the skincare and wellness professionals at In Bloom Med Spa in Lithia FL: estheticians, medical aestheticians, nurse practitioners, a PA and specialists under one roof.">
+  <section class="section cream">
+    <div class="wrap narrow center">
+      <span class="kicker">Meet the team</span>
+      <h1>Many talents, one welcoming home</h1>
+      <Swoosh />
+      <p class="lead">In Bloom is home to a community of independent beauty and wellness professionals. Each runs their own business and books their own clients, so use the buttons below to reach the right person directly.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid three">
+      {team.map((p) => (
+        <article class="card person" id={p.id}>
+          {p.photo ? <img class="avatar" src={p.photo} alt={p.name} loading="lazy" /> : <div class="avatar ph" aria-hidden="true"><span>{initials(p.name)}</span><Dandelion seedsOnly class="mini" /></div>}
+          <h2>{p.name}<span class="cred">, {p.credentials}</span></h2>
+          <p class="role">{p.role}{p.business && <> · <strong>{p.business}</strong></>}</p>
+          <ul class="pill-list">{p.services.map((s) => <li>{s}</li>)}</ul>
+          <div class="links">
+            {p.phone && <a href={`tel:+1${p.phone.replace(/\D/g, "")}`}>{p.phone}</a>}
+            {p.website && <a href={p.website} target="_blank" rel="noopener">Website</a>}
+            {p.instagram && <a href={p.instagram} target="_blank" rel="noopener">Instagram</a>}
+          </div>
+          <a class="btn ghost" href={p.bookUrl} target="_blank" rel="noopener">Book with {p.name.split(" ")[p.name.startsWith("B.") ? 1 : 0]}</a>
+        </article>
+      ))}
+    </div>
+  </section>
+  <CtaBand kicker="Join us" title="A professional home for your business" text="Looking for a beautiful, supportive space to grow your own practice? Treatment rooms start at $433/month." primary={{ label: "Explore Room Rentals", href: "/treatment_room_rentals" }} secondary={null} />
+</Base>
+<style>
+  .person { gap: .6rem; scroll-margin-top: 140px; }
+  .person h2 { font-size: 1.8rem; margin: .6rem 0 0; }
+  .cred { font-family: var(--font-body); font-size: 1rem; color: var(--ink-soft); }
+  .role { margin: 0; font-size: 1rem; color: var(--ink-soft); }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+  .ph { background: var(--blush-light); display: grid; place-items: center; position: relative; font-family: var(--font-display); font-size: 2rem; overflow: hidden; }
+  .links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: 1rem; margin: .6rem 0 1rem; }
+  .person .btn { margin-top: auto; align-self: flex-start; }
+  .pill-list li { font-size: .88rem; }
+</style>

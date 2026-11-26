@@ -1,0 +1,42 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Dandelion from "../components/Dandelion.astro";
+import site from "../data/site.json";
+---
+<Base title="Gift Cards" description="Give the gift of healthy, glowing skin. In Bloom Med Spa eGift cards can be used on any service and delivered by text or email. Physical cards available at the spa in Lithia, FL.">
+  <section class="section cream">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Gift Cards</span>
+        <h1>Give the gift of glowing skin</h1>
+        <Swoosh />
+        <p class="lead">For the person who takes care of everyone else, a little time to be cared for.</p>
+        <p>In Bloom gift cards can be used on any of our services, from facials to advanced skincare treatments, and your loved one books whenever it suits them.</p>
+        <div class="btn-row"><a class="btn" href={site.links.giftCards} target="_blank" rel="noopener">Buy an eGift Card</a></div>
+      </div>
+      <div class="giftcard" aria-hidden="true">
+        <img src="/img/logo-800.png" alt="" width="800" height="290" />
+        <Dandelion seedsOnly class="gc-seeds" />
+        <span>Gift Card</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <div class="center narrow" style="margin-bottom:2rem"><span class="kicker">Easy as can be</span><h2>How eGift cards work</h2></div>
+      <ol class="steps">
+        <li><strong>Pick a design</strong><p>Choose the card style you love.</p></li>
+        <li><strong>Choose an amount</strong><p>Any value you like.</p></li>
+        <li><strong>Send it your way</strong><p>Deliver by text or email, with an optional personal message.</p></li>
+        <li><strong>Check out</strong><p>Pay securely through Square, and you're done.</p></li>
+      </ol>
+      <p class="center note" style="margin-top:2rem">Prefer something to wrap? Physical gift cards are available in person at the spa.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .giftcard { aspect-ratio: 1.6; max-width: 460px; width: 100%; margin-inline: auto; border-radius: 22px; background: linear-gradient(135deg, #fff, var(--blush-light) 45%, var(--blush)); box-shadow: var(--shadow); position: relative; display: grid; place-items: center; overflow: hidden; transform: rotate(-3deg); }
+  .giftcard img { width: 64%; }
+  .giftcard span { position: absolute; bottom: 1.2rem; right: 1.5rem; font-family: var(--font-kicker); letter-spacing: .3em; text-transform: uppercase; font-size: .75rem; font-weight: 600; }
+</style>

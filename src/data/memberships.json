@@ -1,0 +1,44 @@
+{
+  "intro": "Great skin is built over time, not in a single visit. Our memberships make your monthly treatment simple and affordable. There are no long contracts and no pressure, and you can share your treatments with the people you love.",
+  "plans": [
+    {
+      "name": "Silver Essentials",
+      "price": "$199",
+      "period": "/month",
+      "highlight": false,
+      "perks": [
+        "1 DiamondGlow Facial every month",
+        "10% off all treatments",
+        "Share treatments with friends & family",
+        "Member-only offers and promotions"
+      ],
+      "joinUrl": "https://checkout.square.site/merchant/VB70F4WFDJXE2/checkout/YLRLGY447YP42SENOVZW7RN7"
+    },
+    {
+      "name": "Gold Plus",
+      "price": "$239",
+      "period": "/month",
+      "highlight": true,
+      "perks": [
+        "1 DiamondGlow or Microneedling every month",
+        "10% off all treatments and products",
+        "Share treatments with friends & family",
+        "Member-only offers and promotions"
+      ],
+      "joinUrl": "https://checkout.square.site/merchant/VB70F4WFDJXE2/checkout/E46M5IET5MJOTIAPJLEIVMRB"
+    },
+    {
+      "name": "Platinum Elite",
+      "price": "$289",
+      "period": "/month",
+      "highlight": false,
+      "perks": [
+        "1 DiamondGlow, Microneedling or Hydrafacial every month",
+        "15% off all treatments and products",
+        "Share treatments with friends & family",
+        "Member-only offers, promotions and more"
+      ],
+      "joinUrl": "https://checkout.square.site/merchant/VB70F4WFDJXE2/checkout/2ZU4NE6PFPPRV2UPPAHZMB7R"
+    }
+  ]
+}

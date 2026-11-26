@@ -1,0 +1,58 @@
+---
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import CtaBand from "../components/CtaBand.astro";
+import site from "../data/site.json";
+import services from "../data/services.json";
+---
+<Base title="Treatments & Pricing" description="Treatment menu and pricing at In Bloom Med Spa in Lithia, FL: Hydrafacial $299, DiamondGlow $250, Dermaplaning $185, microneedling from $325, PRX Derm Perfexion, ZO peels and more.">
+  <section class="section cream">
+    <div class="wrap narrow center">
+      <span class="kicker">Treatments & Pricing</span>
+      <h1>Honest pricing. Real results.</h1>
+      <Swoosh />
+      <p class="lead">Every treatment starts with listening. Here's our full menu with clear prices, so there are no surprises. Not sure what's right for you? A consultation is the perfect first step.</p>
+      <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book a Consultation</a><a class="btn ghost" href="/memberships">Membership Savings</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      {services.map((s) => (
+        <article class="menu-item" id={s.slug}>
+          <div>
+            <span class="kicker">{s.downtime === "None" ? "No downtime" : `Downtime: ${s.downtime}`}</span>
+            <h2><a href={`/${s.slug}`}>{s.name}</a></h2>
+            <p>{s.teaser}</p>
+            <a class="more-link" href={`/${s.slug}`}>Learn more about {s.short} →</a>
+          </div>
+          <div>
+            {s.options ? (
+              <ul class="price-list">
+                {s.options.map((o) => (<li><span class="name">{o.name}</span><span class="price">{o.price}</span></li>))}
+              </ul>
+            ) : (
+              <ul class="price-list"><li><span class="name">{s.name}</span><span class="price">{s.price}</span></li></ul>
+            )}
+            <div class="btn-row">
+              {s.bookUrl && <a class="btn" href={s.bookUrl} target="_blank" rel="noopener">Book {s.short}</a>}
+              {s.buyUrl && <a class="btn ghost" href={s.buyUrl} target="_blank" rel="noopener">Buy Now, Book Later</a>}
+              {!s.bookUrl && !s.buyUrl && <a class="btn" href={site.links.book} target="_blank" rel="noopener">Book a Consultation</a>}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <CtaBand kicker="Save every month" title="Make it a habit with a membership." text="Members get a monthly treatment, 10–15% off everything else and can share with friends and family. No long contracts." primary={{ label: "See Memberships", href: "/memberships" }} />
+</Base>
+<style>
+  .menu-item { display: grid; gap: 1.5rem 4rem; grid-template-columns: 1fr; padding: 2.5rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 140px; }
+  @media (min-width: 900px) { .menu-item { grid-template-columns: 1fr 1fr; } }
+  .menu-item h2 a { color: inherit; text-decoration: none; }
+  .menu-item h2 { font-size: 2.3rem; }
+  .menu-item .price-list li:first-child { padding-top: 0; }
+  .more-link { font-weight: 500; }
+  .menu-item .btn-row { margin-top: 1.2rem; }
+</style>

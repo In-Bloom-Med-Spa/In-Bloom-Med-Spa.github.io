@@ -1,0 +1,100 @@
+---
+// One template for every treatment page. Content comes from src/data/services.json.
+import Base from "../layouts/Base.astro";
+import Swoosh from "../components/Swoosh.astro";
+import Photo from "../components/Photo.astro";
+import CtaBand from "../components/CtaBand.astro";
+import site from "../data/site.json";
+import services from "../data/services.json";
+
+export function getStaticPaths() {
+  return services.map((s) => ({ params: { service: s.slug }, props: { s } }));
+}
+const { s } = Astro.props;
+const others = services.filter((o) => o.slug !== s.slug).slice(0, 3);
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+const bookUrl = s.bookUrl || site.links.book;
+---
+<Base title={`${s.name} in Fishhawk & Lithia, FL`} description={`${s.teaser} ${s.name} at In Bloom Med Spa in Fishhawk Ranch, Lithia FL. ${s.price}.`} schema={faqSchema}>
+  <section class="section cream">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Treatments · {s.short}</span>
+        <h1>{s.name}</h1>
+        <Swoosh />
+        {s.intro.map((p, i) => <p class={i === 0 ? "lead" : ""}>{p}</p>)}
+        <div class="btn-row">
+          <a class="btn" href={bookUrl} target="_blank" rel="noopener">{s.bookUrl ? `Book ${s.short}` : "Book a Consultation"}</a>
+          {s.buyUrl && <a class="btn ghost" href={s.buyUrl} target="_blank" rel="noopener">Buy Now, Book Later</a>}
+        </div>
+      </div>
+      <Photo src={s.image} alt={`${s.name} treatment at In Bloom Med Spa`} eager />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Investment</dt><dd>{s.price}</dd></div>
+        <div><dt>Time</dt><dd>{s.duration}</dd></div>
+        <div><dt>Downtime</dt><dd>{s.downtime}</dd></div>
+        <div><dt>How often</dt><dd>{s.frequency}</dd></div>
+      </dl>
+
+      <div class="grid two" style="margin-top:3rem">
+        <div>
+          <h2>Wonderful for</h2>
+          <ul class="checklist">{s.goodFor.map((g) => <li>{g}</li>)}</ul>
+        </div>
+        <div>
+          {s.options ? (
+            <>
+              <h2>Options & pricing</h2>
+              <ul class="price-list">
+                {s.options.map((o) => (<li><span class="name">{o.name}</span><span class="price">{o.price}</span><p class="desc">{o.text}</p></li>))}
+              </ul>
+            </>
+          ) : (
+            <>
+              <h2>What's included</h2>
+              <ul class="checklist">{s.includes.map((g) => <li>{g}</li>)}</ul>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section blush">
+    <div class="wrap">
+      <span class="kicker">Your visit</span>
+      <h2>What to expect</h2>
+      <ol class="steps">{s.steps.map((st) => <li><strong>{st.title}</strong><p>{st.text}</p></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow faq">
+      <span class="kicker">Questions</span>
+      <h2>{s.short} FAQs</h2>
+      {s.faqs.map((f, i) => <details open={i === 0}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </div>
+  </section>
+
+  <CtaBand title={`Ready to try ${s.short}?`} primary={{ label: s.bookUrl ? `Book ${s.short}` : "Book a Consultation", href: bookUrl }} />
+
+  <section class="section cream">
+    <div class="wrap">
+      <span class="kicker">You might also love</span>
+      <div class="grid three">
+        {others.map((o) => (
+          <a class="card" href={`/${o.slug}`}><span class="meta">{o.price}</span><h3>{o.name}</h3><p>{o.teaser}</p><span class="more">Learn more</span></a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Base>
