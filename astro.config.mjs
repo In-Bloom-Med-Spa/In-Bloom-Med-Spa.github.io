@@ -7,5 +7,5 @@ export default defineConfig({
   // WebStarts URL (/about, /about.html, /hydrafacial, ...) working.
   build: { format: "file" },
   trailingSlash: "never",
-  integrations: [sitemap({ filter: (p) => !p.includes("thank-you") && !p.includes("/index") && !p.includes("home3") })],
+  integrations: [sitemap({ filter: (p) => !p.includes("thank-you") && !p.includes("/index") && !p.includes("home3") && !p.includes("404") })],
 });
