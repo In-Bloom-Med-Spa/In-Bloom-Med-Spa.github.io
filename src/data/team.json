@@ -104,7 +104,7 @@
     "website": "",
     "instagram": "https://www.instagram.com/myadvancedaesthetics/",
     "bookUrl": "https://www.instagram.com/myadvancedaesthetics/",
-    "photo": ""
+    "photo": "/img/team/alisha-banning.webp"
   },
   {
     "id": "b-marie-maniatis",
@@ -120,7 +120,7 @@
     "website": "https://www.atlasaesthetix.com/",
     "instagram": "",
     "bookUrl": "https://www.atlasaesthetix.com/",
-    "photo": ""
+    "photo": "/img/team/b-marie-maniatis.webp"
   },
   {
     "id": "lucilene-mcguckin",
@@ -135,7 +135,7 @@
     "website": "",
     "instagram": "https://www.instagram.com/waxandglowbyluci/",
     "bookUrl": "https://waxandglowbyluci.glossgenius.com/",
-    "photo": ""
+    "photo": "/img/team/lucilene-mcguckin.webp"
   },
   {
     "id": "hope-goehrig",
@@ -151,6 +151,6 @@
     "website": "https://linktr.ee/HopeIntheMirror",
     "instagram": "",
     "bookUrl": "https://linktr.ee/HopeIntheMirror",
-    "photo": ""
+    "photo": "/img/team/hope-goehrig.webp"
   }
 ]

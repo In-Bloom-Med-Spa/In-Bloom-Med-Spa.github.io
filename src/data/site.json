@@ -21,6 +21,7 @@
     "giftCards": "https://app.squareup.com/gift/VB70F4WFDJXE2/order"
   },
   "contactFormEmail": "info@inbloommedspa.com",
+  "web3formsAccessKey": "PASTE_WEB3FORMS_KEY_HERE",
   "contactInterests": [
     "Facials & Skincare",
     "Microneedling / PRX / Exosomes",
