@@ -1,11 +1,8 @@
 ---
-// Full-width banner photo with logo, Book Consultation pill and the blush title box.
-import site from "../data/site.json";
+// Full-width banner photo with the blush title box (from the original site).
 const { img, line1, line2, alt = "" } = Astro.props;
 ---
-<header class="hero">
-  <img class="bg" src={`/img/hero/${img}.webp`} srcset={`/img/hero/${img}-sm.webp 900w, /img/hero/${img}.webp 1920w`} sizes="100vw" alt={alt} fetchpriority="high" />
-  <a href="/" class="logo"><img src="/img/logo-black.webp" alt="In Bloom Aesthetics + Med Spa" width="640" height="224" /></a>
-  <a class="btn book" href={site.links.book} target="_blank" rel="noopener">Book Consultation</a>
+<div class="hero">
+  <img src={`/img/hero/${img}.webp`} srcset={`/img/hero/${img}-sm.webp 900w, /img/hero/${img}.webp 1920w`} sizes="100vw" alt={alt} fetchpriority="high" />
   <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>
-</header>
+</div>

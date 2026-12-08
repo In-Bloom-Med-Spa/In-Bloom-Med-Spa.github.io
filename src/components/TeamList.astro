@@ -1,18 +1,31 @@
 ---
+// Team cards: large photo, name, credentials, role, services as chips, links, booking button.
 import team from "../data/team.json";
+const split = (n) => {
+  const m = n.match(/^(.*?)(?:, | - )(.*)$/);
+  return m ? [m[1], m[2]] : [n, ""];
+};
 ---
-{team.map((m) => (
-  <article class="member" id={m.id}>
-    <img src={`/img/pics/${m.photo}.webp`} alt={m.name} loading="lazy" width="800" height="1200" />
-    <div>
-      {m.ribbon && <img class="ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon: areola tattooing for breast cancer survivors" loading="lazy" />}
-      <h3>{m.name}</h3>
-      <ul>
-        {m.lines.map((l) => <li>{l}</li>)}
-        {m.linkText && <li><a href={m.linkUrl} target="_blank" rel="noopener">{m.linkText}</a></li>}
-        {m.phone && <li><a href={`tel:+1${m.phone.replace(/\D/g, "")}`}>{m.phone}</a></li>}
-      </ul>
-      <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a>
-    </div>
-  </article>
-))}
+<div class="team">
+  {team.map((m) => {
+    const [name, cred] = split(m.name);
+    const chips = m.lines.filter((l) => l.includes(" / ")).flatMap((l) => l.split(" / "));
+    const roles = m.lines.filter((l) => !l.includes(" / "));
+    return (
+      <article class="member" id={m.id}>
+        <div class="photo"><img src={`/img/pics/${m.photo}.webp`} alt={m.name} loading="lazy" width="800" height="1000" /></div>
+        <div class="body">
+          <h3>{name}{m.ribbon && <img class="ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon" title="Areola tattooing for breast cancer survivors" />}</h3>
+          {cred && <p class="cred">{cred}</p>}
+          {roles.map((r) => <p class="role">{r}</p>)}
+          {chips.length > 0 && <ul class="chips">{chips.map((c) => <li>{c}</li>)}</ul>}
+          <div class="links">
+            {m.phone && <a href={`tel:+1${m.phone.replace(/\D/g, "")}`}>{m.phone}</a>}
+            {m.linkText && m.linkUrl !== m.bookUrl && <a href={m.linkUrl} target="_blank" rel="noopener">{m.linkText}</a>}
+          </div>
+          <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a>
+        </div>
+      </article>
+    );
+  })}
+</div>

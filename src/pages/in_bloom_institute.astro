@@ -18,36 +18,46 @@ const video = "https://ws-customer-file-upload-storage.s3.amazonaws.com/wscfus/1
   schema={schema}
   interest="In Bloom Skincare Institute"
 >
-  <h2 class="headline">A Comprehensive One-Year Mentorship Program</h2>
-  <section class="wrap block">
-    <div class="split wide-text">
-      <p>Unlock your potential and elevate your career with the In Bloom Skincare Institute, an exclusive one-year mentorship program designed for aspiring Medical Aestheticians. This advanced training program offers hands-on experience with cutting-edge skincare techniques, including medical facials, advanced peels, and the latest in non-invasive treatments. Under the guidance of industry-leading professionals, you will master the art of personalized skincare, learning how to customize treatments like DiamondGlow, HydraFacial, and Microneedling to meet individual client needs.</p>
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Advanced Training &amp; Mentorship</span>
+        <h2>A Comprehensive One-Year Mentorship Program</h2>
+        <span class="bar"></span>
+        <p>Unlock your potential and elevate your career with the In Bloom Skincare Institute, an exclusive one-year mentorship program designed for aspiring Medical Aestheticians. This advanced training program offers hands-on experience with cutting-edge skincare techniques, including medical facials, advanced peels, and the latest in non-invasive treatments. Under the guidance of industry-leading professionals, you will master the art of personalized skincare, learning how to customize treatments like DiamondGlow, HydraFacial, and Microneedling to meet individual client needs.</p>
+      </div>
       <div class="media"><img src="/img/pics/institute-mentoring.webp" alt="Jess Waldrop mentoring an esthetician" width="800" height="533" /></div>
     </div>
-    <p>Our program extends beyond skincare; it includes comprehensive business development training, empowering you with the tools needed to successfully grow and manage your own aesthetics practice. In addition to technical skills, our advanced training and mentorship program focuses on personal growth and professional development. You'll gain invaluable insights into branding, marketing, and client retention strategies that will distinguish your business in a competitive market.</p>
-    <p>Join the In Bloom Skincare Institute and embark on a transformative journey that will elevate your career and business to new heights. Whether you are refining your skills or starting your own practice, our program provides the expertise and support necessary to thrive in the dynamic world of medical aesthetics.</p>
   </section>
 
-  <section class="wrap block" style="margin-top:1.5rem">
-    <div class="faq-box dark" style="background:#000">
-      <div class="split">
-        <div>
-          <h2 class="section-title">Frequently Asked Questions</h2>
-          <ul>{faqs.map(([q, a]) => <li>{q} - {a}</li>)}</ul>
-        </div>
-        <div style="display:grid;gap:2rem;justify-items:center">
-          <video controls preload="none" poster="/img/pics/institute-video.webp" style="width:100%" aria-label="Hope's story at the In Bloom Skincare Institute">
-            <source src={video} type="video/mp4" />
-          </video>
-          <img src="/img/pics/in-bloom-logo-white.webp" alt="" loading="lazy" style="width:min(400px,100%)" />
-        </div>
+  <section class="section cream">
+    <div class="wrap split flip">
+      <div>
+        <p>Our program extends beyond skincare; it includes comprehensive business development training, empowering you with the tools needed to successfully grow and manage your own aesthetics practice. In addition to technical skills, our advanced training and mentorship program focuses on personal growth and professional development. You'll gain invaluable insights into branding, marketing, and client retention strategies that will distinguish your business in a competitive market.</p>
+        <p>Join the In Bloom Skincare Institute and embark on a transformative journey that will elevate your career and business to new heights. Whether you are refining your skills or starting your own practice, our program provides the expertise and support necessary to thrive in the dynamic world of medical aesthetics.</p>
+      </div>
+      <div class="media">
+        <video controls preload="none" poster="/img/pics/institute-video.webp" style="width:100%;border-radius:var(--radius);box-shadow:var(--shadow)" aria-label="Hope's story at the In Bloom Skincare Institute">
+          <source src={video} type="video/mp4" />
+        </video>
       </div>
     </div>
   </section>
 
-  <section class="wrap block cta" style="margin-top:3rem">
-    <h3 class="section-title">Step Into Your Future with In Bloom Skincare Institute</h3>
-    <p>Ready to advance your career? In Bloom Skincare Institute is your next step towards professional success. With tailored training in both cutting-edge skincare and business management, you’ll be prepared to lead and innovate in the industry. Click the button below to fill out the Contact form and let us know that you are ready to begin crafting your future in medical aesthetics!</p>
-    <div class="btn-row"><a class="btn" href="#contact">Get Registered Today!</a></div>
+  <section class="section blush">
+    <div class="narrow">
+      <h2 class="center">Frequently Asked Questions</h2>
+      <span class="bar center"></span>
+      <div class="faq">{faqs.map(([q, a], i) => <details open={i === 0}><summary>{q}</summary><p>{a}</p></details>)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="narrow center">
+      <h2>Step Into Your Future with In Bloom Skincare Institute</h2>
+      <span class="bar"></span>
+      <p class="lead">Ready to advance your career? In Bloom Skincare Institute is your next step towards professional success. With tailored training in both cutting-edge skincare and business management, you’ll be prepared to lead and innovate in the industry. Click the button below to fill out the Contact form and let us know that you are ready to begin crafting your future in medical aesthetics!</p>
+      <div class="btn-row"><a class="btn" href="#contact">Get Registered Today!</a></div>
+    </div>
   </section>
 </Base>

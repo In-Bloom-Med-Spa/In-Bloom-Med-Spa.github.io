@@ -2,13 +2,16 @@
 import m from "../data/memberships.json";
 ---
 <div class="plans">
-  {m.plans.map((p) => (
-    <div class="plan">
-      <h3>{p.name}</h3>
-      <p class="price">{p.price}</p>
-      <p>Includes All The Following...</p>
-      <ul>{p.perks.map((x) => <li>{x}</li>)}</ul>
-      <a class="btn sm" href={p.joinUrl} target="_blank" rel="noopener" style={`background:${p.color}`}>Get Started Today!</a>
-    </div>
-  ))}
+  {m.plans.map((p, i) => {
+    const [amt, per] = p.price.split("/");
+    return (
+      <div class={`plan ${i === 1 ? "featured" : ""}`}>
+        <h3>{p.name}</h3>
+        <p class="amt">{amt}</p>
+        <p class="per">per month</p>
+        <ul>{p.perks.map((x) => <li>{x}</li>)}</ul>
+        <a class={`btn ${i === 1 ? "" : "ghost"}`} href={p.joinUrl} target="_blank" rel="noopener">Get Started Today!</a>
+      </div>
+    );
+  })}
 </div>

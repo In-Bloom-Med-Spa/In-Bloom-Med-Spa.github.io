@@ -1,92 +1,102 @@
 ---
 import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
+const why = [
+  ["Prime Location", "Conveniently located at 16637 Fishhawk Blvd, Suite 102, Lithia, FL, with high visibility and easy client access."],
+  ["Fully Equipped Rooms", "Modern treatment rooms designed for aesthetics, skincare, and wellness services."],
+  ["Flexible Rental Options", "Choose from full-time or part-time rentals to suit your business needs."],
+  ["All-Inclusive Utilities", "Rent includes power, water, sewer, garbage, high-speed internet, and sharps container and bio-medical waste removal."],
+  ["Professional Atmosphere", "Maintain a clean, professional, and inviting space that reflects your brand."],
+  ["On-Site Amenities", "Access to a waiting area, break room, and shared facilities."],
+  ["Business Growth Support", "Network with like-minded professionals and gain exposure to In Bloom Med Spa’s clientele."],
+];
 ---
 <Base
   title="Spa Room Rentals for Aestheticians & Beauty Professionals | In Bloom Med Spa"
   description="Looking for a professional treatment room for rent? In Bloom Med Spa in Fishhawk offers fully equipped rental spaces for estheticians, injectors, massage therapists, and beauty experts. Flexible terms, all-inclusive utilities, and a high-end spa environment. Schedule a tour today!"
-  hero={{ img: "room-rentals", line1: "In Bloom", line2: "Treatment Room Rentals", alt: "Treatment room for rent at In Bloom Med Spa" }}
+  hero={{ img: "room-rentals", line1: "Treatment Room Rentals", line2: "Grow Your Business With Us", alt: "Treatment room for rent at In Bloom Med Spa" }}
   interest="Treatment Room Rentals"
 >
-  <h2 class="headline">Grow Your Wellness &amp; Beauty Business in a Professional &amp; Inviting Environment</h2>
-  <section class="wrap block">
-    <p>At In Bloom Med Spa, we provide fully equipped treatment rooms for rent, designed for estheticians, medical professionals, and beauty experts who want to operate independently in a professional and inviting setting. Whether you’re just starting your business or looking to expand, our spa offers a comfortable, ready-to-move-in space for success.</p>
-    <div class="split" style="margin-top:2rem">
+  <section class="section">
+    <div class="wrap split">
       <div>
-        <h3 class="section-title">Why Rent at In Bloom Med Spa?</h3>
-        <p>✅ Prime Location – Conveniently located at 16637 Fishhawk Blvd, Suite 102, Lithia, FL, with high visibility and easy client access.</p>
-        <p>✅ Fully Equipped Rooms – Modern treatment rooms designed for aesthetics, skincare, and wellness services.</p>
-        <p>✅ Flexible Rental Options – Choose from full-time or part-time rentals to suit your business needs.</p>
-        <p>✅ All-Inclusive Utilities – Rent includes power, water, sewer, garbage, high-speed internet, and sharps container and bio-medical waste removal.</p>
+        <span class="eyebrow">Room Rentals</span>
+        <h2>Grow Your Wellness &amp; Beauty Business in a Professional &amp; Inviting Environment</h2>
+        <span class="bar"></span>
+        <p>At In Bloom Med Spa, we provide fully equipped treatment rooms for rent, designed for estheticians, medical professionals, and beauty experts who want to operate independently in a professional and inviting setting. Whether you’re just starting your business or looking to expand, our spa offers a comfortable, ready-to-move-in space for success.</p>
+        <div class="btn-row"><a class="btn" href={site.links.roomTour} target="_blank" rel="noopener">Schedule a Tour Today!</a></div>
       </div>
       <div class="media"><img src="/img/pics/treatment-room.webp" alt="Fully equipped treatment room" width="800" height="600" /></div>
     </div>
-    <p>✅ Professional Atmosphere – Maintain a clean, professional, and inviting space that reflects your brand.</p>
-    <p>✅ On-Site Amenities – Access to a waiting area, break room, and shared facilities.</p>
-    <p>✅ Business Growth Support – Network with like-minded professionals and gain exposure to In Bloom Med Spa’s clientele.</p>
   </section>
 
-  <section class="wrap block" style="margin-top:2rem">
-    <div class="split img-left">
+  <section class="section cream">
+    <div class="wrap">
+      <div class="center"><h2>Why Rent at In Bloom Med Spa?</h2><span class="bar"></span></div>
+      <div class="cards three" style="margin-top:2rem">
+        {why.map(([t, d]) => <div class="card"><div class="icon">✓</div><h3>{t}</h3><p>{d}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split flip">
       <div>
-        <h3 class="section-title">Room Rental Options</h3>
+        <h2>Room Rental Options</h2>
+        <span class="bar"></span>
         <p>We offer flexible rental plans to accommodate your schedule and business model. Pricing starts at $433 per month, with additional part-time and full-time options available. Contact us for details on availability and customized rental plans.</p>
-        <ul>
-          <li>Full-Time Rental – Secure a dedicated treatment room exclusively for your use, available 24/7.</li>
-          <li>Part-Time Rental – Rent a room for a minimum commitment of at least one day per week to balance flexibility with affordability.</li>
+        <ul class="checks">
+          <li><strong style="font-weight:400;color:var(--ink)">Full-Time Rental</strong> – Secure a dedicated treatment room exclusively for your use, available 24/7.</li>
+          <li><strong style="font-weight:400;color:var(--ink)">Part-Time Rental</strong> – Rent a room for a minimum commitment of at least one day per week to balance flexibility with affordability.</li>
         </ul>
       </div>
       <div class="media"><img src="/img/pics/treatment-room-2.webp" alt="Treatment room at In Bloom Med Spa" loading="lazy" width="800" height="600" /></div>
     </div>
   </section>
 
-  <section class="wrap block" style="margin-top:2rem">
-    <div class="faq-box dark" style="background:#666">
-      <div class="split">
-        <div>
-          <h3 class="section-title">What’s Included?</h3>
-          <p>All of the following are included with room rental:</p>
-          <ul>
-            <li>Private treatment room</li><li>Utilities (electricity, water, Wi-Fi, garbage)</li><li>Sharps container and bio-medical waste removal</li><li>Secure facility access</li><li>Client waiting area</li><li>Professional and clean spa environment</li><li>Marketing opportunities through In Bloom Med Spa</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="section-title">Who Can Benefit?</h3>
-          <p>Our rental spaces are perfect for:</p>
-          <ul>
-            <li>Aesthetic professionals</li><li>Massage therapists</li><li>Nurse practitioners offering aesthetic treatments</li><li>Permanent makeup artists</li><li>Lash and brow specialists</li><li>Injection specialists (Botox, fillers, etc.)</li><li>Other beauty and wellness professionals</li>
-          </ul>
-        </div>
+  <section class="section blush">
+    <div class="wrap cards two">
+      <div class="card">
+        <h3>What’s Included?</h3>
+        <p style="margin-bottom:1rem">All of the following are included with room rental:</p>
+        <ul class="checks"><li>Private treatment room</li><li>Utilities (electricity, water, Wi-Fi, garbage)</li><li>Sharps container and bio-medical waste removal</li><li>Secure facility access</li><li>Client waiting area</li><li>Professional and clean spa environment</li><li>Marketing opportunities through In Bloom Med Spa</li></ul>
+      </div>
+      <div class="card">
+        <h3>Who Can Benefit?</h3>
+        <p style="margin-bottom:1rem">Our rental spaces are perfect for:</p>
+        <ul class="checks"><li>Aesthetic professionals</li><li>Massage therapists</li><li>Nurse practitioners offering aesthetic treatments</li><li>Permanent makeup artists</li><li>Lash and brow specialists</li><li>Injection specialists (Botox, fillers, etc.)</li><li>Other beauty and wellness professionals</li></ul>
       </div>
     </div>
   </section>
 
-  <section class="wrap block" style="margin-top:2rem">
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
-      <img src="/img/pics/treatment-room-3.webp" alt="In Bloom Med Spa treatment room" loading="lazy" style="aspect-ratio:4/3;object-fit:cover" />
-      <img src="/img/pics/treatment-room-4.webp" alt="In Bloom Med Spa suite" loading="lazy" style="aspect-ratio:4/3;object-fit:cover" />
+  <section class="section">
+    <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem">
+      <img src="/img/pics/treatment-room-3.webp" alt="In Bloom Med Spa treatment room" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)" />
+      <img src="/img/pics/treatment-room-4.webp" alt="In Bloom Med Spa suite" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)" />
+    </div>
+    <div class="narrow" style="margin-top:3.5rem">
+      <h2>Rental Terms &amp; Requirements</h2>
+      <span class="bar"></span>
+      <ul class="checks">
+        <li>Rent is due on the 1st of each month for full and part time rentals.</li>
+        <li>Tenants are responsible for maintaining their rented space and shared areas in a clean, professional manner.</li>
+        <li>Alterations to the space require landlord approval.</li>
+        <li>Early termination requires a 60-day notice and the equivalent of 2 months’ rent.</li>
+        <li>Tenants must maintain valid licensure, liability insurance, and comply with all local regulations.</li>
+      </ul>
     </div>
   </section>
 
-  <section class="wrap block" style="margin-top:2.5rem">
-    <h3 class="section-title">Rental Terms &amp; Requirements</h3>
-    <ul>
-      <li>Rent is due on the 1st of each month for full and part time rentals.</li>
-      <li>Tenants are responsible for maintaining their rented space and shared areas in a clean, professional manner.</li>
-      <li>Alterations to the space require landlord approval.</li>
-      <li>Early termination requires a 60-day notice and the equivalent of 2 months’ rent.</li>
-      <li>Tenants must maintain valid licensure, liability insurance, and comply with all local regulations.</li>
-    </ul>
-  </section>
-
-  <section class="wrap block cta" style="margin-top:2rem">
-    <h3 class="section-title">Schedule a Tour &amp; Apply Today!</h3>
-    <p>Interested in renting a room at In Bloom Med Spa? We’d love to show you around and discuss the best rental option for your business.</p>
-    <p style="margin:0">📅 Schedule a Tour: <a href={site.links.roomTour} target="_blank" rel="noopener">Click To Book Now</a></p>
-    <p style="margin:0">📩 Email Us: <a href={`mailto:${site.roomRentalEmail}`}>{site.roomRentalEmail}</a></p>
-    <p style="margin:0">📞 Call/Text Us: <a href={site.phoneHref}>813.990.0063</a></p>
-    <p>📍 Visit Us: 16637 Fishhawk Blvd, Suite 102, Lithia, FL 33547</p>
-    <p>Take your aesthetics or wellness business to the next level. Rent a room at In Bloom Med Spa today!</p>
-    <div class="btn-row"><a class="btn" href={site.links.roomTour} target="_blank" rel="noopener">Schedule a Tour Today!</a></div>
+  <section class="section cream">
+    <div class="narrow center">
+      <h2>Schedule a Tour &amp; Apply Today!</h2>
+      <span class="bar"></span>
+      <p class="lead">Interested in renting a room at In Bloom Med Spa? We’d love to show you around and discuss the best rental option for your business.</p>
+      <p style="margin:0">📩 Email Us: <a href={`mailto:${site.roomRentalEmail}`}>{site.roomRentalEmail}</a></p>
+      <p style="margin:0">📞 Call/Text Us: <a href={site.phoneHref}>813.990.0063</a></p>
+      <p>📍 Visit Us: 16637 Fishhawk Blvd, Suite 102, Lithia, FL 33547</p>
+      <p>Take your aesthetics or wellness business to the next level. Rent a room at In Bloom Med Spa today!</p>
+      <div class="btn-row"><a class="btn" href={site.links.roomTour} target="_blank" rel="noopener">Schedule a Tour Today!</a></div>
+    </div>
   </section>
 </Base>

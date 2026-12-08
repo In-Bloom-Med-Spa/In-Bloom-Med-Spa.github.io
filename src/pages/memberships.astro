@@ -9,11 +9,17 @@ import m from "../data/memberships.json";
   hero={{ img: "treatments", line1: "Memberships", line2: "Save On Every Visit", alt: "In Bloom Med Spa membership treatments" }}
   interest="Membership Plans"
 >
-  <h2 class="headline">{m.sub}</h2>
-  <section class="wrap block">
-    <p>{m.intro}</p>
-    <Plans />
-    <h3 class="section-title">{m.outroHeading}</h3>
-    <p>{m.outro}</p>
+  <section class="section cream">
+    <div class="narrow center">
+      <span class="eyebrow">{m.heading}</span>
+      <h2>{m.sub}</h2>
+      <span class="bar"></span>
+      <p>{m.intro}</p>
+    </div>
+    <div class="wrap"><Plans /></div>
+    <div class="narrow center" style="margin-top:3rem">
+      <h3>{m.outroHeading}</h3>
+      <p>{m.outro}</p>
+    </div>
   </section>
 </Base>

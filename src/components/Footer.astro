@@ -1,42 +1,67 @@
 ---
-// Grey "Fill out the form below" band + footer with logo, contact info and map — on every page, as on the original.
 import site from "../data/site.json";
 const { formHeading = "Fill out the form below for more information about the Spa.", interest = "" } = Astro.props;
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---
 <section class="contact-band" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <h2 id="contact-h">{formHeading}</h2>
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow">Contact Us</span>
+      <h2 id="contact-h">Come See Us in Fishhawk</h2>
+      <span class="bar"></span>
+      <p>{formHeading}</p>
+      <p><strong style="font-weight:400">Call or text:</strong> <a href={site.phoneHref}>{site.phone}</a></p>
+      <p><strong style="font-weight:400">Email:</strong> <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p><strong style="font-weight:400">Visit:</strong> {site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</p>
+      <div class="map"><iframe src={mapSrc} title="Map to In Bloom Med Spa, 16637 Fishhawk Blvd, Lithia FL" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
     <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
       <input type="hidden" name="subject" value="New message from inbloommedspa.com" />
       <input type="hidden" name="from_name" value="In Bloom website" />
       <input type="hidden" name="redirect" value={`${site.url}/thank-you`} />
       <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
-      <div><label for="cf-name">Name *</label><input id="cf-name" name="name" required autocomplete="name" /></div>
+      <div class="full"><label for="cf-name">Name *</label><input id="cf-name" name="name" required autocomplete="name" /></div>
       <div><label for="cf-email">Email *</label><input id="cf-email" name="email" type="email" required autocomplete="email" /></div>
       <div><label for="cf-phone">Phone *</label><input id="cf-phone" name="phone" type="tel" required autocomplete="tel" /></div>
-      <div>
+      <div class="full">
         <label for="cf-interest">What kind of treatments are you interested in? *</label>
         <select id="cf-interest" name="interest" required>
           {site.contactInterests.map((i) => <option selected={i === interest}>{i}</option>)}
         </select>
       </div>
-      <div><label for="cf-msg">Let us know how else we can help</label><textarea id="cf-msg" name="message"></textarea></div>
-      <button class="btn dark" type="submit">Submit</button>
+      <div class="full"><label for="cf-msg">Let us know how else we can help</label><textarea id="cf-msg" name="message"></textarea></div>
+      <button class="btn" type="submit">Send Message</button>
     </form>
   </div>
 </section>
 <footer class="site-footer">
-  <div class="foot">
-    <div class="logo-col"><a href="/"><img src="/img/logo-black.webp" alt="In Bloom Aesthetics + Med Spa" width="285" height="100" loading="lazy" /></a></div>
-    <div class="info">
-      <p><a href={site.phoneHref}>{site.phone}</a></p>
-      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
-      <p>{site.address.street.replace(", Suite", ". STE")}, {site.address.city}, {site.address.state} {site.address.zip}</p>
+  <div class="wrap foot">
+    <div>
+      <a href="/"><img src="/img/logo-black.webp" alt="In Bloom Aesthetics + Med Spa" width="640" height="224" loading="lazy" /></a>
+      <p style="font-size:.95rem;margin:0">Expert skincare and medical aesthetics in Fishhawk, Lithia, FL.</p>
     </div>
-    <div class="map"><iframe src={mapSrc} title="Map to In Bloom Med Spa, 16637 Fishhawk Blvd, Lithia FL" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div>
+      <h4>Treatments</h4>
+      <ul>
+        <li><a href="/hydrafacial">Hydrafacial Syndeo</a></li><li><a href="/diamondglow">DiamondGlow</a></li><li><a href="/microneedling">Microneedling</a></li><li><a href="/prx_derm_perfexion">PRX Derm Perfexion</a></li><li><a href="/chemical_peel">Chemical Peels</a></li><li><a href="/dermaplaning">Dermaplaning</a></li><li><a href="/body_program">Body Treatments</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>In Bloom</h4>
+      <ul>
+        <li><a href="/about">About Us</a></li><li><a href="/team">Meet The Team</a></li><li><a href="/about_dr_beloso">Dr. Beloso</a></li><li><a href="/treatments">Services &amp; Pricing</a></li><li><a href="/memberships">Memberships</a></li><li><a href="/gift_cards">Gift Cards</a></li><li><a href="/in_bloom_institute">In Bloom Institute</a></li><li><a href="/treatment_room_rentals">Room Rentals</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <ul>
+        <li>{site.address.street}</li><li>{site.address.city}, {site.address.state} {site.address.zip}</li>
+        <li><a href={site.phoneHref}>{site.phone}</a></li><li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+        <li style="margin-top:.8rem"><a class="btn sm" href={site.links.book} target="_blank" rel="noopener">Book Online</a></li>
+      </ul>
+    </div>
   </div>
-  <p class="legal">© {year} In Bloom Aesthetics + Med Spa · Fishhawk Ranch, Lithia, FL · <a href="/treatments">Services</a> · <a href="/gift_cards">Gift Cards</a> · <a href="/contact">Contact</a></p>
+  <p class="legal wrap">© {year} In Bloom Aesthetics + Med Spa · Fishhawk Ranch, Lithia, FL</p>
 </footer>

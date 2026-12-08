@@ -1,21 +1,18 @@
 ---
 import Base from "../layouts/Base.astro";
 import TeamList from "../components/TeamList.astro";
-import site from "../data/site.json";
 ---
 <Base
   title="Meet the Team | In Bloom Med Spa Skincare Experts in Fishhawk, Lithia"
   description="Meet the skincare experts, aestheticians and medical providers at In Bloom Med Spa in Fishhawk, Lithia, FL, and book directly with the specialist who fits your goals."
   hero={{ img: "about", line1: "Meet The Team", line2: "Our Skincare Experts", alt: "In Bloom Med Spa" }}
 >
-  <h2 class="headline">Meet The In Bloom Med Spa Skincare Experts</h2>
-  <section class="wrap block">
-    <p style="margin-bottom:3rem">At In Bloom Med Spa, we pride ourselves on our team of highly trained and passionate skincare professionals. Each member brings a unique set of skills and expertise, ensuring that we offer the highest quality care. Meet the experts who will be guiding you on your journey to flawless skin...</p>
-    <TeamList />
-  </section>
-  <section class="wrap block cta">
-    <h3 class="section-title">Book with one of our skincare experts today!</h3>
-    <p>Reach out directly with the link or phone number provided or click the button below to book your appointment!</p>
-    <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book A Consultation</a></div>
+  <section class="section">
+    <div class="narrow center">
+      <h2>Meet The In Bloom Med Spa Skincare Experts</h2>
+      <span class="bar"></span>
+      <p class="lead">At In Bloom Med Spa, we pride ourselves on our team of highly trained and passionate skincare professionals. Each member brings a unique set of skills and expertise, ensuring that we offer the highest quality care. Reach out directly with the link or phone number provided, or use the button to book.</p>
+    </div>
+    <div class="wrap" style="margin-top:3rem"><TeamList /></div>
   </section>
 </Base>
