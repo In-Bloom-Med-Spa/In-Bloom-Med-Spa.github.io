@@ -14,7 +14,15 @@
     "zip": "33547"
   },
   "mapQuery": "16637 Fishhawk Blvd STE 102, Lithia, FL 33547",
-  "serviceArea": ["Fishhawk Ranch", "Lithia", "Riverview", "Valrico", "Brandon", "Apollo Beach", "Plant City"],
+  "serviceArea": [
+    "Fishhawk Ranch",
+    "Lithia",
+    "Riverview",
+    "Valrico",
+    "Brandon",
+    "Apollo Beach",
+    "Plant City"
+  ],
   "links": {
     "book": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services",
     "roomTour": "https://book.squareup.com/appointments/13m9cihh3mdsiy/location/A4MX4PPRN71DQ/services",
@@ -23,13 +31,13 @@
   "contactFormEmail": "info@inbloommedspa.com",
   "web3formsAccessKey": "PASTE_WEB3FORMS_KEY_HERE",
   "contactInterests": [
-    "Facials & Skincare",
-    "Microneedling / PRX / Exosomes",
-    "Memberships",
-    "Gift Cards",
+    "Facials and Skincare",
+    "Microblading",
+    "Brow Wax and Lamination",
+    "Membership Plans",
     "In Bloom Skincare Institute",
     "Treatment Room Rentals",
-    "Something else"
+    "More information about what we offer"
   ],
   "social": {
     "instagram": "",

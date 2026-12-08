@@ -1,57 +1,55 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Photo from "../components/Photo.astro";
-import CtaBand from "../components/CtaBand.astro";
-import ContactSection from "../components/ContactSection.astro";
+import TeamList from "../components/TeamList.astro";
+import site from "../data/site.json";
 ---
-<Base title="About Us" description="Meet Jess Waldrop, LMA, founder of In Bloom Aesthetics + Med Spa in Fishhawk Ranch, Lithia FL. 27+ years in the cosmetic industry and a heart for helping people feel at home in their skin.">
-  <section class="section cream">
-    <div class="wrap split">
+<Base
+  title="About In Bloom Med Spa | Medical Aesthetics Expertise in Fishhawk, Lithia"
+  description="Meet the founder of In Bloom Med Spa in Fishhawk, Lithia, and discover our dedication to medical aesthetics and personalized care. With over 27 years in the cosmetic industry, we provide advanced skincare treatments designed to enhance your natural beauty and well-being."
+  hero={{ img: "about", line1: "About Us", line2: "Meet The Skincare Experts", alt: "In Bloom Med Spa treatment room" }}
+>
+  <h2 class="headline">In Bloom Med Spa: Where Beauty Meets Passion &amp; Expertise</h2>
+
+  <section class="wrap block">
+    <div class="split img-left" style="grid-template-columns:377px 1fr">
       <div>
-        <span class="kicker">Our story</span>
-        <h1>A healing room in the heart of Fishhawk</h1>
-        <Swoosh />
-        <p class="lead">In Bloom started with a simple belief: everyone deserves to feel comfortable in their own skin, and nobody should feel intimidated getting there.</p>
-        <p>Think of us as the friend next door who always has the porch light on and the coffee ready. You don't have to dress up, you don't need to know the right terms, and you'll never feel judged here. We keep things simple, honest and real, with clear steps and real results.</p>
+        <h3 class="section-title">About the Founder</h3>
+        <p>Thank you for visiting In Bloom Med Spa. I am a Licensed Medical Aesthetician with a rich and diverse 27-year background in the cosmetic industry. My journey began as a Makeup Artist and Cosmetic Tattoo Artist, driven by a passion for enhancing natural beauty and boosting confidence. In 2019, I furthered my expertise by becoming a Licensed Medical Aesthetician, and I am now the proud owner of In Bloom Med Spa in Fishhawk, Florida.</p>
+        <h3 class="section-title">Our Expertise</h3>
+        <p>At In Bloom Med Spa, we specialize in medical facials and advanced skincare treatments. Our services include the rejuvenating <a href="/diamondglow">DiamondGlow Facial</a>, the innovative <a href="/hydrafacial">Hydrafacial Syndeo</a>, precise <a href="/dermaplaning">Dermaplaning</a>, the transformative <a href="/prx_derm_perfexion">PRX Derm Perfexion</a>, revitalizing <a href="/chemical_peel">Chemical Peels</a>, effective <a href="/microneedling">Microneedling Treatments</a>, and cutting-edge Exosome Therapy. Each treatment is carefully tailored to meet the unique needs of our clients, ensuring personalized care that delivers exceptional results.</p>
       </div>
-      <Photo src="/img/photos/about-jess.webp" alt="Jess Waldrop, LMA, founder of In Bloom Med Spa" eager />
+      <div class="media"><img src="/img/pics/jess-waldrop-labcoat.webp" alt="Jess Waldrop, LMA, founder of In Bloom Med Spa" width="800" height="1148" /></div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap narrow">
-      <span class="kicker">Meet the founder</span>
-      <h2>Jess Waldrop, LMA</h2>
-      <Swoosh />
-      <p>Jess has spent more than 27 years in the cosmetic industry. She began as a makeup artist and cosmetic tattoo artist, including years as a bridal makeup artist, before becoming a Licensed Medical Aesthetician in 2019 and opening In Bloom.</p>
-      <p>Today she personally performs DiamondGlow and Hydrafacial Syndeo facials, microneedling, PRX Derm Perfexion, chemical peels, dermaplaning and exosome therapy, using medical-grade lines like ZO Skin Health, SkinCeuticals, SkinMedica, Colorescience, WIQO and PCA Skin.</p>
-      <p>For Jess, In Bloom is more than a business. It's a calling. Faith is at the heart of how she cares for people, and many clients describe the spa as a place of peace. She's walked alongside clients through hard seasons, celebrated their wins and watched them grow in confidence, one visit at a time.</p>
+  <section class="wrap block" style="margin-top:2.5rem">
+    <div class="split" style="grid-template-columns:1fr 353px">
+      <div>
+        <h3 class="section-title">Our Philosophy</h3>
+        <p>My passion extends beyond providing treatments—I am dedicated to nurturing each client with the same care and affection I show my own family. We believe in creating personalized skincare experiences that not only enhance your natural beauty but also promote lasting wellness. At In Bloom Med Spa, we exclusively use medical-grade skincare products from esteemed brands like ZO Skin Health, SkinCeuticals, Colorescience, SkinMedica, WIQO, and PCA Skincare to ensure the highest quality and efficacy.</p>
+        <h3 class="section-title">Our Mission</h3>
+        <p>The heart of In Bloom Med Spa is to cultivate a nurturing atmosphere where every visitor feels like family. I have designed the spa as a sanctuary where clients can find rest and rejuvenation. It is also a place for empowerment, where women in the aesthetics industry can grow their businesses and find fulfillment in their careers. We are committed to helping every client and staff member embark on a journey toward their personal and professional destinies.</p>
+      </div>
+      <div class="media"><img src="/img/pics/jess-waldrop-philosophy.webp" alt="Jess Waldrop at In Bloom Med Spa" loading="lazy" width="800" height="1200" /></div>
     </div>
   </section>
 
-  <section class="section blush">
-    <div class="wrap grid three">
-      <div class="card"><span class="meta">Our philosophy</span><h3>Treated like family</h3><p>Personalized care, honest recommendations and no pressure, ever. We'll walk with you, not ahead of you.</p></div>
-      <div class="card"><span class="meta">Our expertise</span><h3>Results, not just pampering</h3><p>Medical-grade technology and products, chosen to create real, lasting change in your skin, with physician oversight from our medical director.</p></div>
-      <div class="card"><span class="meta">Our mission</span><h3>Grow. Heal. Bloom.</h3><p>We help our clients bloom, and we help women in aesthetics build thriving businesses of their own through our Institute and room rentals.</p></div>
-    </div>
+  <section class="wrap block" style="margin-top:2rem">
+    <h3 class="section-title">Join Us at In Bloom Med Spa</h3>
+    <p>We invite you to experience the In Bloom difference. Whether you are seeking to enhance your beauty, explore advanced skincare solutions, or simply relax and unwind, In Bloom Med Spa is your destination for exceptional care wrapped in warmth and professionalism.</p>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <figure class="community">
-        <img src="/img/photos/about-community.webp" alt="Friends, family and clients celebrating together at In Bloom" loading="lazy" />
-        <figcaption>Celebrating with our Fishhawk community. This place is built on relationships.</figcaption>
-      </figure>
-    </div>
-    <div class="wrap grid two" style="margin-top:3rem">
-      <a class="card" href="/team"><span class="meta">Under one roof</span><h3>Meet the team</h3><p>Estheticians, nurse practitioners, a PA and specialists, all independent professionals who call In Bloom home.</p><span class="more">Meet everyone</span></a>
-      <a class="card" href="/about_dr_beloso"><span class="meta">Medical oversight</span><h3>Dr. Ismael Beloso, D.O.</h3><p>Board-certified in family medicine and licensed in Florida, Dr. Beloso serves as In Bloom's medical director.</p><span class="more">About Dr. Beloso</span></a>
-    </div>
+  <hr class="rule" />
+
+  <section class="wrap block" id="team">
+    <h2 class="section-title">Meet The In Bloom Med Spa Skincare Experts</h2>
+    <p style="margin-bottom:3rem">At In Bloom Med Spa, we pride ourselves on our team of highly trained and passionate skincare professionals. Each member brings a unique set of skills and expertise, ensuring that we offer the highest quality care. Meet the experts who will be guiding you on your journey to flawless skin...</p>
+    <TeamList />
   </section>
 
-  <CtaBand />
-  <ContactSection />
+  <section class="wrap block cta">
+    <h3 class="section-title">Book with one of our skincare experts today!</h3>
+    <p>Reach out directly with the link or phone number provided or click the button below to book your appointment!</p>
+    <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book A Consultation</a></div>
+  </section>
 </Base>
-<style>.community{margin:0}.community img{border-radius:var(--radius);width:100%}.community figcaption{text-align:center;color:var(--ink-soft);margin-top:.8rem;font-size:1rem}</style>

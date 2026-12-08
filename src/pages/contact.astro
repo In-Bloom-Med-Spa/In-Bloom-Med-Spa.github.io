@@ -1,7 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
-import ContactSection from "../components/ContactSection.astro";
+import site from "../data/site.json";
 ---
-<Base title="Contact Us" description="Contact In Bloom Aesthetics + Med Spa at 16637 Fishhawk Blvd, Suite 102, Lithia FL 33547. Call or text (813) 990-0063 or book online.">
-  <ContactSection heading="We'd love to hear from you" />
+<Base
+  title="Contact In Bloom Med Spa | Fishhawk, Lithia FL"
+  description="Contact In Bloom Aesthetics + Med Spa at 16637 Fishhawk Blvd, Suite 102, Lithia, FL 33547. Call or text (813) 990-0063, email info@inbloommedspa.com, or book online."
+  hero={{ img: "home", line1: "Contact Us", line2: "We'd Love To Hear From You", alt: "In Bloom Med Spa reception" }}
+>
+  <h2 class="headline sm">Visit In Bloom Med Spa in Fishhawk, Lithia</h2>
+  <section class="wrap block">
+    <p><strong style="font-weight:400">In Bloom Aesthetics + Med Spa</strong><br />{site.address.street}<br />{site.address.city}, {site.address.state} {site.address.zip}</p>
+    <p>Call or text: <a href={site.phoneHref}>{site.phone}</a><br />Email: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    <p>Treatments are by appointment. Book online anytime, or fill out the form below and we'll get back to you soon.</p>
+    <div class="btn-row left"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book Online</a></div>
+  </section>
 </Base>

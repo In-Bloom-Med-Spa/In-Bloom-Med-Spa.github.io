@@ -1,15 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
 ---
-<Base title="Page Not Found">
-  <section class="section cream" style="min-height:55vh;display:grid;place-items:center">
-    <div class="wrap narrow center">
-      <span class="kicker">404</span>
-      <h1>This seed drifted away.</h1>
-      <Swoosh />
-      <p class="lead">We couldn't find that page, but everything you need is just a click away.</p>
-      <div class="btn-row"><a class="btn" href="/">Home</a><a class="btn ghost" href="/treatments">Treatments</a><a class="btn ghost" href="/contact">Contact</a></div>
-    </div>
+<Base noindex title="Page Not Found | In Bloom Med Spa" hero={{ img: "home", line1: "Page Not Found", line2: "Let's Get You Back" }}>
+  <section class="wrap block" style="text-align:center;margin-top:3rem">
+    <p>We couldn't find that page, but everything you need is just a click away.</p>
+    <div class="btn-row"><a class="btn" href="/">Home</a><a class="btn" href="/treatments">Services &amp; Pricing</a></div>
   </section>
 </Base>

@@ -1,106 +1,80 @@
 ---
+// Top menu, matching the original: Home · About ▾ · Contact ▾ · What We Do ▾
 import site from "../data/site.json";
-import services from "../data/services.json";
-const path = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
+import team from "../data/team.json";
 const nav = [
-  { label: "Treatments", href: "/treatments", children: [
-      ...services.map((s) => ({ label: s.short, href: `/${s.slug}` })),
-      { label: "All treatments & pricing", href: "/treatments" },
+  { label: "Home", href: "/" },
+  { label: "About", children: [
+      { label: "About Us", href: "/about" },
+      { label: "About Dr Beloso", href: "/about_dr_beloso" },
+      { label: "Meet The Team", href: "/team" },
+      ...team.map((m) => ({ label: m.name.replace(/ - .*/, ""), href: `/team#${m.id}`, indent: true })),
     ] },
-  { label: "Memberships", href: "/memberships" },
-  { label: "About", href: "/about", children: [
-      { label: "Our story", href: "/about" },
-      { label: "Meet the team", href: "/team" },
-      { label: "Dr. Beloso, Medical Director", href: "/about_dr_beloso" },
+  { label: "Contact", children: [
+      { label: "Contact Us", href: "/contact" },
+      { label: "Book Online", href: site.links.book, ext: true },
     ] },
-  { label: "Institute", href: "/in_bloom_institute" },
-  { label: "Room Rentals", href: "/treatment_room_rentals" },
-  { label: "Gift Cards", href: "/gift_cards" },
-  { label: "Contact", href: "/contact" },
+  { label: "What We Do", children: [
+      { label: "Services", href: "/treatments" },
+      { label: "Hydrafacial", href: "/hydrafacial", indent: true },
+      { label: "Microneedling", href: "/microneedling", indent: true },
+      { label: "DiamondGlow", href: "/diamondglow", indent: true },
+      { label: "PRX Derm Perfexion", href: "/prx_derm_perfexion", indent: true },
+      { label: "Chemical Peel", href: "/chemical_peel", indent: true },
+      { label: "Dermaplaning", href: "/dermaplaning", indent: true },
+      { label: "Body Program", href: "/body_program", indent: true },
+      { label: "Memberships", href: "/memberships" },
+      { label: "Gift Cards", href: "/gift_cards" },
+      { label: "In Bloom Institute", href: "/in_bloom_institute" },
+      { label: "Treatment Room Rentals", href: "/treatment_room_rentals" },
+    ] },
 ];
-const isActive = (href) => path === href || (href !== "/" && path.startsWith(href));
 ---
-<header class="site-header">
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="bar">
-    <a href={site.phoneHref}>{site.phone}</a>
-    <span class="hide-sm">{site.address.street}, {site.address.city}, {site.address.state}</span>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="topnav" aria-label="Main">
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list">
+    <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22" stroke="#000" stroke-width="2"/></svg>
+    Menu
+  </button>
+  <div class="wrap-nav" id="nav-list">
+    <ul>
+      {nav.map((item) => (
+        <li>
+          {item.href ? (
+            <a href={item.href}>{item.label}</a>
+          ) : (
+            <button class="sub-toggle" aria-expanded="false">{item.label}<span class="caret" aria-hidden="true">▾</span></button>
+          )}
+          {item.children && (
+            <ul class="sub">
+              {item.children.map((c) => (
+                <li class={c.indent ? "indent" : ""}>
+                  <a href={c.href} {...(c.ext ? { target: "_blank", rel: "noopener" } : {})}>{c.label}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ul>
   </div>
-  <div class="wrap nav-wrap">
-    <a href="/" class="brand" aria-label="In Bloom Aesthetics + Med Spa home">
-      <img src="/img/logo-800.png" alt="In Bloom Aesthetics + Med Spa" width="800" height="290" />
-    </a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">
-      <span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span>
-    </button>
-    <nav id="site-nav" aria-label="Main">
-      <ul>
-        {nav.map((item) => (
-          <li class={item.children ? "has-sub" : ""}>
-            <a href={item.href} aria-current={isActive(item.href) ? "page" : undefined}>{item.label}</a>
-            {item.children && (
-              <ul class="sub">
-                {item.children.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
-              </ul>
-            )}
-          </li>
-        ))}
-      </ul>
-      <a class="btn" href={site.links.book} target="_blank" rel="noopener">Book Now</a>
-    </nav>
-  </div>
-</header>
-
-<style>
-  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  .bar { background: var(--ink); color: #fff; font-family: var(--font-kicker); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; display: flex; justify-content: center; gap: 2rem; padding: .45rem 1rem; }
-  .bar a { color: #fff; text-decoration: none; }
-  .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .7rem 0; }
-  .brand img { width: 170px; height: auto; }
-  nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .2rem; align-items: center; }
-  nav a { font-family: var(--font-kicker); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--ink); font-weight: 600; }
-  nav > ul > li > a { padding: .7rem .6rem; display: block; border-bottom: 2px solid transparent; }
-  nav > ul > li > a[aria-current="page"] { border-color: var(--blush); }
-  nav > ul > li > a:hover { color: var(--rose-text); }
-  nav { display: flex; align-items: center; gap: 1rem; }
-  nav a.btn { color: #fff; padding: .85rem 1.3rem; }
-  nav a.btn:hover { color: var(--ink); }
-  .has-sub { position: relative; }
-  .sub { list-style: none; margin: 0; padding: .6rem; position: absolute; top: 100%; left: -.4rem; min-width: 250px; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(6px); transition: .18s; }
-  .has-sub:hover .sub, .has-sub:focus-within .sub { opacity: 1; visibility: visible; transform: none; }
-  .sub a { display: block; padding: .55rem .8rem; border-radius: 8px; text-transform: none; letter-spacing: .02em; font-family: var(--font-body); font-weight: 450; font-size: 1rem; }
-  .sub a:hover { background: var(--blush-light); }
-  .menu-btn { display: none; background: none; border: 0; padding: .8rem; cursor: pointer; }
-  .bars, .bars::before, .bars::after { display: block; width: 26px; height: 2px; background: var(--ink); position: relative; transition: .2s; }
-  .bars::before, .bars::after { content: ""; position: absolute; left: 0; }
-  .bars::before { top: -8px; } .bars::after { top: 8px; }
-  .menu-btn[aria-expanded="true"] .bars { background: transparent; }
-  .menu-btn[aria-expanded="true"] .bars::before { top: 0; transform: rotate(45deg); }
-  .menu-btn[aria-expanded="true"] .bars::after { top: 0; transform: rotate(-45deg); }
-
-  @media (max-width: 1080px) {
-    .hide-sm { display: none; }
-    .brand img { width: 140px; }
-    .menu-btn { display: block; }
-    nav { position: fixed; inset: var(--hdr, 110px) 0 0 0; background: #fff; flex-direction: column; align-items: stretch; padding: 1rem 1.5rem 2rem; overflow-y: auto; display: none; }
-    nav.open { display: flex; }
-    nav > ul { flex-direction: column; align-items: stretch; }
-    nav > ul > li > a { padding: 1rem 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
-    .sub { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: .2rem 0 .6rem 1rem; min-width: 0; }
-    .sub a { padding: .45rem 0; }
-    nav .btn { margin-top: 1rem; }
-  }
-</style>
-
+</nav>
 <script>
-  const btn = document.querySelector(".menu-btn");
-  const nav = document.getElementById("site-nav");
-  const header = document.querySelector(".site-header");
-  btn?.addEventListener("click", () => {
-    const open = btn.getAttribute("aria-expanded") === "true";
-    btn.setAttribute("aria-expanded", String(!open));
-    document.documentElement.style.setProperty("--hdr", header.getBoundingClientRect().bottom + "px");
-    nav.classList.toggle("open", !open);
-    document.body.style.overflow = open ? "" : "hidden";
+  const nav = document.querySelector(".topnav");
+  const toggle = nav?.querySelector(".menu-toggle");
+  toggle?.addEventListener("click", () => {
+    const open = nav!.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  nav?.querySelectorAll(".sub-toggle").forEach((b) => {
+    b.addEventListener("click", () => {
+      const li = b.parentElement!;
+      const open = !li.classList.contains("open");
+      nav.querySelectorAll("li.open").forEach((x) => { x.classList.remove("open"); x.querySelector(".sub-toggle")?.setAttribute("aria-expanded", "false"); });
+      if (open) { li.classList.add("open"); b.setAttribute("aria-expanded", "true"); }
+    });
+  });
+  document.addEventListener("click", (e) => {
+    if (!nav?.contains(e.target as Node)) nav?.querySelectorAll("li.open").forEach((x) => x.classList.remove("open"));
   });
 </script>

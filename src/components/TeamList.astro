@@ -1,0 +1,18 @@
+---
+import team from "../data/team.json";
+---
+{team.map((m) => (
+  <article class="member" id={m.id}>
+    <img src={`/img/pics/${m.photo}.webp`} alt={m.name} loading="lazy" width="800" height="1200" />
+    <div>
+      {m.ribbon && <img class="ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon: areola tattooing for breast cancer survivors" loading="lazy" />}
+      <h3>{m.name}</h3>
+      <ul>
+        {m.lines.map((l) => <li>{l}</li>)}
+        {m.linkText && <li><a href={m.linkUrl} target="_blank" rel="noopener">{m.linkText}</a></li>}
+        {m.phone && <li><a href={`tel:+1${m.phone.replace(/\D/g, "")}`}>{m.phone}</a></li>}
+      </ul>
+      <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a>
+    </div>
+  </article>
+))}

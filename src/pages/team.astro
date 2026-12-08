@@ -1,48 +1,21 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Dandelion from "../components/Dandelion.astro";
-import CtaBand from "../components/CtaBand.astro";
-import team from "../data/team.json";
-const initials = (n) => n.replace(/^B\. /, "B").split(" ").map((w) => w[0]).slice(0, 2).join("");
+import TeamList from "../components/TeamList.astro";
+import site from "../data/site.json";
 ---
-<Base title="Meet the Team" description="Meet the skincare and wellness professionals at In Bloom Med Spa in Lithia FL: estheticians, medical aestheticians, nurse practitioners, a PA and specialists under one roof.">
-  <section class="section cream">
-    <div class="wrap narrow center">
-      <span class="kicker">Meet the team</span>
-      <h1>Many talents, one welcoming home</h1>
-      <Swoosh />
-      <p class="lead">In Bloom is home to a community of independent beauty and wellness professionals. Each runs their own business and books their own clients, so use the buttons below to reach the right person directly.</p>
-    </div>
+<Base
+  title="Meet the Team | In Bloom Med Spa Skincare Experts in Fishhawk, Lithia"
+  description="Meet the skincare experts, aestheticians and medical providers at In Bloom Med Spa in Fishhawk, Lithia, FL, and book directly with the specialist who fits your goals."
+  hero={{ img: "about", line1: "Meet The Team", line2: "Our Skincare Experts", alt: "In Bloom Med Spa" }}
+>
+  <h2 class="headline">Meet The In Bloom Med Spa Skincare Experts</h2>
+  <section class="wrap block">
+    <p style="margin-bottom:3rem">At In Bloom Med Spa, we pride ourselves on our team of highly trained and passionate skincare professionals. Each member brings a unique set of skills and expertise, ensuring that we offer the highest quality care. Meet the experts who will be guiding you on your journey to flawless skin...</p>
+    <TeamList />
   </section>
-  <section class="section">
-    <div class="wrap grid three">
-      {team.map((p) => (
-        <article class="card person" id={p.id}>
-          {p.photo ? <img class="avatar" src={p.photo} alt={p.name} loading="lazy" /> : <div class="avatar ph" aria-hidden="true"><span>{initials(p.name)}</span><Dandelion seedsOnly class="mini" /></div>}
-          <h2>{p.name}<span class="cred">, {p.credentials}</span></h2>
-          <p class="role">{p.role}{p.business && <> · <strong>{p.business}</strong></>}</p>
-          <ul class="pill-list">{p.services.map((s) => <li>{s}</li>)}</ul>
-          <div class="links">
-            {p.phone && <a href={`tel:+1${p.phone.replace(/\D/g, "")}`}>{p.phone}</a>}
-            {p.website && <a href={p.website} target="_blank" rel="noopener">Website</a>}
-            {p.instagram && <a href={p.instagram} target="_blank" rel="noopener">Instagram</a>}
-          </div>
-          <a class="btn ghost" href={p.bookUrl} target="_blank" rel="noopener">Book with {p.name.split(" ")[p.name.startsWith("B.") ? 1 : 0]}</a>
-        </article>
-      ))}
-    </div>
+  <section class="wrap block cta">
+    <h3 class="section-title">Book with one of our skincare experts today!</h3>
+    <p>Reach out directly with the link or phone number provided or click the button below to book your appointment!</p>
+    <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book A Consultation</a></div>
   </section>
-  <CtaBand kicker="Join us" title="A professional home for your business" text="Looking for a beautiful, supportive space to grow your own practice? Treatment rooms start at $433/month." primary={{ label: "Explore Room Rentals", href: "/treatment_room_rentals" }} secondary={null} />
 </Base>
-<style>
-  .person { gap: .6rem; scroll-margin-top: 140px; }
-  .person h2 { font-size: 1.8rem; margin: .6rem 0 0; }
-  .cred { font-family: var(--font-body); font-size: 1rem; color: var(--ink-soft); }
-  .role { margin: 0; font-size: 1rem; color: var(--ink-soft); }
-  .avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
-  .ph { background: var(--blush-light); display: grid; place-items: center; position: relative; font-family: var(--font-display); font-size: 2rem; overflow: hidden; }
-  .links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: 1rem; margin: .6rem 0 1rem; }
-  .person .btn { margin-top: auto; align-self: flex-start; }
-  .pill-list li { font-size: .88rem; }
-</style>

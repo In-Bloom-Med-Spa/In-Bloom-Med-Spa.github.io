@@ -1,506 +1,716 @@
 [
-  {
-    "slug": "hydrafacial",
-    "name": "Hydrafacial Syndeo",
-    "short": "Hydrafacial",
-    "featured": true,
-    "price": "$299",
-    "duration": "About 60 minutes",
-    "downtime": "None",
-    "frequency": "Monthly for ongoing glow",
-    "teaser": "Deep cleansing, painless extractions and serious hydration, all in one visit with zero downtime.",
-    "intro": [
-      "If your skin feels congested, dull or just plain tired, this is where we'd start. Hydrafacial Syndeo cleanses, exfoliates, extracts and hydrates in one sitting using patented Vortex technology, then finishes with LED light therapy and lymphatic drainage.",
-      "It's the most results-driven facial on our menu, and it's gentle enough for every skin type, including sensitive skin. You'll walk out glowing and go right back to your day."
-    ],
-    "goodFor": [
-      "Congested pores and breakouts",
-      "Uneven tone and pigmentation",
-      "Dry, dehydrated or dull skin",
-      "Fine lines",
-      "Sensitive skin"
-    ],
-    "includes": [
-      "Lymphatic drainage",
-      "Exfoliation and a light chemical peel",
-      "Painless suction extractions",
-      "A serum chosen for your skin's needs",
-      "Red and blue LED light therapy",
-      "Antioxidants, peptides and hydration",
-      "Broad-spectrum SPF to finish"
-    ],
-    "steps": [
-      {
-        "title": "Exfoliate",
-        "text": "We gently lift away dead skin cells so fresh skin can shine through."
-      },
-      {
-        "title": "Loosen",
-        "text": "A mild acid peel softens the debris sitting in your pores."
-      },
-      {
-        "title": "Extract",
-        "text": "Painless suction clears pores without squeezing or redness."
-      },
-      {
-        "title": "Infuse",
-        "text": "Antioxidants and peptides flood your skin with hydration."
-      },
-      {
-        "title": "Light therapy",
-        "text": "Red light helps serums absorb and supports healthy cell renewal; blue light helps calm acne."
-      },
-      {
-        "title": "Protect",
-        "text": "We finish with a peptide serum and broad-spectrum sunscreen."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Is it right for my skin type?",
-        "a": "Yes. Hydrafacial is safe for all skin types, including sensitive skin."
-      },
-      {
-        "q": "How long does it take?",
-        "a": "About an hour, and there's no downtime. You can go straight back to your day."
-      },
-      {
-        "q": "How often should I come in?",
-        "a": "Once a month keeps your results going strong."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "$299, which includes everything listed above. Members can include it in the Platinum Elite plan."
-      }
-    ],
-    "bookUrl": "https://app.squareup.com/appointments/buyer/widget/ocooj7q0v3zovm/A4MX4PPRN71DQ",
-    "buyUrl": "https://square.link/u/ibJXbDAX",
-    "image": "/img/photos/hydrafacial.webp"
+ {
+  "slug": "hydrafacial",
+  "name": "Hydrafacial Syndeo",
+  "price": "299",
+  "metaTitle": "Hydrafacial Syndeo Treatment at In Bloom Med Spa | Lithia, FL",
+  "metaDescription": "Experience next-level skincare with the Hydrafacial Syndeo treatment at In Bloom Med Spa in Fishhawk, Lithia, FL. Tailored for radiant, youthful skin.",
+  "hero": {
+   "img": "hydrafacial",
+   "line1": "Hydrafacial Syndeo",
+   "line2": "Revolutionizing Skin Health"
   },
-  {
-    "slug": "diamondglow",
-    "name": "DiamondGlow Facial",
-    "short": "DiamondGlow",
-    "featured": true,
-    "price": "$250",
-    "duration": "About 60 minutes",
-    "downtime": "None",
-    "frequency": "Every 4–6 weeks",
-    "teaser": "The \"red carpet facial.\" Exfoliate, extract and infuse a custom serum for softer, brighter skin you can see right away.",
-    "intro": [
-      "DiamondGlow (you may have heard it called Dermalinfusion) does three things at once: a diamond tip gently resurfaces your skin, extractions clear your pores, and a serum picked just for you is infused right where it's needed.",
-      "Your skin looks softer, smoother and more hydrated the same day, and the results keep building with regular visits. It also includes a masque and a shoulder massage, because you deserve a moment to breathe."
-    ],
-    "goodFor": [
-      "Dull or rough texture",
-      "Hyperpigmentation",
-      "Acne-prone skin",
-      "Rosacea",
-      "Dryness and early signs of aging"
-    ],
-    "includes": [
-      "Skin assessment",
-      "Diamond-tip exfoliation",
-      "Deep pore cleanse and extractions",
-      "A serum chosen for your skin",
-      "Masque and shoulder massage",
-      "Finishing products",
-      "Optional light peel add-on"
-    ],
-    "steps": [
-      {
-        "title": "Assess",
-        "text": "We look closely at your skin to choose the right serum and intensity."
-      },
-      {
-        "title": "Resurface",
-        "text": "A diamond tip gently removes dead cells and refreshes the surface."
-      },
-      {
-        "title": "Extract & infuse",
-        "text": "Pores are cleared, then treated with a serum chosen for your skin."
-      },
-      {
-        "title": "Seal",
-        "text": "A protective finish locks in moisture so your glow lasts."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Is there downtime?",
-        "a": "None. Most people go right back to their day looking refreshed."
-      },
-      {
-        "q": "How often should I come in?",
-        "a": "Every 4–6 weeks, depending on your skin and goals, with good at-home care in between."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "$250. DiamondGlow is included in every membership plan."
-      }
-    ],
-    "bookUrl": "https://app.squareup.com/appointments/buyer/widget/u7pibbxxilkfpy/A4MX4PPRN71DQ",
-    "buyUrl": "https://square.link/u/8IGbfl9V",
-    "image": "/img/photos/diamondglow.webp"
+  "headline": "Experience Deep Renewal for Vibrant Clarity",
+  "intro": {
+   "paras": [
+    "The newest and most advanced Hydrafacial available, Hydrafacial Syndeo, is a non-invasive, non-surgical skin resurfacing procedure that combines medical technology with spa-like treatments to improve skin health. The treatment uses patented Vortex Technology to cleanse, exfoliate, extract, and hydrate the skin simultaneously. It also includes LED light therapy, lymphatic drainage, and advanced chemical exfoliation.",
+    "I consider this treatment more effective and results driven than a DiamondGlow or custom facial and is incredible for healing acne, reducing pigment and hydrating dry, dull skin."
+   ],
+   "img": "hydrafacial-treatment",
+   "alt": "Hydrafacial Syndeo treatment at In Bloom Med Spa",
+   "imgSide": "right",
+   "btn": {
+    "label": "Book Your Hydrafacial!",
+    "url": "https://app.squareup.com/appointments/buyer/widget/ocooj7q0v3zovm/A4MX4PPRN71DQ"
+   }
   },
-  {
-    "slug": "microneedling",
-    "name": "Microneedling",
-    "short": "Microneedling",
-    "featured": true,
-    "price": "From $325",
-    "duration": "30–60 minutes",
-    "downtime": "Minimal",
-    "frequency": "A series, 4–6 weeks apart",
-    "teaser": "Collagen induction therapy that helps soften fine lines, scars and texture from the inside out.",
-    "intro": [
-      "Microneedling (also called collagen induction therapy) uses tiny, controlled micro-channels to wake up your skin's natural repair process. Your skin answers by building fresh collagen and elastin, the building blocks of firm, smooth skin.",
-      "We use the medical-grade Rejuvapen NXT and pair each treatment with growth factors, PRX or exosomes depending on your goals. It's one of Jess's favorite treatments for real, lasting change."
-    ],
-    "goodFor": [
-      "Fine lines and wrinkles",
-      "Acne scars and other scars",
-      "Uneven texture",
-      "Enlarged pores",
-      "Loss of firmness"
-    ],
-    "options": [
-      {
-        "name": "Microneedling with Growth Factors",
-        "price": "$325",
-        "text": "Growth factors support collagen and elastin production for smoother, firmer skin."
-      },
-      {
-        "name": "Microneedling with PRX",
-        "price": "$450",
-        "text": "Paired with PRX for extra tightening and brightening."
-      },
-      {
-        "name": "Exosome Therapy (series of 3)",
-        "price": "$945",
-        "text": "A three-session series focused on deep skin regeneration and repair."
-      }
-    ],
-    "steps": [
-      {
-        "title": "Consult",
-        "text": "We assess your skin and build a plan around your goals."
-      },
-      {
-        "title": "Prep",
-        "text": "Your skin is cleansed and a numbing solution is applied for comfort."
-      },
-      {
-        "title": "Treat",
-        "text": "The Rejuvapen NXT creates micro-channels that kick-start healing."
-      },
-      {
-        "title": "Soothe",
-        "text": "Calming serums finish the treatment and nourish your skin."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Does it hurt?",
-        "a": "We numb your skin first, so most people feel only light pressure or a mild scratching sensation."
-      },
-      {
-        "q": "Is there downtime?",
-        "a": "Very little. Most people return to their normal routine right away, with some pinkness for a day or so."
-      },
-      {
-        "q": "How many sessions will I need?",
-        "a": "A series works best, spaced 4–6 weeks apart. We'll recommend a plan at your consultation."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "From $325 with growth factors, $450 with PRX, or $945 for a three-session exosome series."
-      }
-    ],
-    "bookUrl": "",
-    "buyUrl": "https://square.link/u/kpi0piF0",
-    "image": "/img/photos/microneedling.webp"
+  "why": {
+   "heading": "Why Choose Hydrafacial Syndeo?",
+   "img": "hydrafacial-treatment-2",
+   "alt": "Client receiving a Hydrafacial in Fishhawk",
+   "imgSide": "left",
+   "items": [
+    {
+     "t": "Deep Cleansing",
+     "d": "Dive into the experience with a gentle yet thorough cleansing that effectively removes impurities and layers of dead skin cells, paving the way for a fresh and invigorating complexion."
+    },
+    {
+     "t": "Hydration Boost",
+     "d": "Elevate your skin’s moisture levels with our deeply hydrating serums that leave your skin feeling luxuriously supple and plump."
+    },
+    {
+     "t": "Customizable Treatments",
+     "d": "Each session is tailored with specific serums to precisely target and address your skin concerns, whether it’s reducing fine lines, tackling acne, or correcting hyperpigmentation."
+    },
+    {
+     "t": "No Downtime",
+     "d": "Step out into the world immediately after your treatment with a revitalized and radiant glow, perfectly suited for any and every occasion."
+    }
+   ]
   },
-  {
-    "slug": "prx_derm_perfexion",
-    "name": "PRX Derm Perfexion",
-    "short": "PRX Derm Perfexion",
-    "featured": true,
-    "price": "$1,250 series",
-    "duration": "About 30 minutes",
-    "downtime": "None",
-    "frequency": "Weekly for 4–6 weeks, then boosters",
-    "teaser": "Non-surgical skin tightening and brightening with the benefits of a deep peel and none of the peeling.",
-    "intro": [
-      "PRX Derm Perfexion is a needle-free treatment that stimulates collagen using a blend of TCA, hydrogen peroxide and kojic acid, pressed gently into the skin. You get the benefits of a deep peel without the peeling, redness or downtime.",
-      "Many clients notice tighter, smoother skin after the very first session, and tone, elasticity and hydration keep improving with each treatment."
-    ],
-    "goodFor": [
-      "Sagging or crepey skin on the face and body",
-      "Pigment and sun spots",
-      "Fine lines and wrinkles",
-      "Acne scars and large pores",
-      "Stretch marks",
-      "Dull, dry skin"
-    ],
-    "options": [
-      {
-        "name": "PRX Derm Perfexion series (4–6 weekly treatments)",
-        "price": "$1,250",
-        "text": "Includes two take-home products: a WIQO smoothing serum and a moisturizing face cream."
-      },
-      {
-        "name": "PRX Booster",
-        "price": "$325",
-        "text": "A single treatment to keep your results going between series."
-      }
-    ],
-    "steps": [
-      {
-        "title": "Analyze",
-        "text": "We start with a detailed skin analysis and a plan made for you."
-      },
-      {
-        "title": "Apply",
-        "text": "The PRX solution is massaged into the skin with gentle pressure."
-      },
-      {
-        "title": "Repeat weekly",
-        "text": "Four to six weekly sessions build collagen and refine tone."
-      },
-      {
-        "title": "Maintain",
-        "text": "Occasional boosters keep your results going."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "How is this different from a regular peel?",
-        "a": "PRX gives you deep-peel benefits with no visible peeling, no redness and no social downtime."
-      },
-      {
-        "q": "How often will I come in?",
-        "a": "Once a week for 4–6 weeks, followed by occasional boosters."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "The series starts at $1,250 including take-home products. Boosters are $325."
-      }
-    ],
-    "bookUrl": "",
-    "buyUrl": "https://square.link/u/8RalKC3x",
-    "image": "/img/photos/prx.webp",
-    "results": [
-      "/img/results/prx-01.webp",
-      "/img/results/prx-02.webp",
-      "/img/results/prx-03.webp",
-      "/img/results/prx-04.webp",
-      "/img/results/prx-05.webp",
-      "/img/results/prx-06.webp",
-      "/img/results/prx-07.webp",
-      "/img/results/prx-08.webp",
-      "/img/results/prx-09.webp",
-      "/img/results/prx-10.webp",
-      "/img/results/prx-11.webp",
-      "/img/results/prx-12.webp"
-    ]
+  "steps": {
+   "heading": "Your Journey to Radiant Skin",
+   "items": [
+    {
+     "t": "Cleansing and Exfoliation",
+     "d": "Your treatment will commence with a gentle exfoliation that sweeps away dead skin cells, setting the stage for the rest of the transformative journey."
+    },
+    {
+     "t": "Acid Peel",
+     "d": "A mild acid peel delicately loosens stubborn dirt and debris within the pores, all without causing any irritation, preparing your skin for a deeper cleanse."
+    },
+    {
+     "t": "Extraction",
+     "d": "Utilizing painless suction, the Hydrafacial Syndeo device meticulously clears out the pores, ensuring a deep and effective cleanse."
+    },
+    {
+     "t": "Hydration",
+     "d": "Essential antioxidants and peptides are lovingly infused into your skin, nourishing it deeply and fortifying its natural defenses."
+    },
+    {
+     "t": "Red Light Therapy",
+     "d": "Red Light Therapy will help by infusing serums deep in the skin and help to repair your skin while boosting new cell growth. Red and blue light therapy will help heal acne."
+    },
+    {
+     "t": "Protection and Glow",
+     "d": "We conclude the treatment with a broad-spectrum sunscreen fused with a peptide-rich serum that not only protects but also enhances your skin’s natural glow."
+    }
+   ]
   },
-  {
-    "slug": "chemical_peel",
-    "name": "Chemical Peels",
-    "short": "Chemical Peel",
-    "featured": false,
-    "price": "$50–$325",
-    "duration": "Varies by peel",
-    "downtime": "A few days to a week",
-    "frequency": "Often done as a series",
-    "teaser": "Professional resurfacing peels, including the ZO 3-Step Peel, for clearer, more even skin.",
-    "intro": [
-      "A professional peel removes damaged outer layers of skin so healthier, brighter skin can come through. It speeds up cell renewal and supports new collagen, so your skin looks firmer and clearer, and results build with each treatment.",
-      "Every peel starts with a skin analysis, so we choose the right strength and products for you. You'll go home with clear aftercare instructions for the healing days."
-    ],
-    "goodFor": [
-      "Melasma and uneven pigment",
-      "Acne and acne scars",
-      "Fine lines and wrinkles",
-      "Rough texture",
-      "Enlarged pores"
-    ],
-    "options": [
-      {
-        "name": "ZO 3-Step Peel",
-        "price": "$325",
-        "text": "An exfoliating, repairing peel for melasma, acne, fine lines, rough texture and enlarged pores."
-      },
-      {
-        "name": "ZO 3-Step Peel (series of 3)",
-        "price": "$800",
-        "text": "Three peels for deeper, longer-lasting improvement in tone and clarity."
-      },
-      {
-        "name": "Custom peels",
-        "price": "From $50",
-        "text": "Lighter peels matched to your skin. Price depends on the peel and products used."
-      }
-    ],
-    "steps": [
-      {
-        "title": "Analyze",
-        "text": "We look at your skin and choose the right peel and strength."
-      },
-      {
-        "title": "Apply",
-        "text": "The peel is applied evenly and carefully by a trained professional."
-      },
-      {
-        "title": "Heal",
-        "text": "You'll get personalized aftercare to support your skin as it renews."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Does it hurt?",
-        "a": "You may feel some warmth or tingling, but discomfort is usually minimal. We're happy to talk through comfort options at your consultation."
-      },
-      {
-        "q": "How long is recovery?",
-        "a": "Anywhere from a few days to a week, depending on the strength of the peel."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "Between about $50 and $325 depending on the peel. The ZO 3-Step series of three is $800."
-      }
-    ],
-    "bookUrl": "",
-    "buyUrl": "https://square.link/u/bogHjp1q",
-    "image": "/img/photos/chemical-peel.webp"
+  "faq": {
+   "bg": "#000000",
+   "dark": true,
+   "img": "hydrafacial-syndeo-machine",
+   "alt": "Hydrafacial Syndeo machine",
+   "items": [
+    {
+     "q": "What skin types is Hydrafacial suitable for?",
+     "a": "The Hydrafacial Syndeo is uniquely suited for all skin types, including those with sensitive skin profiles."
+    },
+    {
+     "q": "How long does the treatment take?",
+     "a": "Each session takes only about an hour, making it an ideal choice for those seeking effective treatments within a tight schedule."
+    },
+    {
+     "q": "How often should I get a Hydrafacial?",
+     "a": "For optimal skin health and continuous radiance, we recommend scheduling a session once a month."
+    },
+    {
+     "q": "What does a Hydrafacial Syndeo cost?",
+     "a": "The price of the Hydrafacial Syndeo is $299 and includes lymphatic drainage, exfoliation, a light chemical peel, extractions, a skin specific serum, red light therapy, antioxidants, and hydration."
+    }
+   ]
   },
-  {
-    "slug": "dermaplaning",
-    "name": "Dermaplaning Facial",
-    "short": "Dermaplaning",
-    "featured": false,
-    "price": "$185",
-    "duration": "About 60 minutes",
-    "downtime": "None",
-    "frequency": "Every 3–4 weeks",
-    "teaser": "Gently removes dead skin and peach fuzz for instantly smoother, brighter skin.",
-    "intro": [
-      "Dermaplaning uses a sterile, surgical-grade blade to gently remove dead skin cells and fine facial hair (\"peach fuzz\"). The dirt and oil trapped in that fuzz go with it.",
-      "Your skin looks brighter and feels smoother right away, your skincare absorbs better, and makeup goes on beautifully. It's a great choice if you'd like exfoliation without chemicals."
-    ],
-    "goodFor": [
-      "Dull skin",
-      "Peach fuzz",
-      "Makeup that won't sit smoothly",
-      "Anyone who prefers non-chemical exfoliation"
-    ],
-    "includes": [
-      "Deep cleanse",
-      "Dermaplaning",
-      "Masque",
-      "Neck and scalp massage",
-      "Moisturizer, SPF and finishing products"
-    ],
-    "steps": [
-      {
-        "title": "Cleanse",
-        "text": "We thoroughly cleanse and prep your skin."
-      },
-      {
-        "title": "Exfoliate",
-        "text": "A sterile blade gently clears away dead skin and fine hair."
-      },
-      {
-        "title": "Nourish",
-        "text": "A masque, a neck and scalp massage, then moisturizer and SPF."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Will my hair grow back thicker?",
-        "a": "No. Fine facial hair grows back the same soft texture."
-      },
-      {
-        "q": "Is it right for all skin types?",
-        "a": "Yes, dermaplaning works for all skin types."
-      },
-      {
-        "q": "How often should I come in?",
-        "a": "Every 3–4 weeks keeps your skin smooth and bright."
-      },
-      {
-        "q": "What does it cost?",
-        "a": "$185 for the full dermaplaning facial."
-      }
-    ],
-    "bookUrl": "https://app.squareup.com/appointments/buyer/widget/v4861ovt7orpfl/A4MX4PPRN71DQ",
-    "buyUrl": "https://square.link/u/yoDZsrsg",
-    "image": "/img/photos/dermaplaning.webp"
+  "cta": {
+   "heading": "Ready to Experience the Best Skin of Your Life?",
+   "text": "Embark on your journey to flawless skin by booking your Hydrafacial Syndeo appointment today. Delve into a world where personalized skincare is not just promised—it’s delivered. Give us a call at 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book Hydrafacial Now!",
+    "url": "https://app.squareup.com/appointments/buyer/widget/ocooj7q0v3zovm/A4MX4PPRN71DQ"
+   }
   },
-  {
-    "slug": "body_program",
-    "name": "Body Program",
-    "short": "Body Program",
-    "featured": false,
-    "price": "By consultation",
-    "duration": "Varies",
-    "downtime": "Varies by treatment",
-    "frequency": "Monthly is a great rhythm",
-    "teaser": "Treatments for scars, stretch marks, texture and thinning hair, plus restorative body care.",
-    "intro": [
-      "Your skin doesn't stop at your jawline. Our Body Program brings the same results-focused care to scars, stretch marks, uneven texture and thinning hair, along with treatments that hydrate and restore.",
-      "Because every body and every goal is different, we start with a personal consultation and build your plan from there."
-    ],
-    "goodFor": [
-      "Scars and stretch marks",
-      "Uneven body texture",
-      "Thinning hair on the scalp",
-      "Dry, dehydrated skin"
-    ],
-    "options": [
-      {
-        "name": "Scar, texture & stretch mark treatment",
-        "price": "By consultation",
-        "text": "Microneedling combined with PRX Derm Perfexion and exosomes to stimulate collagen and support healing."
-      },
-      {
-        "name": "Scalp hair restoration",
-        "price": "By consultation",
-        "text": "Microneedling and microchanneling of the scalp with exosomes, focused on thinning areas."
-      },
-      {
-        "name": "Body wraps, scrubs & hydration",
-        "price": "By consultation",
-        "text": "Detoxifying wraps and scrubs, nourishing creams and oils, and therapeutic massage with optional aromatherapy."
-      }
-    ],
-    "steps": [
-      {
-        "title": "Consult",
-        "text": "We talk through your goals and look at the areas you'd like to treat."
-      },
-      {
-        "title": "Plan",
-        "text": "Together we choose the right treatments and timing."
-      },
-      {
-        "title": "Treat & rest",
-        "text": "Your treatment, followed by time to rest and personal care recommendations."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "What does it cost?",
-        "a": "It depends on the area, the treatment and the products used. We'll give you clear pricing at your consultation."
-      },
-      {
-        "q": "How often should I come in?",
-        "a": "Once a month is a great rhythm for most people, but we'll tailor it to your goals."
-      }
-    ],
-    "bookUrl": "",
-    "buyUrl": "",
-    "image": "/img/photos/body-program.webp"
-  }
+  "buyNow": "https://square.link/u/ibJXbDAX"
+ },
+ {
+  "slug": "microneedling",
+  "name": "Microneedling",
+  "price": "325",
+  "metaTitle": "Microneedling Services | Advanced Skin Rejuvenation at In Bloom Med Spa, Fishhawk",
+  "metaDescription": "Revitalize your skin with professional Microneedling at In Bloom Med Spa in Fishhawk, Lithia. Discover our customized treatments for smoother, firmer, younger-looking skin.",
+  "hero": {
+   "img": "microneedling",
+   "line1": "Microneedling",
+   "line2": "Unlock Your Skin's Potential"
+  },
+  "headline": "Stimulate Renewal, Reveal Radiance",
+  "intro": {
+   "paras": [
+    "The purpose of Microneedling, also known as Collagen Induction Therapy, is to generate new collagen by waking up the fibroblast through introducing healing to tiny wounds triggering the skin's own repair system. This will help minimize texture and pores, reduce fine lines and wrinkles and tighten the skin. Microneedling is my favorite monthly treatment for anti-aging!",
+    "I love to pair Microneedling with treatments such as PRX Derm Perfexion for incredible results! To speed up collagen and elastin production I love to introduce Growth Factors and Exosomes. Both derived from human fibroblast. I also provide clients with product options such as antioxidants and peptides.",
+    "Rejuvapen NXT is a medical-grade, state-of-the-art precision micro-needling device. It helps your skin become firmer and regain its elasticity. Fine lines and wrinkles are visibly reduced, pores become finer, circulation is stimulated, and the overall condition of your skin improves."
+   ],
+   "img": "microneedling-treatment",
+   "alt": "Microneedling treatment with the Rejuvapen NXT",
+   "imgSide": "left",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "why": {
+   "heading": "Why Choose Microneedling?",
+   "img": "microneedling-treatment-2",
+   "alt": "Microneedling session at In Bloom Med Spa",
+   "imgSide": "right",
+   "items": [
+    {
+     "t": "Deep Collagen Activation",
+     "d": "Experience profound skin revitalization as Microneedling activates your natural collagen and elastin production, filling in fine lines and diminishing scars."
+    },
+    {
+     "t": "Precision Targeting",
+     "d": "Each treatment is customized to target your specific skin issues, whether it’s aging signs, texture irregularities, or enlarged pores."
+    },
+    {
+     "t": "Enhanced Product Absorption",
+     "d": "Post-treatment, your skin is primed to absorb the nutrients from skincare products more effectively, maximizing their benefits."
+    },
+    {
+     "t": "Minimal Downtime",
+     "d": "Return to your daily routine immediately with minimal to no downtime, sporting a fresh, radiant complexion."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "Your Path to Radiant Skin",
+   "items": [
+    {
+     "t": "Personalized Consultation",
+     "d": "Your journey begins with a thorough assessment to customize your Microneedling treatment."
+    },
+    {
+     "t": "Tailored Skin Prep",
+     "d": "The skin is cleansed and prepped with a numbing solution to ensure comfort."
+    },
+    {
+     "t": "Microneedling Session",
+     "d": "A specialized device gently punctures the skin, activating your internal healing process."
+    },
+    {
+     "t": "Soothing Recovery",
+     "d": "We conclude with the application of soothing serums to calm the skin and boost the regenerative process."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#d9d9d9",
+   "dark": false,
+   "imgBelow": "rejuvapen-nxt",
+   "alt": "Rejuvapen NXT microneedling device",
+   "items": [
+    {
+     "q": "What skin types benefit from Microneedling?",
+     "a": "Microneedling is suitable for all skin types and particularly effective for aging skin, scars, and uneven textures."
+    },
+    {
+     "q": "How long does a session take?",
+     "a": "Each session is efficiently completed within 30-60 minutes, depending on the area treated."
+    },
+    {
+     "q": "How frequently should I undergo treatment?",
+     "a": "For optimal results, we recommend a series of treatments spaced 4-6 weeks apart."
+    },
+    {
+     "q": "How much is a Microneedling Treatment?",
+     "a": "The cost of a Microneedling treatment can vary depending on the type of product used during treatment. Be it basic peptides, Growth Factors, or Exosomes, we can customize a treatment to suit your needs."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Experience Microneedling at In Bloom Med Spa!",
+   "text": "Ready to unlock the secret to naturally youthful skin? Schedule your Microneedling appointment today and step into the future of personalized skincare. Contact us at 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "buyNow": "https://square.link/u/kpi0piF0"
+ },
+ {
+  "slug": "diamondglow",
+  "name": "DiamondGlow",
+  "price": "250",
+  "metaTitle": "DiamondGlow Treatments | In Bloom Med Spa, Fishhawk, Lithia",
+  "metaDescription": "Experience the DiamondGlow difference at In Bloom Med Spa in Fishhawk, Lithia. Our advanced facial rejuvenates, hydrates, and revitalizes your skin with targeted serums.",
+  "hero": {
+   "img": "diamondglow",
+   "line1": "DiamondGlow",
+   "line2": "A Radiant Complexion Awaits"
+  },
+  "headline": "Unlock Your Skin’s Luminous Potential",
+  "intro": {
+   "paras": [
+    "DiamondGlow (formerly known as Dermalinfusion) is a non-invasive skincare treatment that exfoliates your skin with a diamond tip, sucks away dirt and debris, and infuses your skin with a custom serum. It's incredible for treating a variety of skin issues, such as hyperpigmentation, acne and rosacea.",
+    "The DiamondGlow Facial is regularly called the \"Red Carpet Facial\" because there is no downtime and clients say that they see immediate results including softer skin, clean and more hydrated \"glowing\" skin. I would consider the treatment a custom facial because it also includes extractions, a masque, shoulder massage and is paired beautifully with a light peel. This treatment is recommended monthly for optimal results and is tailored to each client's skin needs with at-home care for continued results."
+   ],
+   "img": "diamondglow-treatment",
+   "alt": "DiamondGlow facial at In Bloom Med Spa",
+   "imgSide": "right",
+   "btn": {
+    "label": "Book Your DiamondGlow",
+    "url": "https://app.squareup.com/appointments/buyer/widget/u7pibbxxilkfpy/A4MX4PPRN71DQ"
+   }
+  },
+  "why": {
+   "heading": "Why DiamondGlow?",
+   "img": "diamondglow-treatment-2",
+   "alt": "DiamondGlow treatment in Lithia, FL",
+   "imgSide": "left",
+   "items": [
+    {
+     "t": "3-in-1 Technology",
+     "d": "Simultaneously exfoliates, extracts, and infuses the skin with condition-specific serums for a comprehensive treatment."
+    },
+    {
+     "t": "Customized Serums",
+     "d": "Targeted formulations address specific skin concerns such as dryness, aging, and acne, providing personalized care."
+    },
+    {
+     "t": "Instant and Cumulative Results",
+     "d": "Enjoy luminous skin immediately after your treatment with improvements that continue to develop with regular sessions."
+    },
+    {
+     "t": "No Downtime",
+     "d": "Perfect for any schedule, this treatment allows you to return to your day immediately with no recovery time needed."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The DiamondGlow Experience",
+   "items": [
+    {
+     "t": "Skin Assessment",
+     "d": "A personalized skin analysis to determine the right serums and intensity for your skin type."
+    },
+    {
+     "t": "Diamond Tip Exfoliation",
+     "d": "Gently resurfaces the skin, removing dead cells and rejuvenating the outer layer."
+    },
+    {
+     "t": "Targeted Extractions and Infusions",
+     "d": "While the pores are open, the skin is infused with potent serums tailored to your specific skin needs."
+    },
+    {
+     "t": "Protective Finish",
+     "d": "Concludes with a protective layer that seals in moisture and provides long-lasting radiance."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#808080",
+   "dark": true,
+   "img": "diamondglow-machine",
+   "alt": "DiamondGlow machine",
+   "items": [
+    {
+     "q": "Who is the ideal candidate for DiamondGlow?",
+     "a": "Anyone seeking a comprehensive facial treatment that offers hydration, anti-aging, and clarity."
+    },
+    {
+     "q": "How often should I get a DiamondGlow treatment?",
+     "a": "For best results, we recommend a treatment every 4-6 weeks, depending on your skin type and goals."
+    },
+    {
+     "q": "What does a DiamondGlow facial cost?",
+     "a": "A DiamondGlow facial is $250 and includes a deep pore cleanse, exfoliation, skin specific serum, extractions, masque, massage, and customized finishing treatment products."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Revitalize Your Skin with DiamondGlow",
+   "text": "Ready for skin that sparkles with clarity and health? Book your DiamondGlow session at In Bloom Med Spa today and unveil a fresher, more vibrant you. Contact us at 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book DiamondGlow Now!",
+    "url": "https://app.squareup.com/appointments/buyer/widget/u7pibbxxilkfpy/A4MX4PPRN71DQ"
+   }
+  },
+  "buyNow": "https://square.link/u/8IGbfl9V"
+ },
+ {
+  "slug": "prx_derm_perfexion",
+  "name": "PRX Derm Perfexion",
+  "price": "1250",
+  "metaTitle": "PRX Derm Perfexion | Non-Invasive Skin Treatment in Fishhawk, Lithia",
+  "metaDescription": "Revitalize your skin with PRX Derm Perfexion at In Bloom Med Spa in Fishhawk, Lithia. Experience transformative results without downtime.",
+  "hero": {
+   "img": "prx",
+   "line1": "PRX Derm Perfexion",
+   "line2": "Instantly Transform Your Skin"
+  },
+  "headline": "Revitalize Your Skin With Zero Downtime Required",
+  "intro": {
+   "paras": [
+    "PRX Derm Perfexion is a chemical collagen stimulator made with TCA (trichloroacetic acid), hydrogen peroxide, and kojic acid.",
+    "PRX is applied with pressure which helps it to penetrate deep into the skin to remove pigment and help smooth out fine lines and wrinkles. This treatment is amazing for tightening sagging skin on the face and body, reducing acne scars, large pores, stretch marks and dull dry skin.",
+    "This is a 4 week treatment that takes about 30 minutes! You will see instant glowing results! You will also receive two products to take home with you. A serum and cream that you will use for the remainder of the treatment."
+   ],
+   "img": "prx-derm-perfexion-treatment",
+   "alt": "PRX Derm Perfexion treatment at In Bloom Med Spa",
+   "imgSide": "left",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "why": {
+   "heading": "Why Choose PRX Derm Perfexion?",
+   "img": "prx-derm-perfexion-treatment-2",
+   "alt": "PRX Derm Perfexion application",
+   "imgSide": "right",
+   "items": [
+    {
+     "t": "No Peeling, Just Results",
+     "d": "Unlike traditional peels, PRX Derm Perfexion enhances your skin without any visible peeling, allowing for a treatment with no social downtime."
+    },
+    {
+     "t": "Immediate Improvement",
+     "d": "See noticeable results in skin tightness and texture right after the first treatment."
+    },
+    {
+     "t": "Long-Term Benefits",
+     "d": "With regular treatments, PRX Derm Perfexion progressively improves skin tone, elasticity, and hydration."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The PRX Derm Perfexion Process",
+   "img": "prx-derm-perfexion-treatment-3",
+   "alt": "PRX Derm Perfexion process",
+   "imgSide": "left",
+   "items": [
+    {
+     "t": "Customized Consultation",
+     "d": "Start with a detailed skin analysis to tailor the treatment specifically to your needs."
+    },
+    {
+     "t": "Targeted Application",
+     "d": "The PRX-T33 solution is applied using a technique that maximizes absorption and effectiveness without damaging the skin."
+    },
+    {
+     "t": "Activation and Nourishment",
+     "d": "The formula works to stimulate deep tissue regeneration while nourishing the skin’s surface."
+    }
+   ]
+  },
+  "beforeAfter": {
+   "heading": "See the Transformation: Before and After PRX Derm Perfexion",
+   "img": "prx-before-after",
+   "paras": [
+    "Experience the visible impact of PRX Derm Perfexion through our collection of before and after photos.",
+    "Each image captures the significant improvements in skin texture, tone, and overall appearance, highlighting the transformative effects of this no-downtime treatment.",
+    "Witness how PRX Derm Perfexion revitalizes skin by addressing fine lines, wrinkles, and other signs of aging, making it possible to achieve a fresher, younger look effortlessly."
+   ],
+   "results": [
+    "prx-01",
+    "prx-02",
+    "prx-03",
+    "prx-04",
+    "prx-05",
+    "prx-06",
+    "prx-07",
+    "prx-08",
+    "prx-09",
+    "prx-10",
+    "prx-11",
+    "prx-12"
+   ]
+  },
+  "faq": {
+   "bg": "#ffffff",
+   "dark": false,
+   "img": "prx-products",
+   "alt": "PRX-T33 and WIQO take-home products",
+   "items": [
+    {
+     "q": "What makes PRX Derm Perfexion different from other peels?",
+     "a": "It offers the benefits of a deep chemical peel without the peeling, redness, and downtime."
+    },
+    {
+     "q": "How often should I undergo PRX Derm Perfexion treatment?",
+     "a": "PRX Derm Perfexion is a weekly 4-6 week treatment that takes 30 minutes. After your treatment plan is finished it is recommended to have boosters (single treatments)."
+    },
+    {
+     "q": "How much does a PRX treatment cost?",
+     "a": "The cost of PRX starts at $1250 and consists of 4 to 6 weekly treatments, and includes 2 medical grade products (WIQO smoothing serum and moisturizing face cream) to use at home throughout the treatment window."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Rediscover Your Skin’s Youthful Radiance",
+   "text": "Unlock the potential of your skin with PRX Derm Perfexion at In Bloom Med Spa. Schedule your appointment today and experience a revolutionary treatment that delivers unparalleled results without interruption to your daily life. Call us at 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "buyNow": "https://square.link/u/8RalKC3x"
+ },
+ {
+  "slug": "chemical_peel",
+  "name": "Chemical Peel",
+  "price": "50",
+  "metaTitle": "Professional Chemical Peels | Transform Your Skin at In Bloom Med Spa, Fishhawk",
+  "metaDescription": "Reveal younger, healthier-looking skin with our expert Chemical Peels at In Bloom Med Spa in Fishhawk, Lithia. Tailored treatments for dramatic results.",
+  "hero": {
+   "img": "chemical-peel",
+   "line1": "Chemical Peel",
+   "line2": "Unveil Youthful, Vibrant Skin"
+  },
+  "headline": "Advanced Skin Resurfacing with Professional Chemical Peels",
+  "intro": {
+   "paras": [
+    "Transform your skin with a Chemical Peel at In Bloom Med Spa. Our peels are designed to address a wide range of skin concerns, from fine lines and wrinkles to acne scars and uneven pigmentation. By removing damaged outer layers of skin, Chemical Peels stimulate the regeneration of a fresh, new layer, resulting in smoother, more youthful skin."
+   ],
+   "img": "chemical-peel-treatment",
+   "alt": "Chemical peel application at In Bloom Med Spa",
+   "imgSide": "left",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "why": {
+   "heading": "Why Chemical Peels?",
+   "img": "chemical-peel-treatment-2",
+   "alt": "Professional chemical peel in Lithia, FL",
+   "imgSide": "right",
+   "items": [
+    {
+     "t": "Targeted Treatment",
+     "d": "Customize your peel to address specific skin conditions, achieving dramatic improvements in texture and tone."
+    },
+    {
+     "t": "Accelerated Cell Renewal",
+     "d": "Encourages the shedding of old skin, promoting new cell growth and collagen production for firmer, clearer skin."
+    },
+    {
+     "t": "Long-Lasting Results",
+     "d": "Enjoy a rejuvenated complexion that continues to improve with each treatment."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The Chemical Peel Process",
+   "items": [
+    {
+     "t": "Personalized Skin Analysis",
+     "d": "Each treatment begins with a comprehensive analysis to choose the appropriate peel for your skin type and goals."
+    },
+    {
+     "t": "Expert Application",
+     "d": "Our trained professionals apply the peel evenly to maximize results while ensuring safety."
+    },
+    {
+     "t": "Post-Peel Care",
+     "d": "After the peel, specific instructions will be provided to care for your skin, ensuring optimal healing and results."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#d8ebf0",
+   "dark": false,
+   "items": [
+    {
+     "q": "Are Chemical Peels painful?",
+     "a": "There may be mild discomfort during the peel, but this is generally minimal. Comfort measures can be discussed during your consultation."
+    },
+    {
+     "q": "What is the recovery time for a Chemical Peel?",
+     "a": "Recovery can vary based on the strength of the peel, but typically ranges from a few days to a week."
+    },
+    {
+     "q": "What does a Chemical Peel cost?",
+     "a": "Prices for Chemical Peels can range from as low as $50 up to $325 depending on the type of products and chemical peel you choose."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Revitalize Your Skin with a Chemical Peel",
+   "text": "Unlock the potential of your skin with a professional Chemical Peel at In Bloom Med Spa. Contact us today to schedule your consultation and begin your journey to a clearer, more youthful complexion. Call 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "buyNow": "https://square.link/u/bogHjp1q"
+ },
+ {
+  "slug": "dermaplaning",
+  "name": "Dermaplaning",
+  "price": "185",
+  "metaTitle": "Dermaplaning Services | Gentle Exfoliation at In Bloom Med Spa, Fishhawk",
+  "metaDescription": "Achieve a flawless complexion with gentle and effective Dermaplaning at In Bloom Med Spa in Fishhawk, Lithia. Reveal brighter, smoother skin instantly.",
+  "hero": {
+   "img": "dermaplaning",
+   "line1": "Dermaplaning",
+   "line2": "Flawless Skin Starts Here"
+  },
+  "headline": "Gentle Exfoliation for a Radiant Complexion!",
+  "intro": {
+   "paras": [
+    "Unlock the secret to a flawless complexion with Dermaplaning at In Bloom Med Spa. This gentle, non-invasive treatment expertly removes dead skin cells and peach fuzz, enhancing your skin's natural brightness and creating a smooth canvas for makeup and skincare products. Suitable for all skin types, Dermaplaning is the perfect solution for anyone looking to achieve a photo-ready finish without harsh chemicals or downtime."
+   ],
+   "img": "dermaplaning-treatment",
+   "alt": "Dermaplaning facial at In Bloom Med Spa",
+   "imgSide": "right",
+   "btn": {
+    "label": "Book Dermaplaning Facial",
+    "url": "https://app.squareup.com/appointments/buyer/widget/v4861ovt7orpfl/A4MX4PPRN71DQ"
+   }
+  },
+  "why": {
+   "heading": "Why Dermaplaning?",
+   "img": "dermaplaning-treatment-2",
+   "alt": "Dermaplaning treatment in Fishhawk",
+   "imgSide": "left",
+   "items": [
+    {
+     "t": "Instantly Smoother Skin",
+     "d": "Removes soft facial hair that traps dirt and oils to reveal a smoother and more vibrant skin surface."
+    },
+    {
+     "t": "Enhances Skincare Efficacy",
+     "d": "By removing the outermost layer of dead skin, products penetrate more deeply and effectively."
+    },
+    {
+     "t": "No Recovery Time Needed",
+     "d": "Enjoy glowing results immediately after the treatment with no need to take time off from your busy schedule."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The Dermaplaning Experience",
+   "items": [
+    {
+     "t": "Thorough Cleansing",
+     "d": "Your skin is carefully cleansed to prepare for the treatment."
+    },
+    {
+     "t": "Precise Exfoliation",
+     "d": "A sterile, surgical-grade blade is skillfully used to gently \"shave\" the skin's surface, removing dead skin cells and fine hairs."
+    },
+    {
+     "t": "Hydration and Protection",
+     "d": "Following exfoliation, the skin is treated with a nourishing moisturizer and sun protection to maintain its health and glow."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#d9d9d9",
+   "dark": false,
+   "items": [
+    {
+     "q": "Is Dermaplaning suitable for all skin types?",
+     "a": "Yes, it is safe and beneficial for all skin types, particularly those looking for a non-chemical exfoliation method."
+    },
+    {
+     "q": "How often can I have Dermaplaning done?",
+     "a": "To maintain the smooth and luminous effects, we recommend scheduling a session every 3-4 weeks."
+    },
+    {
+     "q": "What does a Dermaplaning facial cost?",
+     "a": "A Dermaplaning facial is $185 and includes a deep cleanse, dermaplaning, masque, neck and scalp massage, and finishing treatment products."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Experience Silky-Smooth Skin Today",
+   "text": "Step into In Bloom Med Spa for a Dermaplaning session and walk out ready to face the world with confidence and radiance. Book your appointment today at 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book Dermaplaning Now!",
+    "url": "https://app.squareup.com/appointments/buyer/widget/v4861ovt7orpfl/A4MX4PPRN71DQ"
+   }
+  },
+  "buyNow": "https://square.link/u/yoDZsrsg"
+ },
+ {
+  "slug": "body_program",
+  "name": "Body Treatments",
+  "price": "",
+  "metaTitle": "Luxury Spa Body Treatments | Rejuvenate & Relax at In Bloom Med Spa, Fishhawk",
+  "metaDescription": "Indulge in ultimate relaxation with our luxury Spa Body Treatments at In Bloom Med Spa in Fishhawk, Lithia. From detoxifying wraps to soothing massages, discover a sanctuary for your body and mind.",
+  "hero": {
+   "img": "body-program",
+   "line1": "Body Treatments",
+   "line2": "Embrace Total Body Wellness"
+  },
+  "headline": "Indulge in the Ultimate Spa Experience",
+  "intro": {
+   "paras": [
+    "At In Bloom Med Spa, our body treatments are meticulously designed to deliver transformative, results-driven outcomes. Our body treatments are designed to detoxify, hydrate and relax your body, providing a comprehensive wellness experience.",
+    "We also specialize in minimizing scars and reducing stretch marks, using the latest advancements in skincare technology.",
+    "Our signature approach combines the power of Microneedling with PRX Derm Perfexion and Exosomes, delivering exceptional results that smooth out scars and improve skin texture. This powerful combination stimulates collagen production and accelerates skin healing, leaving you with visibly smoother, rejuvenated skin. In addition to our scar and texture treatments, we also offer cutting-edge hair restoration services.",
+    "By utilizing Microneedling and microchanneling techniques on the scalp, paired with the application of exosomes, we can effectively stimulate hair growth and improve scalp health. This innovative treatment targets thinning areas and promotes the natural regrowth of hair, providing our clients with a fuller, more vibrant look. At In Bloom Med Spa, we are committed to helping you achieve your aesthetic goals with the most advanced and effective treatments available."
+   ],
+   "img": "body-treatment",
+   "alt": "Body treatment at In Bloom Med Spa",
+   "imgSide": "right",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "why": {
+   "heading": "Why Choose Our Spa Body Treatments?",
+   "img": "body-treatment-2",
+   "alt": "Spa body treatment in Fishhawk",
+   "imgSide": "left",
+   "items": [
+    {
+     "t": "Comprehensive Detoxification",
+     "d": "Utilize the purifying properties of our body wraps and scrubs to remove toxins and impurities from your skin."
+    },
+    {
+     "t": "Deep Hydration",
+     "d": "Experience the moisturizing benefits of creams and oils that leave your skin feeling soft, supple, and revitalized."
+    },
+    {
+     "t": "Stress Relief",
+     "d": "Our treatments provide not only physical benefits but also mental relaxation, helping to reduce stress and rejuvenate your spirit."
+    },
+    {
+     "t": "Customized Experiences",
+     "d": "From aromatherapy enhancements to therapeutic massage techniques, every aspect of your treatment is selected to suit your preferences and wellness goals."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The Spa Body Treatment Experience",
+   "items": [
+    {
+     "t": "Personalized Consultation",
+     "d": "Begin with a consultation to discuss your skin concerns and treatment goals."
+    },
+    {
+     "t": "Treatment Selection",
+     "d": "Choose from a variety of treatments such as body wraps, scrubs, massages, and more."
+    },
+    {
+     "t": "Relaxing Application",
+     "d": "Enjoy the soothing application of high-quality, nourishing products."
+    },
+    {
+     "t": "Rest and Recovery",
+     "d": "Relax in our serene setting while the treatments work their magic, concluding with recommendations for continued skin care."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#efefef",
+   "dark": false,
+   "items": [
+    {
+     "q": "What are the benefits of Spa Body Treatments?",
+     "a": "Beyond improving skin tone and texture, our treatments help in relaxation, stress reduction, and overall mental and physical rejuvenation."
+    },
+    {
+     "q": "How often should I schedule a Spa Body Treatment?",
+     "a": "We recommend a body treatment once a month as part of a regular wellness routine, but sessions can be scheduled more frequently depending on personal needs and goals."
+    },
+    {
+     "q": "What does a Spa Body Treatment cost?",
+     "a": "Prices for our Spa Body Treatments vary pretty substantially depending on what your needs are, what products you wish to use, and how much product is used. Please reach out to us and we'd be happy to discuss all of the options available."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Your Sanctuary for Relaxation and Rejuvenation",
+   "text": "Immerse yourself in the soothing ambiance of In Bloom Med Spa and let us pamper you with our Spa Body Treatments. Whether you’re seeking to unwind, detoxify, or simply enjoy a day of indulgence, we are here to provide an unparalleled experience. Book your appointment today to discover the path to total body wellness. Call 813-990-0063 or click the button below to book a consultation today!",
+   "btn": {
+    "label": "Book A Consultation",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "buyNow": ""
+ }
 ]

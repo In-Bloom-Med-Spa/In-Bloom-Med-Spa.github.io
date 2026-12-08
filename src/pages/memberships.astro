@@ -1,47 +1,19 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import CtaBand from "../components/CtaBand.astro";
+import Plans from "../components/Plans.astro";
 import m from "../data/memberships.json";
 ---
-<Base title="Memberships" description="Flexible, no-pressure skincare memberships at In Bloom Med Spa in Lithia FL. Monthly DiamondGlow, Microneedling or Hydrafacial plus 10–15% off. Share with friends and family. From $199/month.">
-  <section class="section cream">
-    <div class="wrap narrow center">
-      <span class="kicker">Memberships</span>
-      <h1>Skin care that fits your life</h1>
-      <Swoosh />
-      <p class="lead">{m.intro}</p>
-    </div>
+<Base
+  title="Membership Plans | In Bloom Med Spa, Fishhawk, Lithia FL"
+  description="Save on DiamondGlow, Microneedling and Hydrafacial treatments with In Bloom Med Spa membership plans in Fishhawk, Lithia. Share treatments with friends and family."
+  hero={{ img: "treatments", line1: "Memberships", line2: "Save On Every Visit", alt: "In Bloom Med Spa membership treatments" }}
+  interest="Membership Plans"
+>
+  <h2 class="headline">{m.sub}</h2>
+  <section class="wrap block">
+    <p>{m.intro}</p>
+    <Plans />
+    <h3 class="section-title">{m.outroHeading}</h3>
+    <p>{m.outro}</p>
   </section>
-
-  <section class="section">
-    <div class="wrap grid three plans">
-      {m.plans.map((p) => (
-        <article class={`card plan ${p.highlight ? "hl" : ""}`}>
-          {p.highlight && <span class="flag">Most loved</span>}
-          <h2>{p.name}</h2>
-          <p class="price"><span>{p.price}</span>{p.period}</p>
-          <ul class="checklist">{p.perks.map((k) => <li>{k}</li>)}</ul>
-          <a class={`btn ${p.highlight ? "" : "ghost"}`} href={p.joinUrl} target="_blank" rel="noopener">Join {p.name}</a>
-        </article>
-      ))}
-    </div>
-    <div class="wrap narrow center" style="margin-top:3rem">
-      <h2>How it works</h2>
-      <p>Pick the plan that fits, join securely online and book your first treatment. Each month you'll have a treatment waiting for you, and you'll save on everything else, products included on Gold Plus and Platinum Elite. Can't make it in this month? Share your treatment with a friend or family member.</p>
-      <p class="note">Questions about a plan? Call or text us at (813) 990-0063. We're happy to help you choose. There's never any pressure.</p>
-    </div>
-  </section>
-  <CtaBand title="Not sure which plan is right?" text="Come in for a consultation. We'll look at your skin and goals together and tell you honestly which plan, if any, makes sense for you." />
 </Base>
-<style>
-  .plans { align-items: stretch; }
-  .plan { position: relative; text-align: left; }
-  .plan h2 { font-size: 2rem; margin-bottom: .2rem; }
-  .plan .price { font-size: 1rem; color: var(--ink-soft); margin-bottom: 1.4rem; }
-  .plan .price span { font-family: var(--font-display); font-size: 3rem; color: var(--ink); margin-right: .2rem; }
-  .plan .btn { margin-top: auto; }
-  .plan .checklist { margin-bottom: 1.8rem; }
-  .hl { border: 2px solid var(--blush); box-shadow: var(--shadow); background: linear-gradient(180deg, var(--blush-light), #fff 40%); }
-  .flag { position: absolute; top: -14px; left: 2rem; background: var(--ink); color: #fff; font-family: var(--font-kicker); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; padding: .35rem .9rem; border-radius: 999px; }
-</style>

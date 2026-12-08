@@ -1,56 +1,42 @@
 ---
+// Grey "Fill out the form below" band + footer with logo, contact info and map — on every page, as on the original.
 import site from "../data/site.json";
-import services from "../data/services.json";
+const { formHeading = "Fill out the form below for more information about the Spa.", interest = "" } = Astro.props;
+const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---
+<section class="contact-band" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">{formHeading}</h2>
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
+      <input type="hidden" name="subject" value="New message from inbloommedspa.com" />
+      <input type="hidden" name="from_name" value="In Bloom website" />
+      <input type="hidden" name="redirect" value={`${site.url}/thank-you`} />
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div><label for="cf-name">Name *</label><input id="cf-name" name="name" required autocomplete="name" /></div>
+      <div><label for="cf-email">Email *</label><input id="cf-email" name="email" type="email" required autocomplete="email" /></div>
+      <div><label for="cf-phone">Phone *</label><input id="cf-phone" name="phone" type="tel" required autocomplete="tel" /></div>
+      <div>
+        <label for="cf-interest">What kind of treatments are you interested in? *</label>
+        <select id="cf-interest" name="interest" required>
+          {site.contactInterests.map((i) => <option selected={i === interest}>{i}</option>)}
+        </select>
+      </div>
+      <div><label for="cf-msg">Let us know how else we can help</label><textarea id="cf-msg" name="message"></textarea></div>
+      <button class="btn dark" type="submit">Submit</button>
+    </form>
+  </div>
+</section>
 <footer class="site-footer">
-  <div class="wrap cols">
-    <div>
-      <img src="/img/logo-white-800.png" alt="In Bloom Aesthetics + Med Spa" width="800" height="290" class="flogo" loading="lazy" />
-      <p class="tag">Grow. Heal. Bloom.</p>
-      <p>Results-driven skincare and medical aesthetics in Fishhawk Ranch, Lithia, serving Riverview, Valrico, Brandon and the surrounding communities.</p>
+  <div class="foot">
+    <div class="logo-col"><a href="/"><img src="/img/logo-black.webp" alt="In Bloom Aesthetics + Med Spa" width="285" height="100" loading="lazy" /></a></div>
+    <div class="info">
+      <p><a href={site.phoneHref}>{site.phone}</a></p>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p>{site.address.street.replace(", Suite", ". STE")}, {site.address.city}, {site.address.state} {site.address.zip}</p>
     </div>
-    <div>
-      <h2 class="fh">Visit</h2>
-      <address>
-        {site.address.street}<br />{site.address.city}, {site.address.state} {site.address.zip}
-      </address>
-      <p><a href={site.phoneHref}>{site.phone}</a><br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
-    </div>
-    <div>
-      <h2 class="fh">Treatments</h2>
-      <ul>{services.map((s) => <li><a href={`/${s.slug}`}>{s.short}</a></li>)}</ul>
-    </div>
-    <div>
-      <h2 class="fh">In Bloom</h2>
-      <ul>
-        <li><a href="/memberships">Memberships</a></li>
-        <li><a href="/team">Meet the Team</a></li>
-        <li><a href="/about">Our Story</a></li>
-        <li><a href="/in_bloom_institute">Skincare Institute</a></li>
-        <li><a href="/treatment_room_rentals">Room Rentals</a></li>
-        <li><a href="/gift_cards">Gift Cards</a></li>
-        <li><a href="/contact">Contact</a></li>
-      </ul>
-    </div>
+    <div class="map"><iframe src={mapSrc} title="Map to In Bloom Med Spa, 16637 Fishhawk Blvd, Lithia FL" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </div>
-  <div class="wrap legal">
-    <span>© {year} In Bloom Aesthetics + Med Spa · Medical Director: Ismael Beloso, D.O.</span>
-    <a class="btn blush" href={site.links.book} target="_blank" rel="noopener">Book a Consultation</a>
-  </div>
+  <p class="legal">© {year} In Bloom Aesthetics + Med Spa · Fishhawk Ranch, Lithia, FL · <a href="/treatments">Services</a> · <a href="/gift_cards">Gift Cards</a> · <a href="/contact">Contact</a></p>
 </footer>
-
-<style>
-  .site-footer { background: var(--ink); color: #e9dfdc; padding: 4rem 0 2rem; font-size: 1rem; }
-  .site-footer a { color: #fff; text-decoration: none; }
-  .site-footer a:hover { color: var(--blush); }
-  .cols { display: grid; gap: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-  .flogo { width: 200px; margin-bottom: .6rem; }
-  .tag { font-family: var(--font-display); font-size: 1.6rem; color: var(--blush); margin-bottom: .6rem; }
-  .fh { font-family: var(--font-kicker); font-size: .8rem; letter-spacing: .24em; text-transform: uppercase; color: var(--blush); margin-bottom: 1rem; }
-  ul { list-style: none; padding: 0; margin: 0; } li { margin-bottom: .35rem; }
-  address { font-style: normal; margin-bottom: 1rem; }
-  .legal { border-top: 1px solid rgba(255,255,255,.15); margin-top: 3rem; padding-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; font-size: .9rem; color: #bfb2b0; }
-  .legal .btn { color: var(--ink); }
-  .legal .btn:hover { color: var(--ink); }
-</style>

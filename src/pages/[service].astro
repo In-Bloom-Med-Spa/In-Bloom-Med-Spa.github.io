@@ -1,113 +1,124 @@
 ---
-// One template for every treatment page. Content comes from src/data/services.json.
+// One template for the 7 treatment pages. Content lives in src/data/services.json.
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Photo from "../components/Photo.astro";
-import CtaBand from "../components/CtaBand.astro";
-import site from "../data/site.json";
 import services from "../data/services.json";
+import site from "../data/site.json";
 
 export function getStaticPaths() {
   return services.map((s) => ({ params: { service: s.slug }, props: { s } }));
 }
 const { s } = Astro.props;
-const others = services.filter((o) => o.slug !== s.slug).slice(0, 3);
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
-};
-const bookUrl = s.bookUrl || site.links.book;
+const pic = (n) => `/img/pics/${n}.webp`;
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: s.name,
+    serviceType: s.name,
+    description: s.metaDescription,
+    provider: { "@id": `${site.url}/#business` },
+    areaServed: site.serviceArea,
+    ...(s.price ? { offers: { "@type": "Offer", price: s.price, priceCurrency: "USD" } } : {}),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: s.faq.items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  },
+];
+const ext = (u) => (u.startsWith("http") ? { target: "_blank", rel: "noopener" } : {});
 ---
-<Base title={`${s.name} in Fishhawk & Lithia, FL`} description={`${s.teaser} ${s.name} at In Bloom Med Spa in Fishhawk Ranch, Lithia FL. ${s.price}.`} schema={faqSchema}>
-  <section class="section cream">
-    <div class="wrap split">
+<Base title={s.metaTitle} description={s.metaDescription} hero={{ ...s.hero, alt: `${s.name} at In Bloom Med Spa` }} schema={schema}>
+  <h2 class="headline">{s.headline}</h2>
+
+  <section class="wrap block">
+    <div class={`split wide-text ${s.intro.imgSide === "left" ? "img-left" : ""}`}>
       <div>
-        <span class="kicker">Treatments · {s.short}</span>
-        <h1>{s.name}</h1>
-        <Swoosh />
-        {s.intro.map((p, i) => <p class={i === 0 ? "lead" : ""}>{p}</p>)}
-        <div class="btn-row">
-          <a class="btn" href={bookUrl} target="_blank" rel="noopener">{s.bookUrl ? `Book ${s.short}` : "Book a Consultation"}</a>
-          {s.buyUrl && <a class="btn ghost" href={s.buyUrl} target="_blank" rel="noopener">Buy Now, Book Later</a>}
-        </div>
+        {s.intro.paras.map((p) => <p>{p}</p>)}
+        <div class="btn-row"><a class="btn" href={s.intro.btn.url} {...ext(s.intro.btn.url)}>{s.intro.btn.label}</a></div>
       </div>
-      <Photo src={s.image} alt={`${s.name} treatment at In Bloom Med Spa`} eager />
+      <div class="media"><img src={pic(s.intro.img)} alt={s.intro.alt} width="800" height="1200" /></div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <dl class="facts">
-        <div><dt>Investment</dt><dd>{s.price}</dd></div>
-        <div><dt>Time</dt><dd>{s.duration}</dd></div>
-        <div><dt>Downtime</dt><dd>{s.downtime}</dd></div>
-        <div><dt>How often</dt><dd>{s.frequency}</dd></div>
-      </dl>
+  <hr class="rule" />
 
-      <div class="grid two" style="margin-top:3rem">
-        <div>
-          <h2>Wonderful for</h2>
-          <ul class="checklist">{s.goodFor.map((g) => <li>{g}</li>)}</ul>
-        </div>
-        <div>
-          {s.options ? (
-            <>
-              <h2>Options & pricing</h2>
-              <ul class="price-list">
-                {s.options.map((o) => (<li><span class="name">{o.name}</span><span class="price">{o.price}</span><p class="desc">{o.text}</p></li>))}
-              </ul>
-            </>
-          ) : (
-            <>
-              <h2>What's included</h2>
-              <ul class="checklist">{s.includes.map((g) => <li>{g}</li>)}</ul>
-            </>
-          )}
-        </div>
+  <section class="wrap block">
+    <div class={`split wide-text ${s.why.imgSide === "left" ? "img-left" : ""}`}>
+      <div>
+        <h2 class="section-title">{s.why.heading}</h2>
+        <ul>{s.why.items.map((i) => <li>{i.t}: {i.d}</li>)}</ul>
       </div>
+      <div class="media"><img src={pic(s.why.img)} alt={s.why.alt} loading="lazy" width="800" height="1200" /></div>
     </div>
   </section>
 
-  {s.results && (
-    <section class="section cream">
-      <div class="wrap">
-        <div class="center narrow" style="margin-bottom:2rem">
-          <span class="kicker">Real clients, real results</span>
-          <h2>Before & after</h2>
-          <p class="muted">Every one of these is an In Bloom client, photographed before and after their {s.short} treatments. Results vary from person to person.</p>
+  <hr class="rule" />
+
+  <section class="wrap block">
+    {s.steps.img ? (
+      <div class={`split wide-text ${s.steps.imgSide === "left" ? "img-left" : ""}`}>
+        <div>
+          <h2 class="section-title">{s.steps.heading}</h2>
+          <ul>{s.steps.items.map((i) => <li>{i.t}: {i.d}</li>)}</ul>
         </div>
-        <div class="results">{s.results.map((r) => <img src={r} alt={`${s.short} before and after, In Bloom client`} loading="lazy" />)}</div>
+        <div class="media"><img src={pic(s.steps.img)} alt={s.steps.alt} loading="lazy" width="800" height="533" /></div>
       </div>
-    </section>
+    ) : (
+      <>
+        <h2 class="section-title">{s.steps.heading}</h2>
+        <ul>{s.steps.items.map((i) => <li>{i.t}: {i.d}</li>)}</ul>
+      </>
+    )}
+  </section>
+
+  {s.beforeAfter && (
+    <>
+      <hr class="rule" />
+      <section class="wrap block">
+        <h2 class="section-title">{s.beforeAfter.heading}</h2>
+        <div class="split">
+          <ul>{s.beforeAfter.paras.map((p) => <li>{p}</li>)}</ul>
+          <figure style="margin:0">
+            <img src={pic(s.beforeAfter.img)} alt="PRX Derm Perfexion before and after results" loading="lazy" width="800" height="800" />
+            <figcaption class="display" style="display:flex;justify-content:space-around;margin-top:.6rem;font-size:20px"><span>Before</span><span>After</span></figcaption>
+          </figure>
+        </div>
+        {s.beforeAfter.results && (
+          <div class="results" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:2rem">
+            {s.beforeAfter.results.map((r, i) => <img src={`/img/results/${r}.webp`} alt={`PRX Derm Perfexion before and after, client ${i + 1}`} loading="lazy" style="width:100%;aspect-ratio:1;object-fit:cover" />)}
+          </div>
+        )}
+      </section>
+    </>
   )}
 
-  <section class="section blush">
-    <div class="wrap">
-      <span class="kicker">Your visit</span>
-      <h2>What to expect</h2>
-      <ol class="steps">{s.steps.map((st) => <li><strong>{st.title}</strong><p>{st.text}</p></li>)}</ol>
+  <section class="wrap block" style="margin-top:3rem">
+    <div class={`faq-box ${s.faq.dark ? "dark" : ""}`} style={`background:${s.faq.bg}`}>
+      {s.faq.img ? (
+        <div class="split wide-text">
+          <div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <ul>{s.faq.items.map((f) => <li>{f.q} - {f.a}</li>)}</ul>
+          </div>
+          <div class="media"><img src={pic(s.faq.img)} alt={s.faq.alt} loading="lazy" style="object-fit:contain" /></div>
+        </div>
+      ) : (
+        <>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <ul>{s.faq.items.map((f) => <li>{f.q} - {f.a}</li>)}</ul>
+          {s.faq.imgBelow && <img class="below" src={pic(s.faq.imgBelow)} alt={s.faq.alt} loading="lazy" />}
+        </>
+      )}
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap narrow faq">
-      <span class="kicker">Questions</span>
-      <h2>{s.short} FAQs</h2>
-      {s.faqs.map((f, i) => <details open={i === 0}><summary>{f.q}</summary><p>{f.a}</p></details>)}
-    </div>
-  </section>
-
-  <CtaBand title={`Ready to try ${s.short}?`} primary={{ label: s.bookUrl ? `Book ${s.short}` : "Book a Consultation", href: bookUrl }} />
-
-  <section class="section cream">
-    <div class="wrap">
-      <span class="kicker">You might also love</span>
-      <div class="grid three">
-        {others.map((o) => (
-          <a class="card" href={`/${o.slug}`}><span class="meta">{o.price}</span><h3>{o.name}</h3><p>{o.teaser}</p><span class="more">Learn more</span></a>
-        ))}
-      </div>
+  <section class="wrap block cta" style="margin-top:3rem">
+    <h2 class="section-title">{s.cta.heading}</h2>
+    <p>{s.cta.text}</p>
+    <div class="btn-row">
+      <a class="btn" href={s.cta.btn.url} {...ext(s.cta.btn.url)}>{s.cta.btn.label}</a>
+      {s.buyNow && <a class="buy-later" href={s.buyNow} target="_blank" rel="noopener">Buy Now - Book Later</a>}
     </div>
   </section>
 </Base>

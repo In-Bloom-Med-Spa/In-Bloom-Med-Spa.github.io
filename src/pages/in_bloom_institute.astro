@@ -1,69 +1,53 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Photo from "../components/Photo.astro";
-import CtaBand from "../components/CtaBand.astro";
-import ContactSection from "../components/ContactSection.astro";
-const learn = [
-  ["Advanced treatments", "DiamondGlow, Hydrafacial, microneedling, PRX Derm Perfexion, chemical peels and exosome therapy, learned hands-on and customized for each client."],
-  ["Building your business", "Forming your LLC, business banking, insurance and budgeting, everything you need to run a real practice with confidence."],
-  ["Branding & marketing", "Finding your voice, attracting the right clients and keeping them coming back."],
-  ["Your clientele", "A treatment room one day a week from day one, so you build a client base while you learn."],
-  ["Professional tools", "Access to machines, equipment and backbar supplies that would otherwise cost tens of thousands of dollars."],
-  ["Personal & spiritual growth", "Mentorship for the whole person: professional, financial, personal and spiritual."],
+const faqs = [
+  ["What prior training is required to enroll in this program?", "Applicants are required to hold a valid Florida-issued Facial Specialist or Full Specialist license."],
+  ["How much does this program cost?", "The program is priced at $1,000 per month, which includes weekly one-on-one training, room rental for one day per week to build your clientele, use of machines and equipment, and access to backbar supplies."],
+  ["What supplies do I need before starting?", "You will need black scrubs, 10 white top sheets, 5 white gowns, 5 white headbands, and professional liability insurance."],
 ];
+const schema = [
+  { "@context": "https://schema.org", "@type": "Course", name: "In Bloom Skincare Institute: One-Year Mentorship Program", description: "A one-year advanced mentorship program for licensed estheticians covering medical facials, advanced peels, non-invasive treatments and business development.", provider: { "@type": "Organization", name: "In Bloom Aesthetics + Med Spa", sameAs: "https://www.inbloommedspa.com" } },
+  { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
+];
+const video = "https://ws-customer-file-upload-storage.s3.amazonaws.com/wscfus/10602073/33459487/in-bloom-institute-hope-1080p-UHD.mp4";
 ---
-<Base title="In Bloom Skincare Institute | Esthetician Mentorship" description="The In Bloom Skincare Institute: a premium 12-month, one-on-one mentorship for Florida-licensed estheticians in Fishhawk, Lithia FL. Advanced treatments, business training and your own clientele. $1,000/month.">
-  <section class="section cream">
-    <div class="wrap split">
-      <div>
-        <span class="kicker">In Bloom Skincare Institute</span>
-        <h1>Master your craft. Build your business. Bloom.</h1>
-        <Swoosh />
-        <p class="lead">A 12-month, one-on-one mentorship for licensed estheticians who are ready for more than a job.</p>
-        <p>The approach is simple: <em>you watch me, I watch you, then you build your own clientele.</em> Jess doesn't believe in gatekeeping. She believes in building people up and sending them out. You'll leave with advanced skills, your own established business, a real client base and the option to keep renting space at In Bloom.</p>
-        <div class="btn-row"><a class="btn" href="#contact">Apply Today</a><a class="btn ghost" href="tel:+18139900063">Talk with Jess</a></div>
-      </div>
-      <Photo src="/img/photos/institute.webp" alt="Jess mentoring an Institute student during a treatment" eager />
+<Base
+  title="In Bloom Skincare Institute | Premier Aesthetic Training in Fishhawk, Lithia"
+  description="Elevate your aesthetics career with In Bloom Skincare Institute in Fishhawk, Lithia. Our comprehensive one-year mentorship program combines advanced skincare techniques and business training to prepare you for success in the medical aesthetics industry."
+  hero={{ img: "institute", line1: "In Bloom", line2: "Skincare Institute", alt: "Mentoring at the In Bloom Skincare Institute" }}
+  schema={schema}
+  interest="In Bloom Skincare Institute"
+>
+  <h2 class="headline">A Comprehensive One-Year Mentorship Program</h2>
+  <section class="wrap block">
+    <div class="split wide-text">
+      <p>Unlock your potential and elevate your career with the In Bloom Skincare Institute, an exclusive one-year mentorship program designed for aspiring Medical Aestheticians. This advanced training program offers hands-on experience with cutting-edge skincare techniques, including medical facials, advanced peels, and the latest in non-invasive treatments. Under the guidance of industry-leading professionals, you will master the art of personalized skincare, learning how to customize treatments like DiamondGlow, HydraFacial, and Microneedling to meet individual client needs.</p>
+      <div class="media"><img src="/img/pics/institute-mentoring.webp" alt="Jess Waldrop mentoring an esthetician" width="800" height="533" /></div>
     </div>
+    <p>Our program extends beyond skincare; it includes comprehensive business development training, empowering you with the tools needed to successfully grow and manage your own aesthetics practice. In addition to technical skills, our advanced training and mentorship program focuses on personal growth and professional development. You'll gain invaluable insights into branding, marketing, and client retention strategies that will distinguish your business in a competitive market.</p>
+    <p>Join the In Bloom Skincare Institute and embark on a transformative journey that will elevate your career and business to new heights. Whether you are refining your skills or starting your own practice, our program provides the expertise and support necessary to thrive in the dynamic world of medical aesthetics.</p>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="center narrow" style="margin-bottom:2.5rem"><span class="kicker">The curriculum</span><h2>What you'll learn</h2></div>
-      <div class="grid three">{learn.map(([t, d]) => <div class="card"><h3>{t}</h3><p>{d}</p></div>)}</div>
-    </div>
-  </section>
-
-  <section class="section blush">
-    <div class="wrap grid two">
-      <div class="card">
-        <span class="meta">Investment</span>
-        <h2 style="margin-bottom:.2rem">$1,000 <small class="muted" style="font-size:1rem;font-family:var(--font-body)">/ month for 12 months</small></h2>
-        <ul class="checklist" style="margin-top:1rem">
-          <li>Weekly one-on-one training with Jess</li>
-          <li>One day per week of treatment room rental to build your clientele</li>
-          <li>Use of machines and equipment</li>
-          <li>Access to backbar supplies</li>
-        </ul>
-      </div>
-      <div class="card">
-        <span class="meta">Before you begin</span>
-        <h3>Requirements</h3>
-        <ul class="checklist"><li>A valid Florida Facial Specialist or Full Specialist license</li><li>Professional liability insurance</li></ul>
-        <h3 style="margin-top:1rem">Bring with you</h3>
-        <ul class="checklist"><li>Black scrubs</li><li>10 white top sheets</li><li>5 white gowns</li><li>5 white headbands</li></ul>
+  <section class="wrap block" style="margin-top:1.5rem">
+    <div class="faq-box dark" style="background:#000">
+      <div class="split">
+        <div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <ul>{faqs.map(([q, a]) => <li>{q} - {a}</li>)}</ul>
+        </div>
+        <div style="display:grid;gap:2rem;justify-items:center">
+          <video controls preload="none" poster="/img/pics/institute-video.webp" style="width:100%" aria-label="Hope's story at the In Bloom Skincare Institute">
+            <source src={video} type="video/mp4" />
+          </video>
+          <img src="/img/pics/in-bloom-logo-white.webp" alt="" loading="lazy" style="width:min(400px,100%)" />
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap narrow center">
-      <img src="/img/photos/institute-consult.webp" alt="Jess reviewing the In Bloom Skincare Institute study manual with a student" loading="lazy" style="border-radius:var(--radius);margin-bottom:2.5rem" />
-      <span class="kicker">How to apply</span>
-      <h2>Your next season starts with a conversation</h2>
-      <p>Fill out the form below and choose "In Bloom Skincare Institute," or book a consultation. Jess will reach out personally to talk about your goals and whether the Institute is the right fit.</p>
-    </div>
+  <section class="wrap block cta" style="margin-top:3rem">
+    <h3 class="section-title">Step Into Your Future with In Bloom Skincare Institute</h3>
+    <p>Ready to advance your career? In Bloom Skincare Institute is your next step towards professional success. With tailored training in both cutting-edge skincare and business management, you’ll be prepared to lead and innovate in the industry. Click the button below to fill out the Contact form and let us know that you are ready to begin crafting your future in medical aesthetics!</p>
+    <div class="btn-row"><a class="btn" href="#contact">Get Registered Today!</a></div>
   </section>
-  <ContactSection heading="Apply to the Institute" interest="In Bloom Skincare Institute" />
 </Base>

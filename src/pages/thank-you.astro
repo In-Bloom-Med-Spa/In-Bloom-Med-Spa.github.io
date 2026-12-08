@@ -1,15 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
 ---
-<Base title="Thank You">
-  <section class="section cream" style="min-height:55vh;display:grid;place-items:center">
-    <div class="wrap narrow center">
-      <span class="kicker">Message received</span>
-      <h1>Thank you!</h1>
-      <Swoosh />
-      <p class="lead">We'll be in touch soon. If it's time-sensitive, call or text us at <a href="tel:+18139900063">(813) 990-0063</a>.</p>
-      <div class="btn-row"><a class="btn" href="/">Back to Home</a></div>
-    </div>
+<Base noindex title="Thank You | In Bloom Med Spa" hero={{ img: "home", line1: "Thank You!", line2: "Message Received" }}>
+  <section class="wrap block" style="text-align:center;margin-top:3rem">
+    <p>We'll be in touch soon. If it's time-sensitive, call or text us at <a href="tel:+18139900063">(813) 990-0063</a>.</p>
+    <div class="btn-row"><a class="btn" href="/">Back to Home</a></div>
   </section>
 </Base>

@@ -1,122 +1,54 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Dandelion from "../components/Dandelion.astro";
-import Photo from "../components/Photo.astro";
-import CtaBand from "../components/CtaBand.astro";
-import ContactSection from "../components/ContactSection.astro";
 import site from "../data/site.json";
-import services from "../data/services.json";
-import brands from "../data/brands.json";
-import memberships from "../data/memberships.json";
-const featured = services.filter((s) => s.featured);
-const more = services.filter((s) => !s.featured);
+const brands = [
+  ["hf", "Hydrafacial Syndeo"], ["zo", "ZO Skin Health"], ["dg", "DiamondGlow"], ["benev", "Benev Exosomes"], ["botox", "Botox"],
+  ["prx", "PRX Derm Perfexion"], ["sculpt", "Scultura"], ["sc", "SkinCeuticals"], ["nxt", "Rejuvapen NXT"], ["cs", "Colorescience"],
+  ["dp", "Dermaplane Pro"], ["sm", "SkinMedica"], ["ds", "Dysport"], ["ff", "FactorFive"], ["trixel", "Tixel Laser"],
+];
+const collage = [
+  ["c1", "hydrafacial", "hydrafacial-collage", "Hydrafacial Syndeo"],
+  ["c2", "microneedling", "microneedling-collage", "Microneedling"],
+  ["c3", "diamondglow", "diamondglow-collage", "DiamondGlow"],
+  ["c4", "prx_derm_perfexion", "prx-collage", "PRX Derm Perfexion"],
+];
 ---
-<Base description="In Bloom Aesthetics + Med Spa in Fishhawk Ranch, Lithia FL. Results-driven facials, microneedling, PRX Derm Perfexion and peels in a warm, judgment-free space. Flexible, no-contract memberships.">
-  <section class="hero">
-    <Dandelion class="hero-seeds" />
-    <div class="wrap split">
+<Base
+  title="In Bloom Med Spa | Medical Aesthetics & Skincare in Fishhawk, Lithia FL"
+  description="In Bloom Med Spa in Fishhawk, Lithia, FL specializes in medical aesthetics and skincare: Hydrafacial Syndeo, DiamondGlow, Microneedling, PRX Derm Perfexion, Dermaplaning and Chemical Peels."
+  hero={{ img: "home", line1: "In Bloom", line2: "Aesthetics + Med Spa", alt: "Inside In Bloom Aesthetics + Med Spa in Fishhawk" }}
+>
+  <h2 class="headline sm">Expert Skincare and Medical Aesthetics in Fishhawk</h2>
+
+  <section class="wrap block" style="width:min(1100px,100% - 2.5rem)">
+    <div class="split" style="grid-template-columns:440px 1fr">
       <div>
-        <span class="kicker">Aesthetics + Med Spa · Fishhawk Ranch, Lithia</span>
-        <h1>Where care meets transformation.</h1>
-        <Swoosh />
-        <p class="lead">Real results for real people. No pressure, no intimidating price tags, just a warm room, honest advice and skin you feel good in.</p>
-        <div class="btn-row">
-          <a class="btn" href={site.links.book} target="_blank" rel="noopener">Book a Consultation</a>
-          <a class="btn ghost" href="/treatments">Explore Treatments</a>
-        </div>
+        <img class="intro-art" src="/img/pics/come-as-you-are.webp" alt="Come as you are. Become your best self." width="1000" height="350" />
+        <p>At In Bloom Med Spa, we specialize in providing high-quality medical aesthetics and skincare treatments tailored to your unique needs. Our experienced team is committed to enhancing your natural beauty with a variety of advanced treatments and services, each designed to help you look and feel your best.</p>
+        <p>Explore our range of exceptional skincare services: the <a href="/hydrafacial">Hydrafacial Syndeo</a> for deep cleansing and hydration, <a href="/microneedling">Microneedling</a> to stimulate collagen and reduce scars, the <a href="/diamondglow">DiamondGlow facial</a> for radiant skin, <a href="/prx_derm_perfexion">PRX Derm Perfexion</a> for non-peeling skin tightening, <a href="/dermaplaning">Dermaplaning</a> for smoothness, and targeted <a href="/chemical_peel">Chemical Peels</a> for specific skin concerns.</p>
+        <p>Visit us to experience personalized care in a serene and welcoming environment. At In Bloom Med Spa, your beauty and well-being are our top priorities. Let us be your sanctuary for beauty and relaxation, where each treatment is a step towards perfecting your natural beauty. Book your appointment today and discover why we are the trusted destination for medical aesthetics and skincare in Fishhawk, Lithia.</p>
       </div>
-      <Photo src="/img/photos/home-hero.webp" alt="Jess Waldrop performing a microneedling treatment at In Bloom Med Spa" eager />
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap narrow center">
-      <span class="kicker">Welcome in</span>
-      <h2>Expert skincare and medical aesthetics in Fishhawk</h2>
-      <Swoosh />
-      <p>In Bloom isn't a fancy spa where you need to dress up or know the right words. It's a healing room. You'll be heard, cared for and treated like family. Every treatment is chosen for <em>your</em> skin and <em>your</em> goals, using medical-grade technology and products we trust.</p>
-      <p>Owner Jess Waldrop, LMA, brings more than 27 years in the cosmetic industry to every visit, with physician oversight from our medical director, Dr. Ismael Beloso.</p>
-    </div>
-  </section>
-
-  <section class="section cream">
-    <div class="wrap">
-      <div class="center narrow" style="margin-bottom:2.5rem">
-        <span class="kicker">Signature treatments</span>
-        <h2>Results you can see and feel</h2>
-      </div>
-      <div class="grid featured">
-        {featured.map((s) => (
-          <a class="card" href={`/${s.slug}`}>
-            <span class="meta">{s.price}</span>
-            <h3>{s.name}</h3>
-            <p>{s.teaser}</p>
-            <span class="more">Learn more</span>
-          </a>
-        ))}
-      </div>
-      <div class="grid three" style="margin-top:1.5rem">
-        {more.map((s) => (
-          <a class="card" href={`/${s.slug}`}>
-            <span class="meta">{s.price}</span>
-            <h3>{s.name}</h3>
-            <p>{s.teaser}</p>
-            <span class="more">Learn more</span>
-          </a>
-        ))}
-      </div>
-      <div class="center btn-row"><a class="btn ghost" href="/treatments">See all treatments & pricing</a></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split flip">
       <div>
-        <span class="kicker">Memberships</span>
-        <h2>Glowing skin, every single month</h2>
-        <Swoosh />
-        <p>{memberships.intro}</p>
-        <ul class="checklist">
-          {memberships.plans.map((p) => <li><strong>{p.name}</strong>: {p.price}{p.period}</li>)}
-        </ul>
-        <div class="btn-row"><a class="btn" href="/memberships">Compare Plans</a></div>
+        <img src="/img/pics/jess-waldrop-spa.webp" alt="Jess Waldrop, LMA, at In Bloom Med Spa" width="1000" height="667" />
+        <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book A Consultation</a></div>
       </div>
-      <Photo src="/img/photos/home-membership.webp" alt="A client receiving a DiamondGlow facial" ratio="1 / 1" />
     </div>
   </section>
 
-  <section class="section blush">
-    <div class="wrap grid two">
-      <a class="card" href="/in_bloom_institute">
-        <span class="meta">For licensed estheticians</span>
-        <h3>In Bloom Skincare Institute</h3>
-        <p>A 12-month, one-on-one mentorship. Learn advanced treatments hands-on, then leave with your own business and clientele. You watch me, I watch you, then you build.</p>
-        <span class="more">Discover the Institute</span>
-      </a>
-      <a class="card" href="/treatment_room_rentals">
-        <span class="meta">For beauty & wellness pros</span>
-        <h3>Treatment Room Rentals</h3>
-        <p>A professional home for your independent business, with a private room, a supportive community and a steady flow of Fishhawk clients. From $433/month.</p>
-        <span class="more">Explore Room Rentals</span>
-      </a>
+  <hr class="rule" />
+
+  <section aria-label="Signature treatments">
+    <div class="collage">
+      {collage.map(([c, href, img, label]) => (
+        <a class={c} href={`/${href}`}><img src={`/img/pics/${img}.webp`} alt={`${label} at In Bloom Med Spa`} loading="lazy" /><span>{label}</span></a>
+      ))}
     </div>
+    <div class="btn-row"><a class="btn sm" href="/treatments" style="min-width:306px;padding:1.6rem 2rem">View All Med Spa Services</a></div>
   </section>
 
-  <section class="section brands" aria-labelledby="brands-h">
-    <div class="wrap center">
-      <span class="kicker" id="brands-h">Technology & products we trust</span>
-      <ul class="brand-list">{brands.map((b) => <li>{b}</li>)}</ul>
+  <section class="brands" aria-label="Brands and technology we use">
+    <div class="track">
+      {[...brands, ...brands].map(([f, name], i) => <img src={`/img/brands/${f}.webp`} alt={i < brands.length ? name : ""} aria-hidden={i >= brands.length ? "true" : undefined} width="170" height="170" loading="lazy" />)}
     </div>
   </section>
-
-  <CtaBand />
-  <ContactSection />
 </Base>
-
-<style>
-  .hero { position: relative; overflow: hidden; padding: clamp(3rem, 7vw, 6rem) 0; background: linear-gradient(180deg, var(--cream), #fff); }
-  .hero .photo { max-width: 460px; margin-inline: auto; width: 100%; }
-  .brand-list { list-style: none; padding: 0; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 2.2rem; max-width: 900px; }
-  .brand-list li { font-family: var(--font-display); font-size: 1.45rem; color: var(--ink-soft); }
-</style>

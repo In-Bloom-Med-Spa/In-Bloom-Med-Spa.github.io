@@ -1,38 +1,35 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Photo from "../components/Photo.astro";
 import site from "../data/site.json";
 ---
-<Base title="Gift Cards" description="Give the gift of healthy, glowing skin. In Bloom Med Spa eGift cards can be used on any service and delivered by text or email. Physical cards available at the spa in Lithia, FL.">
-  <section class="section cream">
-    <div class="wrap split">
+<Base
+  title="Gift Cards | In Bloom Med Spa, Fishhawk, Lithia FL"
+  description="Give the gift of great skin. In Bloom Med Spa eGift Cards can be used on all services, from facials to advanced skincare treatments, in Fishhawk, Lithia, FL."
+  hero={{ img: "gift-cards", line1: "In Bloom", line2: "Gift Cards", alt: "In Bloom Med Spa gift cards" }}
+  interest="More information about what we offer"
+>
+  <h2 class="headline sm">The Perfect Gift For You, Your Friends, and Loved Ones</h2>
+  <section class="wrap block">
+    <div class="split">
       <div>
-        <span class="kicker">Gift Cards</span>
-        <h1>Give the gift of glowing skin</h1>
-        <Swoosh />
-        <p class="lead">For the person who takes care of everyone else, a little time to be cared for.</p>
-        <p>In Bloom gift cards can be used on any of our services, from facials to advanced skincare treatments, and your loved one books whenever it suits them.</p>
-        <div class="btn-row"><a class="btn" href={site.links.giftCards} target="_blank" rel="noopener">Buy an eGift Card</a></div>
+        <p>In Bloom Med Spa Gift Cards are the perfect way to show someone you care. Whether it's for a birthday, anniversary, holiday, or just because, a gift card allows your loved ones to choose the treatments that make them feel their best.</p>
+        <div class="btn-row"><a class="btn" href={site.links.giftCards} target="_blank" rel="noopener" style="min-width:286px">Purchase Gift Card</a></div>
       </div>
-      <Photo src="/img/photos/gift-cards.webp" alt="Jess holding an In Bloom gift card" eager />
+      <a class="media" href={site.links.giftCards} target="_blank" rel="noopener"><img src="/img/pics/gift-card-promo.webp" alt="In Bloom Med Spa eGift Card" width="800" height="590" /></a>
     </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="center narrow" style="margin-bottom:2rem"><span class="kicker">Easy as can be</span><h2>How eGift cards work</h2></div>
-      <ol class="steps">
-        <li><strong>Pick a design</strong><p>Choose the card style you love.</p></li>
-        <li><strong>Choose an amount</strong><p>Any value you like.</p></li>
-        <li><strong>Send it your way</strong><p>Deliver by text or email, with an optional personal message.</p></li>
-        <li><strong>Check out</strong><p>Pay securely through Square, and you're done.</p></li>
-      </ol>
-      <p class="center note" style="margin-top:2rem">Prefer something to wrap? Physical gift cards are available in person at the spa.</p>
-    </div>
+    <h3 class="section-title" style="margin-top:2rem">How It Works: eGift Card</h3>
+    <ul>
+      <li>Choose your card style from the options provided.</li>
+      <li>Select the value for your gift card.</li>
+      <li>Choose your delivery method, either Text or Email.</li>
+      <li>Enter your information and a personal message if you'd like and Checkout!</li>
+    </ul>
+    <h3 class="section-title">Why Choose an In Bloom Med Spa Gift Card?</h3>
+    <ul>
+      <li>Usable on all services, from facials to advanced skincare treatments.</li>
+      <li>Flexible and convenient – recipients can book treatments at their own pace.</li>
+      <li>A thoughtful way to help loved ones relax, rejuvenate, and feel confident.</li>
+    </ul>
+    <p class="section-title">Be sure to head into the spa if you'd rather have a Physical Card!</p>
   </section>
 </Base>
-<style>
-  .giftcard { aspect-ratio: 1.6; max-width: 460px; width: 100%; margin-inline: auto; border-radius: 22px; background: linear-gradient(135deg, #fff, var(--blush-light) 45%, var(--blush)); box-shadow: var(--shadow); position: relative; display: grid; place-items: center; overflow: hidden; transform: rotate(-3deg); }
-  .giftcard img { width: 64%; }
-  .giftcard span { position: absolute; bottom: 1.2rem; right: 1.5rem; font-family: var(--font-kicker); letter-spacing: .3em; text-transform: uppercase; font-size: .75rem; font-weight: 600; }
-</style>

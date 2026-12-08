@@ -1,45 +1,30 @@
 ---
 import Base from "../layouts/Base.astro";
-import Swoosh from "../components/Swoosh.astro";
-import Photo from "../components/Photo.astro";
-import CtaBand from "../components/CtaBand.astro";
+import site from "../data/site.json";
+const schema = { "@context": "https://schema.org", "@type": "Physician", name: "Ismael Beloso, D.O.", jobTitle: "Medical Director", worksFor: { "@id": `${site.url}/#business` }, medicalSpecialty: "Family Medicine" };
 ---
-<Base title="Dr. Ismael Beloso, D.O., Medical Director" description="Dr. Ismael Beloso, D.O., board-certified in family medicine, is the medical director of In Bloom Aesthetics + Med Spa in Lithia, FL.">
-  <section class="section cream">
-    <div class="wrap split">
+<Base
+  title="About Dr Beloso | In Bloom Med Spa Medical Director in Fishhawk, Lithia"
+  description="Meet Ismael Beloso, D.O., Medical Director of In Bloom Med Spa in Fishhawk, Lithia. Board certified in family medicine, Dr. Beloso provides medical oversight for our advanced aesthetic treatments."
+  hero={{ img: "dr-beloso", line1: "About Us", line2: "Meet Dr. Beloso", alt: "In Bloom Med Spa" }}
+  schema={schema}
+>
+  <h2 class="headline">Dr. Beloso: In Bloom Med Spa Medical Director</h2>
+  <section class="wrap block">
+    <div class="split img-left" style="grid-template-columns:357px 1fr">
       <div>
-        <span class="kicker">Medical Director</span>
-        <h1>Ismael Beloso, D.O.</h1>
-        <Swoosh />
-        <p class="lead">Dr. Beloso provides the medical oversight behind In Bloom's advanced treatments, so you can feel confident your care is safe, thoughtful and held to a high standard.</p>
-        <p>He is a Doctor of Osteopathic Medicine, board-certified in family medicine and licensed in the State of Florida. His work spans hospice care, integrative medicine, biomedical research, concierge medicine and medical aesthetics and wellness.</p>
+        <p>Ismael Beloso, D.O. has dedicated his professional life to helping others experience a more productive, healthy, and personally satisfying life.</p>
+        <p>In his position as Medical Director, Dr. Beloso provides medical expertise to ensure that he practices scientifically advanced wellness services to patients who come from all walks of life with a variety of personal and health challenges. His patient care process is holistic, innovative and revolutionary, and his mission is to help his patients experience optimal care resulting in improved quality of life.</p>
+        <p>Dr. Beloso completed his residency in Family Medicine at Florida Hospital East in Orlando following an internship in Pediatrics at Orlando Regional Medical Center in Orlando. He received his Doctor of Osteopathic Medicine degree from Nova Southeastern University College of Osteopathic Medicine in Ft. Lauderdale, Florida after earning a Bachelor of Science in Health Services Administration, graduating Magna Cum Laude from the University of Central Florida.</p>
       </div>
-      <Photo src="/img/photos/dr-beloso.webp" alt="Dr. Ismael Beloso, D.O." eager />
+      <div class="media"><img src="/img/pics/dr-ismael-beloso.webp" alt="Dr. Ismael Beloso, D.O., Medical Director" width="800" height="1200" /></div>
     </div>
+    <p>Dr. Beloso is board certified in family medicine and holds a medical license in the State of Florida. In addition to his position as Medical Director at In Bloom Med Spa, Dr. Beloso also serves as Chairman and Founder of Revolution Cry Health and Medical Director for The Medical Concierge. His positions allow him to practice hospice services, integrative medicine, biomedical science research, and hotel concierge medicine.</p>
+    <p>He is an active member of the National Board of Physicians &amp; Surgeons, the Florida Osteopathic Medical Association, and the American College of Osteopathic Family Physicians.</p>
+    <p>As further evidence of his personal commitment to improving the quality of life for others, Dr. Beloso has donated his time and expertise while participating in medical missions to Guatemala, the Philippines, Thailand, and Colombia.</p>
+    <p>Dr. Beloso resides in the Orlando area with his wife, Beatriz, who he met while on a medical mission in Colombia. Together they have three beautiful children, Arielle, Ismael Jr., and Jonas.</p>
+    <p>Dr. Beloso is a song writer and is part of the Orlando based Christian Ministry and music production company Revolution Cry, where he produces music for aspiring artists.</p>
+    <p>He also serves as a developer and charity advisor for Jacy Labs, a blockchain project that has created an ecosystem of investment strategies through decentralized finance, NFT minting, and tokenization of multiple assets, with a burgeoning platform of philanthropy.</p>
+    <div class="btn-row"><a class="btn" href={site.links.book} target="_blank" rel="noopener">Book A Consultation</a></div>
   </section>
-  <section class="section">
-    <div class="wrap grid two">
-      <div>
-        <h2>Education & training</h2>
-        <ul class="checklist">
-          <li>B.S., Health Services Administration, <em>magna cum laude</em>, University of Central Florida</li>
-          <li>D.O., Nova Southeastern University College of Osteopathic Medicine, Ft. Lauderdale</li>
-          <li>Residency in Family Medicine, Florida Hospital East, Orlando</li>
-          <li>Internship in Pediatrics, Orlando Regional Medical Center</li>
-        </ul>
-        <h2 style="margin-top:2rem">Professional memberships</h2>
-        <ul class="checklist">
-          <li>National Board of Physicians & Surgeons</li>
-          <li>Florida Osteopathic Medical Association</li>
-          <li>American College of Osteopathic Family Physicians</li>
-        </ul>
-      </div>
-      <div>
-        <h2>Beyond the clinic</h2>
-        <p>Dr. Beloso is the chairman and founder of Revolution Cry Health and medical director of The Medical Concierge. He has served on medical missions in Guatemala, the Philippines, Thailand and Colombia.</p>
-        <p>He's also a songwriter and producer with Revolution Cry, an Orlando-based Christian ministry and music production company. He lives in the Orlando area with his wife, Beatriz, and their three children.</p>
-      </div>
-    </div>
-  </section>
-  <CtaBand />
 </Base>
