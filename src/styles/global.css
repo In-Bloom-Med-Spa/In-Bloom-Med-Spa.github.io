@@ -173,3 +173,9 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--blush-deep)
 
 /* On phones, hide empty photo spots so content comes first */
 @media (max-width: 899px) { .photo.placeholder { display: none; } }
+
+/* Photo galleries */
+.gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.gallery img { border-radius: 14px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+.results { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.results img { border-radius: 14px; width: 100%; background: #fff; }

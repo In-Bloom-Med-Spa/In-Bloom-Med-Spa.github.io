@@ -5,12 +5,18 @@
     "credentials": "LMA",
     "role": "Owner & Founder, In Bloom Aesthetics + Med Spa",
     "business": "",
-    "services": ["DiamondGlow", "Hydrafacial", "Microneedling", "PRX Derm Perfexion", "Benev Exosomes"],
+    "services": [
+      "DiamondGlow",
+      "Hydrafacial",
+      "Microneedling",
+      "PRX Derm Perfexion",
+      "Benev Exosomes"
+    ],
     "phone": "813.990.0063",
     "website": "",
     "instagram": "",
     "bookUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services",
-    "photo": ""
+    "photo": "/img/team/jess-waldrop.webp"
   },
   {
     "id": "lyndsey-wash",
@@ -18,12 +24,15 @@
     "credentials": "PA-C",
     "role": "Owner",
     "business": "Embodiment Wellness Clinic",
-    "services": ["Weight Loss", "Botox"],
+    "services": [
+      "Weight Loss",
+      "Botox"
+    ],
     "phone": "813.477.6201",
     "website": "https://embodiment-wellness.com/",
     "instagram": "",
     "bookUrl": "https://embodiment-wellness.com/contact/",
-    "photo": ""
+    "photo": "/img/team/lyndsey-wash.webp"
   },
   {
     "id": "brianne-taylor",
@@ -31,12 +40,17 @@
     "credentials": "APRN-FNP-C",
     "role": "Nurse Practitioner",
     "business": "Embodiment Wellness Clinic",
-    "services": ["Hormone Replacement Therapy", "IV Therapy", "Phlebotomy", "Weight Loss"],
+    "services": [
+      "Hormone Replacement Therapy",
+      "IV Therapy",
+      "Phlebotomy",
+      "Weight Loss"
+    ],
     "phone": "813.763.2414",
     "website": "https://embodiment-wellness.com/",
     "instagram": "",
     "bookUrl": "https://embodiment-wellness.com/contact/",
-    "photo": ""
+    "photo": "/img/team/brianne-taylor.webp"
   },
   {
     "id": "haylee-christopher",
@@ -44,12 +58,17 @@
     "credentials": "Aesthetician",
     "role": "Owner",
     "business": "HD Skin Aesthetics",
-    "services": ["Face Reality Certified Acne Expert", "Hydrafacial", "Anti-Aging", "Holistic Skin Restoration"],
+    "services": [
+      "Face Reality Certified Acne Expert",
+      "Hydrafacial",
+      "Anti-Aging",
+      "Holistic Skin Restoration"
+    ],
     "phone": "813.438.9070",
     "website": "https://hdskinaesthetics.com/",
     "instagram": "",
     "bookUrl": "https://hd-skin-aesthetics.square.site/",
-    "photo": ""
+    "photo": "/img/team/haylee-christopher.webp"
   },
   {
     "id": "amber-goulding",
@@ -57,12 +76,16 @@
     "credentials": "Aesthetician",
     "role": "Owner",
     "business": "Amber Nicole Aesthetics",
-    "services": ["Face Reality Certified Acne Expert", "DiamondGlow", "Microneedling"],
+    "services": [
+      "Face Reality Certified Acne Expert",
+      "DiamondGlow",
+      "Microneedling"
+    ],
     "phone": "813.507.5418",
     "website": "https://ambernicoleaesthetics.square.site/",
     "instagram": "",
     "bookUrl": "https://ambernicoleaesthetics.square.site/s/appointments",
-    "photo": ""
+    "photo": "/img/team/amber-goulding.webp"
   },
   {
     "id": "alisha-banning",
@@ -70,7 +93,13 @@
     "credentials": "LMA",
     "role": "Medical Aesthetician & Paramedical Tattoo Artist",
     "business": "Advanced Aesthetics",
-    "services": ["Anti-Aging", "Dermaplaning", "Microneedling", "Scar Camouflage Tattooing", "Areola Tattooing"],
+    "services": [
+      "Anti-Aging",
+      "Dermaplaning",
+      "Microneedling",
+      "Scar Camouflage Tattooing",
+      "Areola Tattooing"
+    ],
     "phone": "813.252.1452",
     "website": "",
     "instagram": "https://www.instagram.com/myadvancedaesthetics/",
@@ -83,7 +112,10 @@
     "credentials": "Scalp Micropigmentation Specialist",
     "role": "Owner",
     "business": "Atlas Aesthetix",
-    "services": ["Scalp Micropigmentation", "Scar Coverage"],
+    "services": [
+      "Scalp Micropigmentation",
+      "Scar Coverage"
+    ],
     "phone": "720.607.5883",
     "website": "https://www.atlasaesthetix.com/",
     "instagram": "",
@@ -96,7 +128,9 @@
     "credentials": "Licensed Esthetician",
     "role": "Owner",
     "business": "Wax and Glow by Luci",
-    "services": ["Professional waxing for all skin types"],
+    "services": [
+      "Professional waxing for all skin types"
+    ],
     "phone": "",
     "website": "",
     "instagram": "https://www.instagram.com/waxandglowbyluci/",
@@ -109,7 +143,10 @@
     "credentials": "Licensed Esthetician",
     "role": "In Bloom Skincare Institute student",
     "business": "",
-    "services": ["Custom Facials", "Dermaplaning Facials"],
+    "services": [
+      "Custom Facials",
+      "Dermaplaning Facials"
+    ],
     "phone": "813.399.3205",
     "website": "https://linktr.ee/HopeIntheMirror",
     "instagram": "",

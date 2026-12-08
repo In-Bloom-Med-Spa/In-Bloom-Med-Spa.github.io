@@ -21,7 +21,7 @@ const who = ["Estheticians & medical aestheticians", "Massage therapists", "Nurs
           <a class="btn ghost" href={`mailto:${site.roomRentalEmail}`}>Email Us</a>
         </div>
       </div>
-      <Photo src="" alt="A treatment room available to rent at In Bloom Med Spa" />
+      <Photo src="/img/photos/room-rentals.webp" alt="A treatment room available to rent at In Bloom Med Spa" eager />
     </div>
   </section>
 
@@ -29,6 +29,22 @@ const who = ["Estheticians & medical aestheticians", "Massage therapists", "Nurs
     <div class="wrap grid two">
       <div class="card"><span class="meta">Full-time</span><h3>Your own dedicated room</h3><p>A treatment room that's yours alone, available 24/7.</p></div>
       <div class="card"><span class="meta">Part-time</span><h3>Start one day a week</h3><p>Rent a room for as little as one day per week, then grow from there. Custom plans are available.</p></div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="wrap">
+      <div class="center narrow" style="margin-bottom:2rem"><span class="kicker">Take a look around</span><h2>Your future workspace</h2></div>
+      <div class="gallery">
+        {[
+          ["room-1", "Reception and client waiting area"],
+          ["room-2", "Lobby and retail wall"],
+          ["room-6", "Private treatment room"],
+          ["room-3", "Treatment room with natural light"],
+          ["room-5", "Treatment room storage and details"],
+          ["room-4", "Break room"],
+        ].map(([f, alt]) => <img src={`/img/rooms/${f}.webp`} alt={alt} loading="lazy" />)}
+      </div>
     </div>
   </section>
 

@@ -15,7 +15,7 @@ import ContactSection from "../components/ContactSection.astro";
         <p class="lead">In Bloom started with a simple belief: everyone deserves to feel comfortable in their own skin, and nobody should feel intimidated getting there.</p>
         <p>Think of us as the friend next door who always has the porch light on and the coffee ready. You don't have to dress up, you don't need to know the right terms, and you'll never feel judged here. We keep things simple, honest and real, with clear steps and real results.</p>
       </div>
-      <Photo src="" alt="Jess Waldrop, LMA, founder of In Bloom Med Spa" />
+      <Photo src="/img/photos/about-jess.webp" alt="Jess Waldrop, LMA, founder of In Bloom Med Spa" eager />
     </div>
   </section>
 
@@ -39,7 +39,13 @@ import ContactSection from "../components/ContactSection.astro";
   </section>
 
   <section class="section">
-    <div class="wrap grid two">
+    <div class="wrap">
+      <figure class="community">
+        <img src="/img/photos/about-community.webp" alt="Friends, family and clients celebrating together at In Bloom" loading="lazy" />
+        <figcaption>Celebrating with our Fishhawk community. This place is built on relationships.</figcaption>
+      </figure>
+    </div>
+    <div class="wrap grid two" style="margin-top:3rem">
       <a class="card" href="/team"><span class="meta">Under one roof</span><h3>Meet the team</h3><p>Estheticians, nurse practitioners, a PA and specialists, all independent professionals who call In Bloom home.</p><span class="more">Meet everyone</span></a>
       <a class="card" href="/about_dr_beloso"><span class="meta">Medical oversight</span><h3>Dr. Ismael Beloso, D.O.</h3><p>Board-certified in family medicine and licensed in Florida, Dr. Beloso serves as In Bloom's medical director.</p><span class="more">About Dr. Beloso</span></a>
     </div>
@@ -48,3 +54,4 @@ import ContactSection from "../components/ContactSection.astro";
   <CtaBand />
   <ContactSection />
 </Base>
+<style>.community{margin:0}.community img{border-radius:var(--radius);width:100%}.community figcaption{text-align:center;color:var(--ink-soft);margin-top:.8rem;font-size:1rem}</style>

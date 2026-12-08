@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Swoosh from "../components/Swoosh.astro";
-import Dandelion from "../components/Dandelion.astro";
+import Photo from "../components/Photo.astro";
 import site from "../data/site.json";
 ---
 <Base title="Gift Cards" description="Give the gift of healthy, glowing skin. In Bloom Med Spa eGift cards can be used on any service and delivered by text or email. Physical cards available at the spa in Lithia, FL.">
@@ -15,11 +15,7 @@ import site from "../data/site.json";
         <p>In Bloom gift cards can be used on any of our services, from facials to advanced skincare treatments, and your loved one books whenever it suits them.</p>
         <div class="btn-row"><a class="btn" href={site.links.giftCards} target="_blank" rel="noopener">Buy an eGift Card</a></div>
       </div>
-      <div class="giftcard" aria-hidden="true">
-        <img src="/img/logo-800.png" alt="" width="800" height="290" />
-        <Dandelion seedsOnly class="gc-seeds" />
-        <span>Gift Card</span>
-      </div>
+      <Photo src="/img/photos/gift-cards.webp" alt="Jess holding an In Bloom gift card" eager />
     </div>
   </section>
   <section class="section">

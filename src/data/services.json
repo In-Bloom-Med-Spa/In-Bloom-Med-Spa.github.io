@@ -13,25 +13,69 @@
       "If your skin feels congested, dull or just plain tired, this is where we'd start. Hydrafacial Syndeo cleanses, exfoliates, extracts and hydrates in one sitting using patented Vortex technology, then finishes with LED light therapy and lymphatic drainage.",
       "It's the most results-driven facial on our menu, and it's gentle enough for every skin type, including sensitive skin. You'll walk out glowing and go right back to your day."
     ],
-    "goodFor": ["Congested pores and breakouts", "Uneven tone and pigmentation", "Dry, dehydrated or dull skin", "Fine lines", "Sensitive skin"],
-    "includes": ["Lymphatic drainage", "Exfoliation and a light chemical peel", "Painless suction extractions", "A serum chosen for your skin's needs", "Red and blue LED light therapy", "Antioxidants, peptides and hydration", "Broad-spectrum SPF to finish"],
+    "goodFor": [
+      "Congested pores and breakouts",
+      "Uneven tone and pigmentation",
+      "Dry, dehydrated or dull skin",
+      "Fine lines",
+      "Sensitive skin"
+    ],
+    "includes": [
+      "Lymphatic drainage",
+      "Exfoliation and a light chemical peel",
+      "Painless suction extractions",
+      "A serum chosen for your skin's needs",
+      "Red and blue LED light therapy",
+      "Antioxidants, peptides and hydration",
+      "Broad-spectrum SPF to finish"
+    ],
     "steps": [
-      { "title": "Exfoliate", "text": "We gently lift away dead skin cells so fresh skin can shine through." },
-      { "title": "Loosen", "text": "A mild acid peel softens the debris sitting in your pores." },
-      { "title": "Extract", "text": "Painless suction clears pores without squeezing or redness." },
-      { "title": "Infuse", "text": "Antioxidants and peptides flood your skin with hydration." },
-      { "title": "Light therapy", "text": "Red light helps serums absorb and supports healthy cell renewal; blue light helps calm acne." },
-      { "title": "Protect", "text": "We finish with a peptide serum and broad-spectrum sunscreen." }
+      {
+        "title": "Exfoliate",
+        "text": "We gently lift away dead skin cells so fresh skin can shine through."
+      },
+      {
+        "title": "Loosen",
+        "text": "A mild acid peel softens the debris sitting in your pores."
+      },
+      {
+        "title": "Extract",
+        "text": "Painless suction clears pores without squeezing or redness."
+      },
+      {
+        "title": "Infuse",
+        "text": "Antioxidants and peptides flood your skin with hydration."
+      },
+      {
+        "title": "Light therapy",
+        "text": "Red light helps serums absorb and supports healthy cell renewal; blue light helps calm acne."
+      },
+      {
+        "title": "Protect",
+        "text": "We finish with a peptide serum and broad-spectrum sunscreen."
+      }
     ],
     "faqs": [
-      { "q": "Is it right for my skin type?", "a": "Yes. Hydrafacial is safe for all skin types, including sensitive skin." },
-      { "q": "How long does it take?", "a": "About an hour, and there's no downtime. You can go straight back to your day." },
-      { "q": "How often should I come in?", "a": "Once a month keeps your results going strong." },
-      { "q": "What does it cost?", "a": "$299, which includes everything listed above. Members can include it in the Platinum Elite plan." }
+      {
+        "q": "Is it right for my skin type?",
+        "a": "Yes. Hydrafacial is safe for all skin types, including sensitive skin."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "About an hour, and there's no downtime. You can go straight back to your day."
+      },
+      {
+        "q": "How often should I come in?",
+        "a": "Once a month keeps your results going strong."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "$299, which includes everything listed above. Members can include it in the Platinum Elite plan."
+      }
     ],
     "bookUrl": "https://app.squareup.com/appointments/buyer/widget/ocooj7q0v3zovm/A4MX4PPRN71DQ",
     "buyUrl": "https://square.link/u/ibJXbDAX",
-    "image": ""
+    "image": "/img/photos/hydrafacial.webp"
   },
   {
     "slug": "diamondglow",
@@ -47,22 +91,57 @@
       "DiamondGlow (you may have heard it called Dermalinfusion) does three things at once: a diamond tip gently resurfaces your skin, extractions clear your pores, and a serum picked just for you is infused right where it's needed.",
       "Your skin looks softer, smoother and more hydrated the same day, and the results keep building with regular visits. It also includes a masque and a shoulder massage, because you deserve a moment to breathe."
     ],
-    "goodFor": ["Dull or rough texture", "Hyperpigmentation", "Acne-prone skin", "Rosacea", "Dryness and early signs of aging"],
-    "includes": ["Skin assessment", "Diamond-tip exfoliation", "Deep pore cleanse and extractions", "A serum chosen for your skin", "Masque and shoulder massage", "Finishing products", "Optional light peel add-on"],
+    "goodFor": [
+      "Dull or rough texture",
+      "Hyperpigmentation",
+      "Acne-prone skin",
+      "Rosacea",
+      "Dryness and early signs of aging"
+    ],
+    "includes": [
+      "Skin assessment",
+      "Diamond-tip exfoliation",
+      "Deep pore cleanse and extractions",
+      "A serum chosen for your skin",
+      "Masque and shoulder massage",
+      "Finishing products",
+      "Optional light peel add-on"
+    ],
     "steps": [
-      { "title": "Assess", "text": "We look closely at your skin to choose the right serum and intensity." },
-      { "title": "Resurface", "text": "A diamond tip gently removes dead cells and refreshes the surface." },
-      { "title": "Extract & infuse", "text": "Pores are cleared, then treated with a serum chosen for your skin." },
-      { "title": "Seal", "text": "A protective finish locks in moisture so your glow lasts." }
+      {
+        "title": "Assess",
+        "text": "We look closely at your skin to choose the right serum and intensity."
+      },
+      {
+        "title": "Resurface",
+        "text": "A diamond tip gently removes dead cells and refreshes the surface."
+      },
+      {
+        "title": "Extract & infuse",
+        "text": "Pores are cleared, then treated with a serum chosen for your skin."
+      },
+      {
+        "title": "Seal",
+        "text": "A protective finish locks in moisture so your glow lasts."
+      }
     ],
     "faqs": [
-      { "q": "Is there downtime?", "a": "None. Most people go right back to their day looking refreshed." },
-      { "q": "How often should I come in?", "a": "Every 4–6 weeks, depending on your skin and goals, with good at-home care in between." },
-      { "q": "What does it cost?", "a": "$250. DiamondGlow is included in every membership plan." }
+      {
+        "q": "Is there downtime?",
+        "a": "None. Most people go right back to their day looking refreshed."
+      },
+      {
+        "q": "How often should I come in?",
+        "a": "Every 4–6 weeks, depending on your skin and goals, with good at-home care in between."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "$250. DiamondGlow is included in every membership plan."
+      }
     ],
     "bookUrl": "https://app.squareup.com/appointments/buyer/widget/u7pibbxxilkfpy/A4MX4PPRN71DQ",
     "buyUrl": "https://square.link/u/8IGbfl9V",
-    "image": ""
+    "image": "/img/photos/diamondglow.webp"
   },
   {
     "slug": "microneedling",
@@ -78,27 +157,69 @@
       "Microneedling (also called collagen induction therapy) uses tiny, controlled micro-channels to wake up your skin's natural repair process. Your skin answers by building fresh collagen and elastin, the building blocks of firm, smooth skin.",
       "We use the medical-grade Rejuvapen NXT and pair each treatment with growth factors, PRX or exosomes depending on your goals. It's one of Jess's favorite treatments for real, lasting change."
     ],
-    "goodFor": ["Fine lines and wrinkles", "Acne scars and other scars", "Uneven texture", "Enlarged pores", "Loss of firmness"],
+    "goodFor": [
+      "Fine lines and wrinkles",
+      "Acne scars and other scars",
+      "Uneven texture",
+      "Enlarged pores",
+      "Loss of firmness"
+    ],
     "options": [
-      { "name": "Microneedling with Growth Factors", "price": "$325", "text": "Growth factors support collagen and elastin production for smoother, firmer skin." },
-      { "name": "Microneedling with PRX", "price": "$450", "text": "Paired with PRX for extra tightening and brightening." },
-      { "name": "Exosome Therapy (series of 3)", "price": "$945", "text": "A three-session series focused on deep skin regeneration and repair." }
+      {
+        "name": "Microneedling with Growth Factors",
+        "price": "$325",
+        "text": "Growth factors support collagen and elastin production for smoother, firmer skin."
+      },
+      {
+        "name": "Microneedling with PRX",
+        "price": "$450",
+        "text": "Paired with PRX for extra tightening and brightening."
+      },
+      {
+        "name": "Exosome Therapy (series of 3)",
+        "price": "$945",
+        "text": "A three-session series focused on deep skin regeneration and repair."
+      }
     ],
     "steps": [
-      { "title": "Consult", "text": "We assess your skin and build a plan around your goals." },
-      { "title": "Prep", "text": "Your skin is cleansed and a numbing solution is applied for comfort." },
-      { "title": "Treat", "text": "The Rejuvapen NXT creates micro-channels that kick-start healing." },
-      { "title": "Soothe", "text": "Calming serums finish the treatment and nourish your skin." }
+      {
+        "title": "Consult",
+        "text": "We assess your skin and build a plan around your goals."
+      },
+      {
+        "title": "Prep",
+        "text": "Your skin is cleansed and a numbing solution is applied for comfort."
+      },
+      {
+        "title": "Treat",
+        "text": "The Rejuvapen NXT creates micro-channels that kick-start healing."
+      },
+      {
+        "title": "Soothe",
+        "text": "Calming serums finish the treatment and nourish your skin."
+      }
     ],
     "faqs": [
-      { "q": "Does it hurt?", "a": "We numb your skin first, so most people feel only light pressure or a mild scratching sensation." },
-      { "q": "Is there downtime?", "a": "Very little. Most people return to their normal routine right away, with some pinkness for a day or so." },
-      { "q": "How many sessions will I need?", "a": "A series works best, spaced 4–6 weeks apart. We'll recommend a plan at your consultation." },
-      { "q": "What does it cost?", "a": "From $325 with growth factors, $450 with PRX, or $945 for a three-session exosome series." }
+      {
+        "q": "Does it hurt?",
+        "a": "We numb your skin first, so most people feel only light pressure or a mild scratching sensation."
+      },
+      {
+        "q": "Is there downtime?",
+        "a": "Very little. Most people return to their normal routine right away, with some pinkness for a day or so."
+      },
+      {
+        "q": "How many sessions will I need?",
+        "a": "A series works best, spaced 4–6 weeks apart. We'll recommend a plan at your consultation."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "From $325 with growth factors, $450 with PRX, or $945 for a three-session exosome series."
+      }
     ],
     "bookUrl": "",
     "buyUrl": "https://square.link/u/kpi0piF0",
-    "image": ""
+    "image": "/img/photos/microneedling.webp"
   },
   {
     "slug": "prx_derm_perfexion",
@@ -114,25 +235,75 @@
       "PRX Derm Perfexion is a needle-free treatment that stimulates collagen using a blend of TCA, hydrogen peroxide and kojic acid, pressed gently into the skin. You get the benefits of a deep peel without the peeling, redness or downtime.",
       "Many clients notice tighter, smoother skin after the very first session, and tone, elasticity and hydration keep improving with each treatment."
     ],
-    "goodFor": ["Sagging or crepey skin on the face and body", "Pigment and sun spots", "Fine lines and wrinkles", "Acne scars and large pores", "Stretch marks", "Dull, dry skin"],
+    "goodFor": [
+      "Sagging or crepey skin on the face and body",
+      "Pigment and sun spots",
+      "Fine lines and wrinkles",
+      "Acne scars and large pores",
+      "Stretch marks",
+      "Dull, dry skin"
+    ],
     "options": [
-      { "name": "PRX Derm Perfexion series (4–6 weekly treatments)", "price": "$1,250", "text": "Includes two take-home products: a WIQO smoothing serum and a moisturizing face cream." },
-      { "name": "PRX Booster", "price": "$325", "text": "A single treatment to keep your results going between series." }
+      {
+        "name": "PRX Derm Perfexion series (4–6 weekly treatments)",
+        "price": "$1,250",
+        "text": "Includes two take-home products: a WIQO smoothing serum and a moisturizing face cream."
+      },
+      {
+        "name": "PRX Booster",
+        "price": "$325",
+        "text": "A single treatment to keep your results going between series."
+      }
     ],
     "steps": [
-      { "title": "Analyze", "text": "We start with a detailed skin analysis and a plan made for you." },
-      { "title": "Apply", "text": "The PRX solution is massaged into the skin with gentle pressure." },
-      { "title": "Repeat weekly", "text": "Four to six weekly sessions build collagen and refine tone." },
-      { "title": "Maintain", "text": "Occasional boosters keep your results going." }
+      {
+        "title": "Analyze",
+        "text": "We start with a detailed skin analysis and a plan made for you."
+      },
+      {
+        "title": "Apply",
+        "text": "The PRX solution is massaged into the skin with gentle pressure."
+      },
+      {
+        "title": "Repeat weekly",
+        "text": "Four to six weekly sessions build collagen and refine tone."
+      },
+      {
+        "title": "Maintain",
+        "text": "Occasional boosters keep your results going."
+      }
     ],
     "faqs": [
-      { "q": "How is this different from a regular peel?", "a": "PRX gives you deep-peel benefits with no visible peeling, no redness and no social downtime." },
-      { "q": "How often will I come in?", "a": "Once a week for 4–6 weeks, followed by occasional boosters." },
-      { "q": "What does it cost?", "a": "The series starts at $1,250 including take-home products. Boosters are $325." }
+      {
+        "q": "How is this different from a regular peel?",
+        "a": "PRX gives you deep-peel benefits with no visible peeling, no redness and no social downtime."
+      },
+      {
+        "q": "How often will I come in?",
+        "a": "Once a week for 4–6 weeks, followed by occasional boosters."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "The series starts at $1,250 including take-home products. Boosters are $325."
+      }
     ],
     "bookUrl": "",
     "buyUrl": "https://square.link/u/8RalKC3x",
-    "image": ""
+    "image": "/img/photos/prx.webp",
+    "results": [
+      "/img/results/prx-01.webp",
+      "/img/results/prx-02.webp",
+      "/img/results/prx-03.webp",
+      "/img/results/prx-04.webp",
+      "/img/results/prx-05.webp",
+      "/img/results/prx-06.webp",
+      "/img/results/prx-07.webp",
+      "/img/results/prx-08.webp",
+      "/img/results/prx-09.webp",
+      "/img/results/prx-10.webp",
+      "/img/results/prx-11.webp",
+      "/img/results/prx-12.webp"
+    ]
   },
   {
     "slug": "chemical_peel",
@@ -148,25 +319,61 @@
       "A professional peel removes damaged outer layers of skin so healthier, brighter skin can come through. It speeds up cell renewal and supports new collagen, so your skin looks firmer and clearer, and results build with each treatment.",
       "Every peel starts with a skin analysis, so we choose the right strength and products for you. You'll go home with clear aftercare instructions for the healing days."
     ],
-    "goodFor": ["Melasma and uneven pigment", "Acne and acne scars", "Fine lines and wrinkles", "Rough texture", "Enlarged pores"],
+    "goodFor": [
+      "Melasma and uneven pigment",
+      "Acne and acne scars",
+      "Fine lines and wrinkles",
+      "Rough texture",
+      "Enlarged pores"
+    ],
     "options": [
-      { "name": "ZO 3-Step Peel", "price": "$325", "text": "An exfoliating, repairing peel for melasma, acne, fine lines, rough texture and enlarged pores." },
-      { "name": "ZO 3-Step Peel (series of 3)", "price": "$800", "text": "Three peels for deeper, longer-lasting improvement in tone and clarity." },
-      { "name": "Custom peels", "price": "From $50", "text": "Lighter peels matched to your skin. Price depends on the peel and products used." }
+      {
+        "name": "ZO 3-Step Peel",
+        "price": "$325",
+        "text": "An exfoliating, repairing peel for melasma, acne, fine lines, rough texture and enlarged pores."
+      },
+      {
+        "name": "ZO 3-Step Peel (series of 3)",
+        "price": "$800",
+        "text": "Three peels for deeper, longer-lasting improvement in tone and clarity."
+      },
+      {
+        "name": "Custom peels",
+        "price": "From $50",
+        "text": "Lighter peels matched to your skin. Price depends on the peel and products used."
+      }
     ],
     "steps": [
-      { "title": "Analyze", "text": "We look at your skin and choose the right peel and strength." },
-      { "title": "Apply", "text": "The peel is applied evenly and carefully by a trained professional." },
-      { "title": "Heal", "text": "You'll get personalized aftercare to support your skin as it renews." }
+      {
+        "title": "Analyze",
+        "text": "We look at your skin and choose the right peel and strength."
+      },
+      {
+        "title": "Apply",
+        "text": "The peel is applied evenly and carefully by a trained professional."
+      },
+      {
+        "title": "Heal",
+        "text": "You'll get personalized aftercare to support your skin as it renews."
+      }
     ],
     "faqs": [
-      { "q": "Does it hurt?", "a": "You may feel some warmth or tingling, but discomfort is usually minimal. We're happy to talk through comfort options at your consultation." },
-      { "q": "How long is recovery?", "a": "Anywhere from a few days to a week, depending on the strength of the peel." },
-      { "q": "What does it cost?", "a": "Between about $50 and $325 depending on the peel. The ZO 3-Step series of three is $800." }
+      {
+        "q": "Does it hurt?",
+        "a": "You may feel some warmth or tingling, but discomfort is usually minimal. We're happy to talk through comfort options at your consultation."
+      },
+      {
+        "q": "How long is recovery?",
+        "a": "Anywhere from a few days to a week, depending on the strength of the peel."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "Between about $50 and $325 depending on the peel. The ZO 3-Step series of three is $800."
+      }
     ],
     "bookUrl": "",
     "buyUrl": "https://square.link/u/bogHjp1q",
-    "image": ""
+    "image": "/img/photos/chemical-peel.webp"
   },
   {
     "slug": "dermaplaning",
@@ -182,22 +389,54 @@
       "Dermaplaning uses a sterile, surgical-grade blade to gently remove dead skin cells and fine facial hair (\"peach fuzz\"). The dirt and oil trapped in that fuzz go with it.",
       "Your skin looks brighter and feels smoother right away, your skincare absorbs better, and makeup goes on beautifully. It's a great choice if you'd like exfoliation without chemicals."
     ],
-    "goodFor": ["Dull skin", "Peach fuzz", "Makeup that won't sit smoothly", "Anyone who prefers non-chemical exfoliation"],
-    "includes": ["Deep cleanse", "Dermaplaning", "Masque", "Neck and scalp massage", "Moisturizer, SPF and finishing products"],
+    "goodFor": [
+      "Dull skin",
+      "Peach fuzz",
+      "Makeup that won't sit smoothly",
+      "Anyone who prefers non-chemical exfoliation"
+    ],
+    "includes": [
+      "Deep cleanse",
+      "Dermaplaning",
+      "Masque",
+      "Neck and scalp massage",
+      "Moisturizer, SPF and finishing products"
+    ],
     "steps": [
-      { "title": "Cleanse", "text": "We thoroughly cleanse and prep your skin." },
-      { "title": "Exfoliate", "text": "A sterile blade gently clears away dead skin and fine hair." },
-      { "title": "Nourish", "text": "A masque, a neck and scalp massage, then moisturizer and SPF." }
+      {
+        "title": "Cleanse",
+        "text": "We thoroughly cleanse and prep your skin."
+      },
+      {
+        "title": "Exfoliate",
+        "text": "A sterile blade gently clears away dead skin and fine hair."
+      },
+      {
+        "title": "Nourish",
+        "text": "A masque, a neck and scalp massage, then moisturizer and SPF."
+      }
     ],
     "faqs": [
-      { "q": "Will my hair grow back thicker?", "a": "No. Fine facial hair grows back the same soft texture." },
-      { "q": "Is it right for all skin types?", "a": "Yes, dermaplaning works for all skin types." },
-      { "q": "How often should I come in?", "a": "Every 3–4 weeks keeps your skin smooth and bright." },
-      { "q": "What does it cost?", "a": "$185 for the full dermaplaning facial." }
+      {
+        "q": "Will my hair grow back thicker?",
+        "a": "No. Fine facial hair grows back the same soft texture."
+      },
+      {
+        "q": "Is it right for all skin types?",
+        "a": "Yes, dermaplaning works for all skin types."
+      },
+      {
+        "q": "How often should I come in?",
+        "a": "Every 3–4 weeks keeps your skin smooth and bright."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "$185 for the full dermaplaning facial."
+      }
     ],
     "bookUrl": "https://app.squareup.com/appointments/buyer/widget/v4861ovt7orpfl/A4MX4PPRN71DQ",
     "buyUrl": "https://square.link/u/yoDZsrsg",
-    "image": ""
+    "image": "/img/photos/dermaplaning.webp"
   },
   {
     "slug": "body_program",
@@ -213,23 +452,55 @@
       "Your skin doesn't stop at your jawline. Our Body Program brings the same results-focused care to scars, stretch marks, uneven texture and thinning hair, along with treatments that hydrate and restore.",
       "Because every body and every goal is different, we start with a personal consultation and build your plan from there."
     ],
-    "goodFor": ["Scars and stretch marks", "Uneven body texture", "Thinning hair on the scalp", "Dry, dehydrated skin"],
+    "goodFor": [
+      "Scars and stretch marks",
+      "Uneven body texture",
+      "Thinning hair on the scalp",
+      "Dry, dehydrated skin"
+    ],
     "options": [
-      { "name": "Scar, texture & stretch mark treatment", "price": "By consultation", "text": "Microneedling combined with PRX Derm Perfexion and exosomes to stimulate collagen and support healing." },
-      { "name": "Scalp hair restoration", "price": "By consultation", "text": "Microneedling and microchanneling of the scalp with exosomes, focused on thinning areas." },
-      { "name": "Body wraps, scrubs & hydration", "price": "By consultation", "text": "Detoxifying wraps and scrubs, nourishing creams and oils, and therapeutic massage with optional aromatherapy." }
+      {
+        "name": "Scar, texture & stretch mark treatment",
+        "price": "By consultation",
+        "text": "Microneedling combined with PRX Derm Perfexion and exosomes to stimulate collagen and support healing."
+      },
+      {
+        "name": "Scalp hair restoration",
+        "price": "By consultation",
+        "text": "Microneedling and microchanneling of the scalp with exosomes, focused on thinning areas."
+      },
+      {
+        "name": "Body wraps, scrubs & hydration",
+        "price": "By consultation",
+        "text": "Detoxifying wraps and scrubs, nourishing creams and oils, and therapeutic massage with optional aromatherapy."
+      }
     ],
     "steps": [
-      { "title": "Consult", "text": "We talk through your goals and look at the areas you'd like to treat." },
-      { "title": "Plan", "text": "Together we choose the right treatments and timing." },
-      { "title": "Treat & rest", "text": "Your treatment, followed by time to rest and personal care recommendations." }
+      {
+        "title": "Consult",
+        "text": "We talk through your goals and look at the areas you'd like to treat."
+      },
+      {
+        "title": "Plan",
+        "text": "Together we choose the right treatments and timing."
+      },
+      {
+        "title": "Treat & rest",
+        "text": "Your treatment, followed by time to rest and personal care recommendations."
+      }
     ],
     "faqs": [
-      { "q": "What does it cost?", "a": "It depends on the area, the treatment and the products used. We'll give you clear pricing at your consultation." },
-      { "q": "How often should I come in?", "a": "Once a month is a great rhythm for most people, but we'll tailor it to your goals." }
+      {
+        "q": "What does it cost?",
+        "a": "It depends on the area, the treatment and the products used. We'll give you clear pricing at your consultation."
+      },
+      {
+        "q": "How often should I come in?",
+        "a": "Once a month is a great rhythm for most people, but we'll tailor it to your goals."
+      }
     ],
     "bookUrl": "",
     "buyUrl": "",
-    "image": ""
+    "image": "/img/photos/body-program.webp"
   }
 ]

@@ -69,6 +69,19 @@ const bookUrl = s.bookUrl || site.links.book;
     </div>
   </section>
 
+  {s.results && (
+    <section class="section cream">
+      <div class="wrap">
+        <div class="center narrow" style="margin-bottom:2rem">
+          <span class="kicker">Real clients, real results</span>
+          <h2>Before & after</h2>
+          <p class="muted">Every one of these is an In Bloom client, photographed before and after their {s.short} treatments. Results vary from person to person.</p>
+        </div>
+        <div class="results">{s.results.map((r) => <img src={r} alt={`${s.short} before and after, In Bloom client`} loading="lazy" />)}</div>
+      </div>
+    </section>
+  )}
+
   <section class="section blush">
     <div class="wrap">
       <span class="kicker">Your visit</span>
