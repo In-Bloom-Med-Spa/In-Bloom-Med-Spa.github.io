@@ -3,6 +3,7 @@
   "id": "jess-waldrop",
   "name": "Jess Waldrop",
   "title": "Licensed Medical Aesthetician (LMA)",
+  "credential": "LMA",
   "business": "In Bloom Aesthetics + Med Spa",
   "services": [
    "DiamondGlow",
@@ -25,6 +26,7 @@
   "id": "lyndsey-wash",
   "name": "Lyndsey Wash",
   "title": "Physician Assistant (PA-C)",
+  "credential": "PA-C",
   "business": "Embodiment Wellness Clinic",
   "services": [
    "Weight Loss",
@@ -43,7 +45,8 @@
  {
   "id": "brianne-taylor",
   "name": "Brianne Taylor",
-  "title": "Family Nurse Practitioner (APRN, FNP-C)",
+  "title": "Family Nurse Practitioner (APRN-FNP-C)",
+  "credential": "APRN-FNP-C",
   "business": "Embodiment Wellness Clinic",
   "services": [
    "Hormone Therapy",
@@ -65,6 +68,7 @@
   "id": "haylee-christopher",
   "name": "Haylee Christopher",
   "title": "Aesthetician",
+  "credential": "Aesthetician",
   "business": "HD Aesthetics",
   "services": [
    "Acne Expert (Face Reality)",
@@ -86,6 +90,7 @@
   "id": "amber-goulding",
   "name": "Amber Goulding",
   "title": "Aesthetician",
+  "credential": "Aesthetician",
   "business": "Amber Nicole Aesthetics",
   "services": [
    "Acne Expert (Face Reality)",
@@ -106,6 +111,7 @@
   "id": "alisha-banning",
   "name": "Alisha Banning",
   "title": "Licensed Medical Aesthetician (LMA) and Paramedical Tattoo Artist",
+  "credential": "LMA",
   "business": "Advanced Aesthetics",
   "services": [
    "Anti-Aging",
@@ -128,6 +134,7 @@
   "id": "b-marie-maniatis",
   "name": "B. Marie Maniatis",
   "title": "Scalp Micropigmentation Specialist",
+  "credential": "SMP Specialist",
   "business": "Atlas Aesthetix",
   "services": [
    "Scalp Micropigmentation",
@@ -147,6 +154,7 @@
   "id": "lucilene-mcguckin",
   "name": "Lucilene McGuckin",
   "title": "Licensed Esthetician",
+  "credential": "Licensed Esthetician",
   "business": "Wax and Glow by Luci",
   "services": [
    "Waxing for All Skin Types"
