@@ -1,5 +1,6 @@
 [
   {
+    "group": "Treatments",
     "slug": "hydrafacial",
     "label": "Hydrafacial",
     "heading": "Let's Get You Glowing",
@@ -9,6 +10,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "diamondglow",
     "label": "DiamondGlow",
     "heading": "Fresh, Radiant Skin Is on the Way",
@@ -18,6 +20,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "microneedling",
     "label": "Microneedling",
     "heading": "Smoother Skin Starts Here",
@@ -27,6 +30,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "prx",
     "label": "PRX Derm Perfexion",
     "heading": "Real Results, Zero Downtime",
@@ -36,6 +40,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "chemical-peel",
     "label": "Chemical Peel",
     "heading": "A Brighter Complexion Ahead",
@@ -45,6 +50,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "dermaplaning",
     "label": "Dermaplaning",
     "heading": "Soft, Smooth Skin Coming Up",
@@ -54,6 +60,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "body",
     "label": "Body Treatments",
     "heading": "Care That Goes Beyond Your Face",
@@ -63,6 +70,7 @@
     "book": true
   },
   {
+    "group": "Treatments",
     "slug": "facials",
     "label": "Facials and Skincare",
     "heading": "Let's Find What's Right for Your Skin",
@@ -72,15 +80,67 @@
     "book": true
   },
   {
-    "slug": "microblading",
-    "label": "Microblading",
-    "heading": "We'll Be in Touch Soon",
-    "message": "Thanks for asking about microblading. Someone from our team will reach out soon to answer your questions and connect you with the right specialist.",
+    "group": "From Our Specialists",
+    "slug": "botox",
+    "label": "Botox/Dysport",
+    "heading": "Refreshed, Natural Results",
+    "message": "Thanks for asking about Botox and Dysport. Someone from our team will reach out soon to connect you with Lyndsey Wash, PA-C, who can talk through your goals and options.",
+    "link": "/about#lyndsey-wash",
+    "linkLabel": "Meet Lyndsey",
+    "book": false
+  },
+  {
+    "group": "From Our Specialists",
+    "slug": "lip-filler",
+    "label": "Lip Filler",
+    "heading": "Let's Talk About Your Goals",
+    "message": "Thanks for asking about lip filler. Someone from our team will reach out soon to connect you with the right provider and answer your questions.",
     "link": "/about#team",
     "linkLabel": "Meet Our Team",
     "book": false
   },
   {
+    "group": "From Our Specialists",
+    "slug": "iv",
+    "label": "IV Therapy",
+    "heading": "Feel Your Best from the Inside Out",
+    "message": "Thanks for your interest in IV therapy. Someone from our team will reach out soon to connect you with Brianne Taylor, APRN-FNP-C, who can walk you through your options.",
+    "link": "/about#brianne-taylor",
+    "linkLabel": "Meet Brianne",
+    "book": false
+  },
+  {
+    "group": "From Our Specialists",
+    "slug": "hrt",
+    "label": "Hormone Replacement Therapy",
+    "heading": "Care That Fits Your Life",
+    "message": "Thanks for reaching out about hormone replacement therapy. Someone from our team will reach out soon to connect you with Brianne Taylor, APRN-FNP-C, to talk through your questions.",
+    "link": "/about#brianne-taylor",
+    "linkLabel": "Meet Brianne",
+    "book": false
+  },
+  {
+    "group": "From Our Specialists",
+    "slug": "smp",
+    "label": "Scalp Micropigmentation",
+    "heading": "Confidence Starts Here",
+    "message": "Thanks for your interest in scalp micropigmentation. Someone from our team will reach out soon to connect you with B. Marie Maniatis, our Scalp Micropigmentation Specialist.",
+    "link": "/about#b-marie-maniatis",
+    "linkLabel": "Meet B. Marie",
+    "book": false
+  },
+  {
+    "group": "From Our Specialists",
+    "slug": "areola",
+    "label": "Areola Tattooing",
+    "heading": "Restoring Confidence with Care",
+    "message": "Thank you for reaching out about areola tattooing. Someone from our team will be in touch soon to connect you with Alisha Banning, LMA, who provides this care with compassion and skill.",
+    "link": "/about#alisha-banning",
+    "linkLabel": "Meet Alisha",
+    "book": false
+  },
+  {
+    "group": "From Our Specialists",
     "slug": "brows",
     "label": "Brow Wax and Lamination",
     "heading": "Beautiful Brows Are Coming",
@@ -90,6 +150,7 @@
     "book": false
   },
   {
+    "group": "More at In Bloom",
     "slug": "membership",
     "label": "Membership Plans",
     "heading": "Welcome to the Family",
@@ -99,6 +160,7 @@
     "book": false
   },
   {
+    "group": "More at In Bloom",
     "slug": "gift-cards",
     "label": "Gift Cards",
     "heading": "What a Thoughtful Gift",
@@ -108,6 +170,7 @@
     "book": false
   },
   {
+    "group": "More at In Bloom",
     "slug": "institute",
     "label": "In Bloom Skincare Institute",
     "heading": "Your Next Chapter Starts Here",
@@ -117,6 +180,7 @@
     "book": false
   },
   {
+    "group": "More at In Bloom",
     "slug": "room-rentals",
     "label": "Treatment Room Rentals",
     "heading": "A Professional Home for Your Business",
@@ -126,6 +190,7 @@
     "book": false
   },
   {
+    "group": "More at In Bloom",
     "slug": "general",
     "label": "More information about what we offer",
     "heading": "We'll Be in Touch Soon",
