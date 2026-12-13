@@ -1,8 +1,28 @@
 ---
 // Full-width banner photo with the blush title box (from the original site).
+// FOCUS = where each photo should stay anchored when the banner trims it:
+// "X% Y%" — X is left→right, Y is top→bottom. Lower Y keeps more of the top (heads).
+// Add an entry when adding a new banner photo.
+const FOCUS: Record<string, string> = {
+  "about": "50% 30%",          // ribbon cutting — keep faces
+  "body-program": "50% 38%",   // hands, brush and back
+  "chemical-peel": "55% 42%",  // client's face + brush
+  "dermaplaning": "45% 52%",   // face, chin and blade
+  "diamondglow": "55% 48%",    // face and wand
+  "dr-beloso": "60% 45%",      // coat and stethoscope
+  "gift-cards": "50% 38%",     // gift card in hand
+  "home": "50% 32%",           // In Bloom sign on the wall
+  "hydrafacial": "55% 48%",    // face and Hydrafacial tip
+  "institute": "40% 18%",      // Jess and student — keep both faces
+  "microneedling": "60% 52%",  // face and pen
+  "prx": "55% 45%",            // face and application
+  "room-rentals": "35% 55%",   // treatment chair and room
+  "treatments": "66% 12%",     // Haylee's face at the top
+};
 const { img, line1, line2, alt = "" } = Astro.props;
+const focus = FOCUS[img] ?? "50% 40%";
 ---
 <div class="hero">
-  <img src={`/img/hero/${img}.webp`} srcset={`/img/hero/${img}-sm.webp 900w, /img/hero/${img}.webp 1920w`} sizes="100vw" alt={alt} fetchpriority="high" />
+  <img src={`/img/hero/${img}.webp`} srcset={`/img/hero/${img}-sm.webp 900w, /img/hero/${img}.webp 1920w`} sizes="100vw" alt={alt} fetchpriority="high" style={`object-position:${focus}`} />
   <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>
 </div>
