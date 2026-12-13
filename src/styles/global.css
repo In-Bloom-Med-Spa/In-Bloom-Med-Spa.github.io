@@ -63,9 +63,9 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-/* Header spans the full width: logo lettering lines up with the banner title (20px from the left),
+/* Header spans the full width: logo lettering lines up with the banner title (40px from the left),
    Book button sits the same distance from the right. (The logo file has ~5px of built-in space.) */
-.site-header .inner { width: 100%; margin: 0; padding: 0 20px 0 15px; height: var(--header); display: flex; align-items: center; gap: 2rem; }
+.site-header .inner { width: 100%; margin: 0; padding: 0 40px 0 35px; height: var(--header); display: flex; align-items: center; gap: 2rem; }
 .brand img { width: 170px; }
 .site-header nav { margin-left: auto; }
 .site-header nav > ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: .3rem; }
@@ -89,7 +89,7 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
 .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.18), rgba(0,0,0,0) 45%); }
 /* Title box scales with the page width (like the original site): flush left, fluid padding and type */
-.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(1.5rem, 4.5vw, 4.5rem); background: #e6b8af; padding: 10px 36px 10px 20px; margin: 0; max-width: min(94%, 62vw); }
+.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(1.5rem, 4.5vw, 4.5rem); background: #e6b8af; padding: 15px 36px 15px 40px; margin: 0; max-width: min(94%, 62vw); }
 .hero .title span { display: block; font-family: var(--display); color: var(--ink); line-height: 1.25; }
 /* Sizes match the original site: 48px / 30px on computers, 34px / 18px on phones */
 .hero .title .l1 { font-size: clamp(34px, calc(22px + 2.6vw), 48px); }
@@ -241,7 +241,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   :root { --header: 70px; }
   body { font-size: 17px; }
   .brand img { width: 130px; }
-  .site-header .inner { padding: 0 12px 0 12px; }
+  .site-header .inner { padding: 0 20px 0 20px; }
   .header-book { display: none; }
   .split, .split.flip { grid-template-columns: 1fr; }
   .split.flip > .media { order: 0; }
@@ -250,7 +250,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .plans { gap: 2rem; }
   .steps li { grid-template-columns: 44px 1fr; padding: 1.2rem; gap: .9rem; }
   .steps li::before { width: 40px; height: 40px; font-size: 1rem; }
-  .hero .title { padding: 8px 24px 9px 16px; max-width: 94%; }
+  .hero .title { padding: 12px 24px 13px 24px; max-width: 94%; }
   .foot { grid-template-columns: 1fr; text-align: center; }
   .foot img { margin-inline: auto; }
 }
