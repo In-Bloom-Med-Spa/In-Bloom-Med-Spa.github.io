@@ -34,6 +34,16 @@ const general = topics.find((t) => t.slug === "general");
       var link = document.getElementById("ty-link");
       link.textContent = t.linkLabel; link.href = t.link;
       document.getElementById("ty-book").hidden = !t.book;
+      // Glide down so the message starts right where the banner photo ends (just under the header).
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          var hero = document.querySelector(".hero");
+          var header = document.querySelector(".site-header");
+          if (!hero) return;
+          var top = hero.getBoundingClientRect().bottom + scrollY - (header ? header.offsetHeight : 0);
+          window.scrollTo({ top: top, behavior: "smooth" });
+        }, 350);
+      });
     })();
   </script>
 </Base>
