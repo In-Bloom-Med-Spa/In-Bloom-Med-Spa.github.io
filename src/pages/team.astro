@@ -1,19 +1,15 @@
 ---
-import Base from "../layouts/Base.astro";
-import TeamList from "../components/TeamList.astro";
-import team from "../data/team.json";
+// The team now lives on the About page (/about#team). This keeps old /team and /team#name links working.
 ---
-<Base
-  title="Meet the Team | In Bloom Med Spa Skincare Experts in Fishhawk, Lithia"
-  description="Meet the skincare experts, aestheticians and medical providers at In Bloom Med Spa in Fishhawk, Lithia, FL, and book directly with the specialist who fits your goals."
-  hero={{ img: "about", faces: team.map((m) => m.photo), line1: "Meet the Team", line2: "Our Skincare Experts", alt: "The In Bloom Med Spa team" }}
->
-  <section class="section">
-    <div class="narrow center">
-      <h2>Meet the In Bloom Med Spa Skincare Experts</h2>
-      <span class="bar"></span>
-      <p class="lead">At In Bloom Med Spa, we pride ourselves on our team of highly trained and passionate skincare professionals. Each member brings a unique set of skills and expertise, ensuring that we offer the highest quality care. Reach out directly with the link or phone number provided, or use the button to book.</p>
-    </div>
-    <div class="wrap" style="margin-top:3rem"><TeamList /></div>
-  </section>
-</Base>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Meet the Team | In Bloom Med Spa</title>
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://www.inbloommedspa.com/about" />
+  <meta http-equiv="refresh" content="0; url=/about#team" />
+  <script is:inline>location.replace("/about" + (location.hash || "#team"));</script>
+</head>
+<body><p><a href="/about#team">Meet the Team</a></p></body>
+</html>

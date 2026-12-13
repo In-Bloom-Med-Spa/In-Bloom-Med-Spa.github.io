@@ -24,7 +24,7 @@ import team from "../data/team.json";
   ))}
 </div>
 <script>
-  // Spotlight the team member linked from the menu (/team#name): center the card, highlight it,
+  // Spotlight the team member linked from the menu (/about#name): center the card, highlight it,
   // then return everything to normal on the visitor's first click, scroll or key press.
   const END_EVENTS = ["pointerdown", "wheel", "touchmove", "keydown"] as const;
   let armTimer: number | undefined;
@@ -39,6 +39,8 @@ import team from "../data/team.json";
   const spotlight = (smooth: boolean) => {
     const id = decodeURIComponent(location.hash.slice(1));
     const el = id ? document.getElementById(id) : null;
+    // "Meet the Team" link (/about#team): line the section up under the header once photos above have loaded.
+    if (el && id === "team") { el.scrollIntoView({ block: "start", behavior: smooth ? "smooth" : ("instant" as ScrollBehavior) }); return; }
     if (!el || !el.classList.contains("member")) return;
     clear();
     el.scrollIntoView({ block: "center", behavior: smooth ? "smooth" : ("instant" as ScrollBehavior) });

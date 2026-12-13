@@ -7,8 +7,8 @@ const nav = [
   { label: "About", children: [
       { label: "About Us", href: "/about" },
       { label: "About Dr. Beloso", href: "/about_dr_beloso" },
-      { label: "Meet the Team", href: "/team" },
-      ...team.map((m) => ({ label: m.name, href: `/team#${m.id}`, indent: true })),
+      { label: "Meet the Team", href: "/about#team" },
+      ...team.map((m) => ({ label: m.name, href: `/about#${m.id}`, indent: true })),
     ] },
   { label: "Contact", children: [
       { label: "Contact Us", href: "/contact" },
@@ -88,7 +88,7 @@ const nav = [
       if (li.contains(document.activeElement)) (document.activeElement as HTMLElement).blur();
     });
   });
-  // Choosing an item closes the menu right away, even when it only scrolls the same page (e.g. /team#name).
+  // Choosing an item closes the menu right away, even when it only scrolls the same page (e.g. /about#name).
   // The dropdown stays shut until the cursor leaves that tab, so hovering doesn't instantly reopen it.
   header?.querySelectorAll(".sub a").forEach((a) => {
     a.addEventListener("click", () => {

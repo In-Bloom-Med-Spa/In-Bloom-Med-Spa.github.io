@@ -163,25 +163,11 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .plan li::before { content: "✓"; position: absolute; left: .2rem; color: var(--blush-dark); font-weight: 600; }
 .plan .btn { margin-top: auto; }
 
-/* Team page banner: a wall of the team's headshots instead of one photo (built from team.json). */
-.hero.faces { background: #fff; }
-.hero.faces .face-grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; }
-.hero.faces .face-grid img { position: static; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 14%; }
-@media (min-width: 1700px) { .hero.faces .face-grid img { object-position: 50% 18%; } }
-/* Smaller screens: the title box would cover faces, so it tucks just under the photo grid instead. */
-@media (max-width: 1000px) {
-  .hero.faces { height: auto; display: flex; flex-direction: column; align-items: flex-start; background: #fff; }
-  .hero.faces::after { display: none; }
-  .hero.faces .face-grid { position: relative; inset: auto; width: 100%; height: 56vw; }
-  .hero.faces .title { position: relative; bottom: auto; margin-top: -28px; }
-}
-@media (max-width: 560px) { .hero.faces .face-grid { height: 80vw; } }
-
 /* Team */
 .team { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
 .team > .member { flex: 0 0 calc((100% - 4rem) / 3); }
 .member { background: #fff; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; scroll-margin-top: calc(var(--header) + 28px); transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .45s, box-shadow .45s; }
-/* Spotlight when a team member is linked from the menu (/team#name). TeamList.astro adds .is-spotlit
+/* Spotlight when a team member is linked from the menu (/about#name). TeamList.astro adds .is-spotlit
    on arrival and removes it as soon as the visitor clicks, scrolls or presses a key, so it never lingers. */
 .member.is-spotlit { transform: translateY(-6px) scale(1.02); border-color: var(--blush); box-shadow: 0 0 0 2px var(--blush), 0 22px 44px -28px rgba(42, 34, 38, .28); outline: 2px solid transparent; animation: member-ripple 1.1s ease-out .25s 2; position: relative; z-index: 1; }
 .member.is-spotlit .photo img { transform: scale(1.03); }
