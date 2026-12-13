@@ -32,8 +32,8 @@ const isPhoto = (n) => /treatment/.test(n);
     <div class="wrap cards three" style="margin-top:3rem">
       {treatments.map((t) => (
         <article class="treat">
-          <a class="thumb" href={`/${t.page}`} style={isPhoto(t.img) ? "padding:0" : ""}>
-            <img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" style={isPhoto(t.img) ? "max-height:none;width:100%;height:100%;object-fit:cover" : ""} />
+          <a class={isPhoto(t.img) ? "thumb photo" : "thumb"} href={`/${t.page}`}>
+            <img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" />
           </a>
           <div class="body">
             <div class="top"><h3>{t.name}</h3><span class="price">{t.price}</span></div>

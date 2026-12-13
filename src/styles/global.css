@@ -136,7 +136,10 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 /* Treatments & prices */
 .treat { background: #fff; border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); transition: box-shadow .25s; }
 .treat:hover { box-shadow: var(--shadow); }
-.treat .thumb { background: var(--cream); height: 210px; display: grid; place-items: center; padding: 1.2rem; }
+.treat .thumb { background: var(--cream); height: 210px; display: grid; place-items: center; padding: 1.2rem; overflow: hidden; }
+/* A real photo (not a product cutout) fills the frame edge to edge and is trimmed to fit — never overflows. */
+.treat .thumb.photo { display: block; padding: 0; }
+.treat .thumb.photo img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
 .treat .thumb img { max-height: 170px; width: auto; object-fit: contain; }
 .treat .thumb.word { font-family: var(--display); font-size: 1.5rem; color: var(--blush-dark); text-align: center; padding: 2rem; }
 .treat .body { padding: 1.5rem 1.6rem 1.7rem; display: flex; flex-direction: column; flex: 1; }
