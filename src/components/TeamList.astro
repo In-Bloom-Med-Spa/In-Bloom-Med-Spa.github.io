@@ -29,3 +29,18 @@ const split = (n) => {
     );
   })}
 </div>
+<script>
+  // When arriving at /team#name, re-center on that person once the page has finished loading
+  // (fonts and photos can shift the layout after the browser's first jump).
+  const focusMember = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    if (!el || !el.classList.contains("member")) return;
+    el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
+  };
+  if (document.readyState === "complete") focusMember(); else window.addEventListener("load", focusMember, { once: true });
+  window.addEventListener("hashchange", () => requestAnimationFrame(() => {
+    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el?.classList.contains("member")) el.scrollIntoView({ block: "center", behavior: "smooth" });
+  }));
+</script>
