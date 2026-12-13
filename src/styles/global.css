@@ -163,6 +163,20 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .plan li::before { content: "✓"; position: absolute; left: .2rem; color: var(--blush-dark); font-weight: 600; }
 .plan .btn { margin-top: auto; }
 
+/* Team page banner: a wall of the team's headshots instead of one photo (built from team.json). */
+.hero.faces { background: #fff; }
+.hero.faces .face-grid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; }
+.hero.faces .face-grid img { position: static; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 14%; }
+@media (min-width: 1700px) { .hero.faces .face-grid img { object-position: 50% 18%; } }
+/* Smaller screens: the title box would cover faces, so it tucks just under the photo grid instead. */
+@media (max-width: 1000px) {
+  .hero.faces { height: auto; display: flex; flex-direction: column; align-items: flex-start; background: #fff; }
+  .hero.faces::after { display: none; }
+  .hero.faces .face-grid { position: relative; inset: auto; width: 100%; height: 56vw; }
+  .hero.faces .title { position: relative; bottom: auto; margin-top: -28px; }
+}
+@media (max-width: 560px) { .hero.faces .face-grid { height: 80vw; } }
+
 /* Team */
 .team { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
 .team > .member { flex: 0 0 calc((100% - 4rem) / 3); }

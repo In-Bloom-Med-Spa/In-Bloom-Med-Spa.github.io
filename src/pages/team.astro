@@ -1,11 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
 import TeamList from "../components/TeamList.astro";
+import team from "../data/team.json";
 ---
 <Base
   title="Meet the Team | In Bloom Med Spa Skincare Experts in Fishhawk, Lithia"
   description="Meet the skincare experts, aestheticians and medical providers at In Bloom Med Spa in Fishhawk, Lithia, FL, and book directly with the specialist who fits your goals."
-  hero={{ img: "about", line1: "Meet the Team", line2: "Our Skincare Experts", alt: "In Bloom Med Spa" }}
+  hero={{ img: "about", faces: team.map((m) => m.photo), line1: "Meet the Team", line2: "Our Skincare Experts", alt: "The In Bloom Med Spa team" }}
 >
   <section class="section">
     <div class="narrow center">

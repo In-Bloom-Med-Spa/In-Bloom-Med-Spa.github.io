@@ -53,7 +53,7 @@ const business = {
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#E6B8AF" />
-    {hero && <link rel="preload" as="image" href={`/img/hero/${hero.img}.webp`} imagesrcset={`/img/hero/${hero.img}-sm.webp 900w, /img/hero/${hero.img}.webp 1920w`} imagesizes="100vw" />}
+    {hero && !hero.faces && <link rel="preload" as="image" href={`/img/hero/${hero.img}.webp`} imagesrcset={`/img/hero/${hero.img}-sm.webp 900w, /img/hero/${hero.img}.webp 1920w`} imagesizes="100vw" />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />

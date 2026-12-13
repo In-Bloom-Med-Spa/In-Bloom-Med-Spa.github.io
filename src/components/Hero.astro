@@ -19,10 +19,19 @@ const FOCUS: Record<string, string> = {
   "room-rentals": "35% 55%",   // treatment chair and room
   "treatments": "66% 12%",     // Haylee's face at the top
 };
-const { img, line1, line2, alt = "" } = Astro.props;
+const { img, line1, line2, alt = "", faces } = Astro.props;
 const focus = FOCUS[img] ?? "50% 40%";
 ---
+{faces ? (
+<div class="hero faces">
+  <div class="face-grid" aria-hidden="true">
+    {faces.map((f, i) => <img src={`/img/pics/${f}.webp`} alt="" fetchpriority={i < 4 ? "high" : "auto"} width="800" height="1000" />)}
+  </div>
+  <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>
+</div>
+) : (
 <div class="hero">
   <img src={`/img/hero/${img}.webp`} srcset={`/img/hero/${img}-sm.webp 900w, /img/hero/${img}.webp 1920w`} sizes="100vw" alt={alt} fetchpriority="high" style={`object-position:${focus}`} />
   <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>
 </div>
+)}
