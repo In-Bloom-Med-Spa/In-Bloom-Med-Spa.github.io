@@ -6,7 +6,7 @@ const nav = [
   { label: "Home", href: "/" },
   { label: "About", children: [
       { label: "About Us", href: "/about" },
-      { label: "About Dr Beloso", href: "/about_dr_beloso" },
+      { label: "About Dr. Beloso", href: "/about_dr_beloso" },
       { label: "Meet The Team", href: "/team" },
       ...team.map((m) => ({ label: m.name.replace(/ - .*/, ""), href: `/team#${m.id}`, indent: true })),
     ] },
@@ -22,7 +22,7 @@ const nav = [
       { label: "PRX Derm Perfexion", href: "/prx_derm_perfexion", indent: true },
       { label: "Chemical Peel", href: "/chemical_peel", indent: true },
       { label: "Dermaplaning", href: "/dermaplaning", indent: true },
-      { label: "Body Program", href: "/body_program", indent: true },
+      { label: "Body Treatments", href: "/body_program", indent: true },
       { label: "Memberships", href: "/memberships" },
       { label: "Gift Cards", href: "/gift_cards" },
       { label: "In Bloom Institute", href: "/in_bloom_institute" },

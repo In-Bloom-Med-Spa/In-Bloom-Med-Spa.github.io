@@ -1,6 +1,6 @@
 ---
 import site from "../data/site.json";
-const { formHeading = "Fill out the form below for more information about the Spa.", interest = "" } = Astro.props;
+const { formHeading = "Fill out the form for more information about the spa.", interest = "" } = Astro.props;
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---

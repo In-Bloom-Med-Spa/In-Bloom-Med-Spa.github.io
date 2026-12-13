@@ -28,7 +28,7 @@
  },
  {
   "name": "PRX Derm Perfexion",
-  "price": "$1250",
+  "price": "$1,250",
   "desc": "Transform your skin without downtime with PRX Derm Perfexion, an innovative treatment designed to deeply rejuvenate the skin by promoting collagen production and skin elasticity, offering a more youthful appearance.",
   "page": "prx_derm_perfexion",
   "img": "prx-derm-logo",
@@ -47,7 +47,7 @@
  {
   "name": "Microneedling with Growth Factors",
   "price": "$325",
-  "desc": "Boost your skin’s natural healing process with Microneedling enhanced by growth factors. This advanced treatment targets fine lines, scars, and improves overall skin texture by stimulating collagen production.",
+  "desc": "Boost your skin’s natural healing process with Microneedling enhanced by growth factors. This advanced treatment targets fine lines and scars and improves overall skin texture by stimulating collagen production.",
   "page": "microneedling",
   "img": "rejuvapen-nxt",
   "btnLabel": "Get It Today!",

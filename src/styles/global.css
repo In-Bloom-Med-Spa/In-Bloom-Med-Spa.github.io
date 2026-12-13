@@ -83,10 +83,11 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
 .hero { position: relative; height: clamp(420px, 72vh, 660px); overflow: hidden; background: var(--cream); }
 .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.18), rgba(0,0,0,0) 45%); }
-.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(1.5rem, 5vw, 3.5rem); background: rgba(230, 184, 175, .96); padding: 1.3rem 2.6rem 1.4rem max(1.5rem, calc((100vw - 1280px) / 2 + 1.5rem)); margin: 0; max-width: 92%; }
+/* Title box scales with the page width (like the original site): flush left, fluid padding and type */
+.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(1.5rem, 4.5vw, 4.5rem); background: rgba(230, 184, 175, .96); padding: clamp(1rem, 1.7vw, 2.2rem) clamp(1.75rem, 4.2vw, 5.5rem) clamp(1.1rem, 1.9vw, 2.4rem) clamp(1.25rem, 3.2vw, 4rem); margin: 0; max-width: min(92%, 62vw); }
 .hero .title span { display: block; font-family: var(--display); color: var(--ink); line-height: 1.25; }
-.hero .title .l1 { font-size: clamp(1.9rem, 4vw, 2.9rem); }
-.hero .title .l2 { font-size: clamp(1.05rem, 2vw, 1.35rem); letter-spacing: .08em; margin-top: .3rem; }
+.hero .title .l1 { font-size: clamp(1.9rem, 3.4vw, 4.4rem); }
+.hero .title .l2 { font-size: clamp(1.05rem, 1.45vw, 1.95rem); letter-spacing: .08em; margin-top: .3rem; }
 
 /* Layout pieces */
 .split { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
@@ -241,7 +242,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .plans { gap: 2rem; }
   .steps li { grid-template-columns: 44px 1fr; padding: 1.2rem; gap: .9rem; }
   .steps li::before { width: 40px; height: 40px; font-size: 1rem; }
-  .hero .title { padding: 1rem 1.6rem 1.1rem 1.25rem; }
+  .hero .title { padding: 1rem 1.6rem 1.1rem 1.25rem; max-width: 92%; }
   .foot { grid-template-columns: 1fr; text-align: center; }
   .foot img { margin-inline: auto; }
 }
