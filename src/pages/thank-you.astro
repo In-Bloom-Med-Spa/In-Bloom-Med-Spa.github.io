@@ -1,9 +1,39 @@
 ---
+// Shown after the contact form is sent. The message matches the topic they chose
+// (?topic=hydrafacial etc.; wording lives in src/data/form-topics.json) and greets them by first name.
 import Base from "../layouts/Base.astro";
+import site from "../data/site.json";
+import topics from "../data/form-topics.json";
+const general = topics.find((t) => t.slug === "general");
 ---
-<Base noindex title="Thank You | In Bloom Med Spa" hero={{ img: "home", line1: "Thank You!", line2: "Message Received" }}>
-  <section class="section"><div class="narrow center">
-    <p>We'll be in touch soon. If it's time-sensitive, call or text us at <a href="tel:+18139900063">(813) 990-0063</a>.</p>
-    <div class="btn-row center"><a class="btn" href="/">Back to Home</a></div>
-  </div></section>
+<Base noindex contactForm={false} title="Thank You | In Bloom Med Spa" hero={{ img: "home", line1: "Thank You!", line2: "Message Received" }}>
+  <section class="section">
+    <div class="narrow center" id="ty">
+      <span class="eyebrow" id="ty-eyebrow">Message received</span>
+      <h2 id="ty-heading">{general.heading}</h2>
+      <span class="bar"></span>
+      <p class="lead"><span id="ty-hello"></span><span id="ty-message">{general.message}</span></p>
+      <div class="btn-row center">
+        <a class="btn" id="ty-link" href={general.link}>{general.linkLabel}</a>
+        <a class="btn ghost" id="ty-book" href={site.links.book} target="_blank" rel="noopener" hidden>Book Online</a>
+      </div>
+      <p style="margin-top:2.2rem;font-size:1rem">If it's time-sensitive, call or text us at <a href={site.phoneHref}>{site.phone}</a>.</p>
+    </div>
+  </section>
+  <script is:inline define:vars={{ topics }}>
+    (function () {
+      var slug = new URLSearchParams(location.search).get("topic") || "general";
+      var t = topics.find(function (x) { return x.slug === slug; }) || topics.find(function (x) { return x.slug === "general"; });
+      var name = "";
+      try { name = sessionStorage.getItem("ib-first-name") || ""; } catch (e) {}
+      name = name.replace(/[^\p{L}\p{M}' .-]/gu, "").slice(0, 30);
+      document.getElementById("ty-eyebrow").textContent = t.slug === "general" ? "Message received" : t.label;
+      document.getElementById("ty-heading").textContent = t.heading;
+      document.getElementById("ty-hello").textContent = name ? "Hi " + name + "! " : "";
+      document.getElementById("ty-message").textContent = t.message;
+      var link = document.getElementById("ty-link");
+      link.textContent = t.linkLabel; link.href = t.link;
+      document.getElementById("ty-book").hidden = !t.book;
+    })();
+  </script>
 </Base>

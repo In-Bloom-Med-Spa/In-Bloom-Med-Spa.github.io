@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "hydrafacial",
+    "label": "Hydrafacial",
+    "heading": "Let's Get You Glowing",
+    "message": "We've got your note about Hydrafacial. Someone from our team will reach out soon to talk through your skin goals and find a time that works for you. While you wait, take a look at what a Hydrafacial session is like.",
+    "link": "/hydrafacial",
+    "linkLabel": "Explore Hydrafacial",
+    "book": true
+  },
+  {
+    "slug": "diamondglow",
+    "label": "DiamondGlow",
+    "heading": "Fresh, Radiant Skin Is on the Way",
+    "message": "Thanks for asking about DiamondGlow. We'll be in touch soon to answer your questions and help you decide if it's the right fit for your skin. In the meantime, here's how it works.",
+    "link": "/diamondglow",
+    "linkLabel": "Explore DiamondGlow",
+    "book": true
+  },
+  {
+    "slug": "microneedling",
+    "label": "Microneedling",
+    "heading": "Smoother Skin Starts Here",
+    "message": "Thanks for your interest in microneedling. Someone from our team will reach out soon to talk through your options, including exosome add-ons, and what kind of results to expect.",
+    "link": "/microneedling",
+    "linkLabel": "Explore Microneedling",
+    "book": true
+  },
+  {
+    "slug": "prx",
+    "label": "PRX Derm Perfexion",
+    "heading": "Real Results, Zero Downtime",
+    "message": "Thanks for asking about PRX Derm Perfexion. We'll reach out soon to walk you through the treatment series and answer any questions. You can see real before-and-after results while you wait.",
+    "link": "/prx_derm_perfexion",
+    "linkLabel": "Explore PRX Derm Perfexion",
+    "book": true
+  },
+  {
+    "slug": "chemical-peel",
+    "label": "Chemical Peel",
+    "heading": "A Brighter Complexion Ahead",
+    "message": "Thanks for your interest in a chemical peel. Someone from our team will be in touch soon to help you find the right peel for your skin and talk about what to expect.",
+    "link": "/chemical_peel",
+    "linkLabel": "Explore Chemical Peels",
+    "book": true
+  },
+  {
+    "slug": "dermaplaning",
+    "label": "Dermaplaning",
+    "heading": "Soft, Smooth Skin Coming Up",
+    "message": "Thanks for asking about dermaplaning. We'll reach out soon to answer your questions and find a time that works for you.",
+    "link": "/dermaplaning",
+    "linkLabel": "Explore Dermaplaning",
+    "book": true
+  },
+  {
+    "slug": "body",
+    "label": "Body Treatments",
+    "heading": "Care That Goes Beyond Your Face",
+    "message": "Thanks for your interest in our body treatments. Someone from our team will be in touch soon to talk through your options.",
+    "link": "/body_program",
+    "linkLabel": "Explore Body Treatments",
+    "book": true
+  },
+  {
+    "slug": "facials",
+    "label": "Facials and Skincare",
+    "heading": "Let's Find What's Right for Your Skin",
+    "message": "Thanks for reaching out about facials and skincare. Someone from our team will be in touch soon to learn about your skin goals and recommend a treatment that fits. Feel free to browse our services in the meantime.",
+    "link": "/treatments",
+    "linkLabel": "Browse Services & Pricing",
+    "book": true
+  },
+  {
+    "slug": "microblading",
+    "label": "Microblading",
+    "heading": "We'll Be in Touch Soon",
+    "message": "Thanks for asking about microblading. Someone from our team will reach out soon to answer your questions and connect you with the right specialist.",
+    "link": "/about#team",
+    "linkLabel": "Meet Our Team",
+    "book": false
+  },
+  {
+    "slug": "brows",
+    "label": "Brow Wax and Lamination",
+    "heading": "Beautiful Brows Are Coming",
+    "message": "Thanks for asking about brow waxing and lamination. Someone from our team will reach out soon to answer your questions and connect you with the right specialist.",
+    "link": "/about#team",
+    "linkLabel": "Meet Our Team",
+    "book": false
+  },
+  {
+    "slug": "membership",
+    "label": "Membership Plans",
+    "heading": "Welcome to the Family",
+    "message": "Thanks for your interest in an In Bloom membership. We'll be in touch soon to help you pick the plan that fits you best. No contracts and no pressure, just a simple way to save on the care you love.",
+    "link": "/memberships",
+    "linkLabel": "Compare Membership Plans",
+    "book": false
+  },
+  {
+    "slug": "gift-cards",
+    "label": "Gift Cards",
+    "heading": "What a Thoughtful Gift",
+    "message": "Thanks for reaching out about gift cards. We'll be in touch soon. If you're ready now, you can buy one online in just a minute.",
+    "link": "/gift_cards",
+    "linkLabel": "See Gift Cards",
+    "book": false
+  },
+  {
+    "slug": "institute",
+    "label": "In Bloom Skincare Institute",
+    "heading": "Your Next Chapter Starts Here",
+    "message": "Thank you for your interest in the In Bloom Skincare Institute. Jess will be in touch soon to talk about your goals and whether the program is the right next step for you.",
+    "link": "/in_bloom_institute",
+    "linkLabel": "Learn About the Institute",
+    "book": false
+  },
+  {
+    "slug": "room-rentals",
+    "label": "Treatment Room Rentals",
+    "heading": "A Professional Home for Your Business",
+    "message": "Thanks for your interest in renting a treatment room at In Bloom. We'll reach out soon to answer your questions and set up a time for you to come see the space.",
+    "link": "/treatment_room_rentals",
+    "linkLabel": "See the Rooms",
+    "book": false
+  },
+  {
+    "slug": "general",
+    "label": "More information about what we offer",
+    "heading": "We'll Be in Touch Soon",
+    "message": "Thanks for reaching out. Someone from our team will get back to you soon. In the meantime, feel free to look around and see everything we offer.",
+    "link": "/treatments",
+    "linkLabel": "Browse Services & Pricing",
+    "book": false
+  }
+]

@@ -1,9 +1,11 @@
 ---
 import site from "../data/site.json";
-const { formHeading = "Fill out the form for more information about the spa.", interest = "", contactHeading = "Come See Us in Fishhawk" } = Astro.props;
+import topics from "../data/form-topics.json";
+const { formHeading = "Fill out the form for more information about the spa.", interest = "", contactHeading = "Come See Us in Fishhawk", contactForm = true } = Astro.props;
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---
+{contactForm && (
 <section class="contact-band" id="contact" aria-labelledby="contact-h">
   <div class="wrap contact-grid">
     <div class="contact-info">
@@ -28,7 +30,8 @@ const year = new Date().getFullYear();
       <div class="full">
         <label for="cf-interest">What kind of treatments are you interested in? *</label>
         <select id="cf-interest" name="interest" required>
-          {site.contactInterests.map((i) => <option selected={i === interest}>{i}</option>)}
+          <option value="" disabled selected={!interest}>Choose one</option>
+          {topics.map((t) => <option value={t.label} data-topic={t.slug} selected={t.label === interest}>{t.label}</option>)}
         </select>
       </div>
       <div class="full"><label for="cf-msg">Let us know how else we can help</label><textarea id="cf-msg" name="message"></textarea></div>
@@ -38,13 +41,24 @@ const year = new Date().getFullYear();
     <script is:inline>
       // After sending, return visitors to this same site's thank-you page (works on the preview address and the real domain),
       // and note which page the message came from.
+      // The thank-you page shows a message for the topic they picked, and greets them by first name
+      // (kept in this browser tab only, never in the web address).
       document.querySelectorAll("form.contact-form").forEach(function (f) {
         f.redirect.value = location.origin + "/thank-you";
         f.sent_from_page.value = location.pathname;
+        f.addEventListener("submit", function () {
+          var opt = f.interest.options[f.interest.selectedIndex];
+          var topic = (opt && opt.dataset.topic) || "general";
+          var name = (f.elements["name"].value || "").trim();
+          f.redirect.value = location.origin + "/thank-you?topic=" + encodeURIComponent(topic);
+          f.subject.value = "New website message: " + (opt ? opt.value : "General") + (name ? " from " + name : "");
+          try { sessionStorage.setItem("ib-first-name", name.split(/\s+/)[0] || ""); } catch (e) {}
+        });
       });
     </script>
   </div>
 </section>
+)}
 <footer class="site-footer">
   <div class="wrap foot">
     <div>
