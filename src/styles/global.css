@@ -274,3 +274,11 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .feature-tiles { gap: .7rem; }
   .tile span { font-size: 1rem; left: .8rem; bottom: .8rem; }
 }
+
+/* No stranded single words ("widows"): headings and short centered text balance their lines evenly;
+   paragraphs and list items avoid leaving one word alone on the last line. */
+h1, h2, h3, h4, h5, h6, .eyebrow, summary, figcaption, .lead, .hero .title span, .price, dt, .btn { text-wrap: balance; }
+p, li, dd, blockquote { text-wrap: pretty; }
+
+/* Grid/flex columns may shrink below their longest word, so a long word can never stretch the page sideways. */
+.split > *, .cards > *, .contact-grid > *, .team > * { min-width: 0; }

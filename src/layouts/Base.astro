@@ -68,5 +68,38 @@ const business = {
     {hero && <Hero {...hero} />}
     <main id="main"><slot /></main>
     <Footer formHeading={formHeading} interest={interest} />
+      <script>
+      // Keep the last two words of headings, paragraphs and list items together so a single word is never
+      // stranded on its own line (works in every browser; CSS text-wrap handles the rest of the balancing).
+      // Never split the spa's name across two lines.
+      const keepName = () => {
+        const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        while (w.nextNode()) { const n = w.currentNode; if (n.textContent && /In Bloom/.test(n.textContent)) n.textContent = n.textContent.replace(/In Bloom/g, "In\u00A0Bloom"); }
+      };
+      const glue = () => {
+        keepName();
+        document.querySelectorAll("main h1, main h2, main h3, main h4, main p, main li, main summary, main dd, main figcaption, footer p, .contact-band p, .contact-band h2").forEach((el) => {
+          if ((el.textContent || "").trim().split(/\s+/).length < 4) return;
+          const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+          let last: Text | null = null;
+          while (walker.nextNode()) if ((walker.currentNode.textContent || "").trim()) last = walker.currentNode as Text;
+          if (!last) return;
+          const t = last.textContent || "";
+          const m = t.match(/^([\s\S]*\S) (\S{1,20})(\s*)$/);
+          if (!m || m[2].includes("@")) return;
+          last.textContent = `${m[1]}\u00A0${m[2]}${m[3]}`;
+          // Undo it if the joined words don't fit (large headings on very small phones).
+          if (el.scrollWidth > el.clientWidth + 1 || document.documentElement.scrollWidth > window.innerWidth) last.textContent = t;
+        });
+      };
+      // Wait for the web fonts: the heading font is wider than the fallback, so measure with the real one.
+      (document.fonts?.ready ?? Promise.resolve()).then(() => requestAnimationFrame(glue));
+      // Re-check when the window size changes (phone rotation, resizing a browser window).
+      let rz: number | undefined;
+      window.addEventListener("resize", () => { clearTimeout(rz); rz = window.setTimeout(() => {
+        document.querySelectorAll("main *, footer *, .contact-band *").forEach((el) => el.childNodes.forEach((n) => { if (n.nodeType === 3 && n.textContent?.includes("\u00A0")) n.textContent = n.textContent.replace(/\u00A0(?=\S+\s*$)/, " "); }));
+        glue();
+      }, 200); });
+    </script>
   </body>
 </html>
