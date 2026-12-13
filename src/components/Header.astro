@@ -88,6 +88,22 @@ const nav = [
       if (li.contains(document.activeElement)) (document.activeElement as HTMLElement).blur();
     });
   });
+  // Choosing an item closes the menu right away, even when it only scrolls the same page (e.g. /team#name).
+  // The dropdown stays shut until the cursor leaves that tab, so hovering doesn't instantly reopen it.
+  header?.querySelectorAll(".sub a").forEach((a) => {
+    a.addEventListener("click", () => {
+      const li = a.closest("nav > ul > li");
+      header.querySelectorAll("li.open").forEach((x) => { x.classList.remove("open"); x.querySelector(".sub-toggle")?.setAttribute("aria-expanded", "false"); });
+      li?.classList.add("menu-closed");
+      (document.activeElement as HTMLElement | null)?.blur();
+      header.classList.remove("open");
+      toggle?.setAttribute("aria-expanded", "false");
+    });
+  });
+  header?.querySelectorAll("nav > ul > li").forEach((li) => {
+    li.addEventListener("mouseleave", () => li.classList.remove("menu-closed"));
+    li.querySelector(".sub-toggle")?.addEventListener("click", () => li.classList.remove("menu-closed"));
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") header?.querySelectorAll("li.open").forEach((x) => x.classList.remove("open"));
   });

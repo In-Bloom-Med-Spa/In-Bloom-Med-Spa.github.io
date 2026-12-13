@@ -81,6 +81,7 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
 .sub a:hover, .sub a:focus { background: var(--cream); color: var(--blush-dark); }
 .sub .indent a { padding-left: 2.2rem; font-weight: 300; font-size: .9rem; }
 .site-header li:hover > .sub, .site-header li:has(:focus-visible) > .sub, .site-header li.open > .sub { visibility: visible; opacity: 1; transition-delay: 0s; }
+.site-header li.menu-closed > .sub { visibility: hidden; opacity: 0; transition: none; }
 .header-book { margin-left: .8rem; }
 .menu-toggle { display: none; }
 
