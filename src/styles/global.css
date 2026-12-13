@@ -164,7 +164,8 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .plan .btn { margin-top: auto; }
 
 /* Team */
-.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+.team { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; }
+.team > .member { flex: 0 0 calc((100% - 4rem) / 3); }
 .member { background: #fff; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; scroll-margin-top: calc(var(--header) + 28px); transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .45s, box-shadow .45s; }
 /* Spotlight when a team member is linked from the menu (/team#name). TeamList.astro adds .is-spotlit
    on arrival and removes it as soon as the visitor clicks, scrolls or presses a key, so it never lingers. */
@@ -180,13 +181,14 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .member:hover .photo img { transform: scale(1.03); }
 .member .body { padding: 1.6rem 1.7rem 1.8rem; display: flex; flex-direction: column; flex: 1; }
 .member h3 { font-size: 1.35rem; margin-bottom: .2rem; }
-.member .cred { font-size: 1rem; color: var(--muted); margin-bottom: .9rem; }
-.member .role { font-weight: 400; color: var(--ink); margin-bottom: .8rem; }
+.member .cred { font-size: 1rem; color: var(--muted); margin-bottom: .35rem; line-height: 1.45; }
+.member .role { font-weight: 400; color: var(--ink); margin-bottom: 1rem; }
 .chips { list-style: none; padding: 0; margin: 0 0 1.1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
 .chips li { background: var(--blush-light); border-radius: 30px; padding: .3rem .85rem; font-size: .92rem; margin: 0; color: var(--ink); font-weight: 400; }
-.member .links { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: 1rem; margin-bottom: 1.3rem; }
+.member .foot-row { margin-top: auto; padding-top: 1.1rem; border-top: 1px solid var(--line); }
+.member .links { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; font-size: 1rem; margin-bottom: 1.2rem; }
 .member .links a { text-decoration: none; border-bottom: 1px solid var(--blush); }
-.member .btn { margin-top: auto; align-self: flex-start; }
+.member .btn { display: inline-block; }
 .member .ribbon { width: 28px; display: inline-block; vertical-align: -6px; margin-left: .4rem; }
 
 /* Home */
@@ -248,7 +250,7 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .site-header li.open > .sub { display: flex; }
   .menu-toggle { display: flex; align-items: center; gap: .5rem; margin-left: auto; font-family: var(--display); font-size: .95rem; background: none; border: 0; padding: .6rem; cursor: pointer; color: var(--ink); }
   .header-book { margin-left: 0; }
-  .team { grid-template-columns: repeat(2, 1fr); }
+  .team > .member { flex-basis: calc((100% - 2rem) / 2); }
   .feature-tiles, .cards.four { grid-template-columns: repeat(2, 1fr); }
   .cards.three { grid-template-columns: repeat(2, 1fr); }
   .foot { grid-template-columns: 1fr 1fr; }
@@ -262,8 +264,9 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
   .split, .split.flip { grid-template-columns: 1fr; }
   .split.flip > .media { order: 0; }
   .media img { max-height: 460px; }
-  .cards.two, .cards.three, .cards.four, .plans, .team, .contact-grid, .contact-form { grid-template-columns: 1fr; }
+  .cards.two, .cards.three, .cards.four, .plans, .contact-grid, .contact-form { grid-template-columns: 1fr; }
   .plans { gap: 2rem; }
+  .team > .member { flex-basis: 100%; }
   .steps li { grid-template-columns: 44px 1fr; padding: 1.2rem; gap: .9rem; }
   .steps li::before { width: 40px; height: 40px; font-size: 1rem; }
   .hero .title { padding: 12px 24px 13px 24px; max-width: 94%; }

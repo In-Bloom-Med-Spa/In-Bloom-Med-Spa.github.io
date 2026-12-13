@@ -8,7 +8,7 @@ const nav = [
       { label: "About Us", href: "/about" },
       { label: "About Dr. Beloso", href: "/about_dr_beloso" },
       { label: "Meet the Team", href: "/team" },
-      ...team.map((m) => ({ label: m.name.replace(/ - .*/, ""), href: `/team#${m.id}`, indent: true })),
+      ...team.map((m) => ({ label: m.name, href: `/team#${m.id}`, indent: true })),
     ] },
   { label: "Contact", children: [
       { label: "Contact Us", href: "/contact" },

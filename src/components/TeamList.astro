@@ -1,33 +1,27 @@
 ---
-// Team cards: large photo, name, credentials, role, services as chips, links, booking button.
+// Team cards, all built the same way: photo, name, professional title, business,
+// services (chips), then phone + website and the booking button pinned to the bottom.
 import team from "../data/team.json";
-const split = (n) => {
-  const m = n.match(/^(.*?)(?:, | - )(.*)$/);
-  return m ? [m[1], m[2]] : [n, ""];
-};
 ---
 <div class="team">
-  {team.map((m) => {
-    const [name, cred] = split(m.name);
-    const chips = m.lines.filter((l) => l.includes(" / ")).flatMap((l) => l.split(" / "));
-    const roles = m.lines.filter((l) => !l.includes(" / "));
-    return (
-      <article class="member" id={m.id}>
-        <div class="photo"><img src={`/img/pics/${m.photo}.webp`} alt={m.name} loading="lazy" width="800" height="1000" /></div>
-        <div class="body">
-          <h3>{name}{m.ribbon && <img class="ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon" title="Areola tattooing for breast cancer survivors" />}</h3>
-          {cred && <p class="cred">{cred}</p>}
-          {roles.map((r) => <p class="role">{r}</p>)}
-          {chips.length > 0 && <ul class="chips">{chips.map((c) => <li>{c}</li>)}</ul>}
+  {team.map((m) => (
+    <article class="member" id={m.id}>
+      <div class="photo"><img src={`/img/pics/${m.photo}.webp`} alt={`${m.name}, ${m.title}`} loading="lazy" width="800" height="1000" /></div>
+      <div class="body">
+        <h3>{m.name}{m.ribbon && <img class="ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon" title="Areola tattooing for breast cancer survivors" />}</h3>
+        <p class="cred">{m.title}</p>
+        <p class="role">{m.business}</p>
+        <ul class="chips">{m.services.map((c) => <li>{c}</li>)}</ul>
+        <div class="foot-row">
           <div class="links">
             {m.phone && <a href={`tel:+1${m.phone.replace(/\D/g, "")}`}>{m.phone}</a>}
-            {m.linkText && m.linkUrl !== m.bookUrl && <a href={m.linkUrl} target="_blank" rel="noopener">{m.linkText}</a>}
+            <a href={m.website.url} target="_blank" rel="noopener">{m.website.label}</a>
           </div>
           <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a>
         </div>
-      </article>
-    );
-  })}
+      </div>
+    </article>
+  ))}
 </div>
 <script>
   // Spotlight the team member linked from the menu (/team#name): center the card, highlight it,
