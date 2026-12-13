@@ -85,13 +85,14 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
 .menu-toggle { display: none; }
 
 /* Hero banner */
-/* Banner height: up to 620px (Jess: 860px was way too tall). Each photo's focal point is set in Hero.astro,
-   so faces stay in frame even though the photo is trimmed top and bottom. */
-.hero { position: relative; height: clamp(420px, min(calc(100svh - var(--header) - 200px), 42vw), 620px); overflow: hidden; background: var(--cream); }
+/* Banner height matches the original site: on desktop the banner ends 760px from the top of the window
+   (header 85px + photo 675px); shorter/narrower screens scale down. Each photo's focal point is set in
+   Hero.astro so faces stay in frame. */
+.hero { position: relative; height: clamp(420px, min(calc(760px - var(--header)), calc(100svh - var(--header) - 120px), 52vw), 675px); overflow: hidden; background: var(--cream); }
 .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.18), rgba(0,0,0,0) 45%); }
 /* Title box scales with the page width (like the original site): flush left, fluid padding and type */
-.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(1.5rem, 4.5vw, 4.5rem); background: #e6b8af; padding: 15px 36px 15px 40px; margin: 0; max-width: min(94%, 62vw); }
+.hero .title { position: absolute; z-index: 2; left: 0; bottom: clamp(16px, 2.2vw, 32px); background: #e6b8af; padding: 15px 36px 15px 40px; margin: 0; max-width: min(94%, 62vw); }
 .hero .title span { display: block; font-family: var(--display); color: var(--ink); line-height: 1.25; }
 /* Sizes match the original site: 48px / 30px on computers, 34px / 18px on phones */
 .hero .title .l1 { font-size: clamp(34px, calc(22px + 2.6vw), 48px); }
