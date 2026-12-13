@@ -32,8 +32,17 @@ const year = new Date().getFullYear();
         </select>
       </div>
       <div class="full"><label for="cf-msg">Let us know how else we can help</label><textarea id="cf-msg" name="message"></textarea></div>
+      <input type="hidden" name="sent_from_page" value="" />
       <button class="btn" type="submit">Send Message</button>
     </form>
+    <script is:inline>
+      // After sending, return visitors to this same site's thank-you page (works on the preview address and the real domain),
+      // and note which page the message came from.
+      document.querySelectorAll("form.contact-form").forEach(function (f) {
+        f.redirect.value = location.origin + "/thank-you";
+        f.sent_from_page.value = location.pathname;
+      });
+    </script>
   </div>
 </section>
 <footer class="site-footer">
