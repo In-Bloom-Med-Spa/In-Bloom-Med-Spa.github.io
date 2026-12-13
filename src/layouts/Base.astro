@@ -13,6 +13,7 @@ const {
   schema = null,
   formHeading,
   interest,
+  contactHeading,
   noindex = false,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "/"), site.url).href;
@@ -67,7 +68,7 @@ const business = {
     <Header />
     {hero && <Hero {...hero} />}
     <main id="main"><slot /></main>
-    <Footer formHeading={formHeading} interest={interest} />
+    <Footer formHeading={formHeading} interest={interest} contactHeading={contactHeading} />
       <script>
       // Keep the last two words of headings, paragraphs and list items together so a single word is never
       // stranded on its own line (works in every browser; CSS text-wrap handles the rest of the balancing).
@@ -76,8 +77,74 @@ const business = {
         const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
         while (w.nextNode()) { const n = w.currentNode; if (n.textContent && /In Bloom/.test(n.textContent)) n.textContent = n.textContent.replace(/In Bloom/g, "In\u00A0Bloom"); }
       };
+      // Headings break at natural phrase boundaries: short connecting words stay with the word after them
+      // ("Come See Us / in Fishhawk", never "Come See / Us in Fishhawk") and names are never split.
+      const NAMES = ["In Bloom Med Spa", "In Bloom", "Med Spa", "Dr. Beloso", "Hydrafacial Syndeo", "PRX Derm Perfexion", "PRX Booster", "Skincare Institute", "Room Rentals", "Gift Cards", "Chemical Peel", "ZO 3 Step Peel", "Body Treatments", "Spa Body", "Fishhawk Blvd", "Zero Downtime"];
+      // Connecting words that belong with the word after them (not pronouns like "us"/"you").
+      const SMALL = /(^|[\s\u00A0])(a|an|the|to|in|of|for|and|&|with|your|our|at|on|by|or|is|my|from|into) +(?!In[\s\u00A0]Bloom)(?=\S)/gi;
+      // Hand-picked phrase groups for headings where meaning matters most ("|" = allowed break).
+      const GROUPS = [
+        "Meet the|In Bloom Med Spa|Skincare Experts",
+        "See the|Transformation:|Before and After|PRX Derm Perfexion",
+        "Expert Skincare and|Medical Aesthetics|in Fishhawk",
+        "Grow Your Wellness|& Beauty Business|in a Professional &|Inviting Environment",
+        "Indulge in|the Ultimate|Spa Experience",
+        "Step Into Your Future|with In Bloom|Skincare Institute",
+        "Gentle Exfoliation|for a|Radiant Complexion!",
+        "Revitalize Your Skin|with Zero|Downtime Required",
+        "Come See Us|in Fishhawk",
+        "The PRX Derm|Perfexion Process",
+        "The Chemical|Peel Process",
+        "Book with one of our|skincare experts today!",
+        "Advanced Skin Resurfacing|with Professional|Chemical Peels",
+        "Treatments and Services:|Details and Pricing",
+        "The Perfect Gift|for You, Your Friends,|and Loved Ones",
+        "Become a member today|to save big on treatments,|products, and more!",
+      ];
+      const norm = (t: string) => t.replace(/[\s\u00A0]+/g, " ").trim();
+      const groupMap = new Map(GROUPS.map((g) => [norm(g.replace(/\|/g, " ")), g.split("|")]));
+      const nb = (t: string) => t.replace(/ /g, "\u00A0");
+      const pageFits = () => document.documentElement.scrollWidth <= window.innerWidth;
+      const canvas = document.createElement("canvas").getContext("2d")!;
+      // Width a phrase would take in this element's font (so a joined phrase is never wider than the line).
+      const widthOf = (el: Element, text: string) => {
+        const cs = getComputedStyle(el);
+        canvas.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+        const ls = parseFloat(cs.letterSpacing) || 0;
+        const t = cs.textTransform === "uppercase" ? text.toUpperCase() : text;
+        return canvas.measureText(t).width + ls * t.length;
+      };
+      const room = (el: Element) => { const cs = getComputedStyle(el); return el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2; };
+      // Join a phrase's words; if it's too wide, keep only names + connecting-word pairs; if still too wide, names only.
+      const join = (el: Element, text: string, max: number, wholeOk = true) => {
+        if (wholeOk && widthOf(el, text) <= max) return nb(text);
+        let t = text;
+        for (const name of NAMES) t = t.split(name).join(nb(name));
+        let prev; do { prev = t; t = t.replace(SMALL, (_m, pre, word) => `${pre}${word}\u00A0`); } while (t !== prev);
+        const namesOnly = (plain: string) => { let x = plain; for (const name of NAMES) x = x.split(name).join(nb(name)); return x; };
+        return t.split(" ").map((piece) => {
+          const plain = piece.replace(/\u00A0/g, " ");
+          if (widthOf(el, plain) <= max) return piece;
+          return namesOnly(plain).split(" ").map((q) => (widthOf(el, q.replace(/\u00A0/g, " ")) <= max ? q : q.replace(/\u00A0/g, " "))).join(" ");
+        }).join(" ");
+      };
+      const phrase = () => {
+        document.querySelectorAll("main h1, main h2, main h3, main h4, main summary, main .eyebrow, .hero .title span, .contact-band h2, .contact-band .eyebrow, main .btn").forEach((el) => {
+          if (el.children.length) return; // only plain-text headings
+          const before = el.textContent || "";
+          const text = norm(before);
+          const max = room(el);
+          if (max <= 0) return;
+          const groups = groupMap.get(text);
+          el.textContent = groups
+            ? groups.map((g) => { const c = g.trim(); return widthOf(el, c) <= max ? nb(c) : join(el, c, max); }).join(" ")
+            : join(el, text, max, false); // never glue a whole heading together; use names + connecting words
+          if (!pageFits()) el.textContent = before;
+        });
+      };
       const glue = () => {
         keepName();
+        phrase();
         document.querySelectorAll("main h1, main h2, main h3, main h4, main p, main li, main summary, main dd, main figcaption, footer p, .contact-band p, .contact-band h2").forEach((el) => {
           if ((el.textContent || "").trim().split(/\s+/).length < 4) return;
           const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
@@ -97,7 +164,7 @@ const business = {
       // Re-check when the window size changes (phone rotation, resizing a browser window).
       let rz: number | undefined;
       window.addEventListener("resize", () => { clearTimeout(rz); rz = window.setTimeout(() => {
-        document.querySelectorAll("main *, footer *, .contact-band *").forEach((el) => el.childNodes.forEach((n) => { if (n.nodeType === 3 && n.textContent?.includes("\u00A0")) n.textContent = n.textContent.replace(/\u00A0(?=\S+\s*$)/, " "); }));
+        document.querySelectorAll("main *, footer *, .contact-band *, .hero *").forEach((el) => el.childNodes.forEach((n) => { if (n.nodeType === 3 && n.textContent?.includes("\u00A0")) n.textContent = n.textContent.replace(/\u00A0/g, " "); }));
         glue();
       }, 200); });
     </script>

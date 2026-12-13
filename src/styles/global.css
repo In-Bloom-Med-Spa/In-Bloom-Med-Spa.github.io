@@ -282,3 +282,5 @@ p, li, dd, blockquote { text-wrap: pretty; }
 
 /* Grid/flex columns may shrink below their longest word, so a long word can never stretch the page sideways. */
 .split > *, .cards > *, .contact-grid > *, .team > * { min-width: 0; }
+/* Tablets: three plan cards side by side get too narrow ("Get / Started / Today!"), so stack them. */
+@media (max-width: 1000px) { .plans { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }

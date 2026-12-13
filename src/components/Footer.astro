@@ -1,6 +1,6 @@
 ---
 import site from "../data/site.json";
-const { formHeading = "Fill out the form for more information about the spa.", interest = "" } = Astro.props;
+const { formHeading = "Fill out the form for more information about the spa.", interest = "", contactHeading = "Come See Us in Fishhawk" } = Astro.props;
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---
@@ -8,7 +8,7 @@ const year = new Date().getFullYear();
   <div class="wrap contact-grid">
     <div class="contact-info">
       <span class="eyebrow">Contact Us</span>
-      <h2 id="contact-h">Come See Us in Fishhawk</h2>
+      <h2 id="contact-h">{contactHeading}</h2>
       <span class="bar"></span>
       <p>{formHeading}</p>
       <p><strong style="font-weight:400">Call or text:</strong> <a href={site.phoneHref}>{site.phone}</a></p>
@@ -40,7 +40,7 @@ const year = new Date().getFullYear();
   <div class="wrap foot">
     <div>
       <a href="/"><img src="/img/logo-black.webp" alt="In Bloom Aesthetics + Med Spa" width="640" height="224" loading="lazy" /></a>
-      <p style="font-size:.95rem;margin:0">Expert skincare and medical aesthetics in Fishhawk, Lithia, FL.</p>
+      <p style="font-size:.95rem;margin:0">Expert skincare and medical aesthetics in Fishhawk.</p>
     </div>
     <div>
       <h4>Treatments</h4>
@@ -51,7 +51,7 @@ const year = new Date().getFullYear();
     <div>
       <h4>In Bloom</h4>
       <ul>
-        <li><a href="/about">About Us</a></li><li><a href="/team">Meet The Team</a></li><li><a href="/about_dr_beloso">Dr. Beloso</a></li><li><a href="/treatments">Services &amp; Pricing</a></li><li><a href="/memberships">Memberships</a></li><li><a href="/gift_cards">Gift Cards</a></li><li><a href="/in_bloom_institute">In Bloom Institute</a></li><li><a href="/treatment_room_rentals">Room Rentals</a></li>
+        <li><a href="/about">About Us</a></li><li><a href="/team">Meet the Team</a></li><li><a href="/about_dr_beloso">Dr. Beloso</a></li><li><a href="/treatments">Services &amp; Pricing</a></li><li><a href="/memberships">Memberships</a></li><li><a href="/gift_cards">Gift Cards</a></li><li><a href="/in_bloom_institute">In Bloom Institute</a></li><li><a href="/treatment_room_rentals">Room Rentals</a></li>
       </ul>
     </div>
     <div>
