@@ -78,6 +78,19 @@ const nav = [
       if (open) { li.classList.add("open"); b.setAttribute("aria-expanded", "true"); }
     });
   });
+  // On computers (mouse/trackpad), menus open on hover; don't let a click "lock" one open.
+  const canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+  header?.querySelectorAll("nav > ul > li").forEach((li) => {
+    li.addEventListener("mouseleave", () => {
+      if (!canHover.matches) return;
+      li.classList.remove("open");
+      li.querySelector(".sub-toggle")?.setAttribute("aria-expanded", "false");
+      if (li.contains(document.activeElement)) (document.activeElement as HTMLElement).blur();
+    });
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") header?.querySelectorAll("li.open").forEach((x) => x.classList.remove("open"));
+  });
   document.addEventListener("click", (e) => {
     if (!header?.contains(e.target as Node)) header?.querySelectorAll("li.open").forEach((x) => x.classList.remove("open"));
   });
