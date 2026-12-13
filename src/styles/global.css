@@ -162,14 +162,15 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 /* Team */
 .team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .member { background: #fff; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); display: flex; flex-direction: column; scroll-margin-top: calc(var(--header) + 28px); transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .45s, box-shadow .45s; }
-/* Spotlight when a team member is linked from the menu (/team#name): the card lifts slightly with a
-   blush outline and a soft ripple, and the others dim for a moment so the eye lands on the right person. */
-.member:target { transform: translateY(-6px) scale(1.02); border-color: var(--blush); box-shadow: 0 0 0 2px var(--blush), 0 22px 44px -28px rgba(42, 34, 38, .28); outline: 2px solid transparent; animation: member-ripple 1.1s ease-out .25s 2; position: relative; z-index: 1; }
-.member:target .photo img { transform: scale(1.03); }
-.team:has(.member:target) .member:not(:target) { animation: member-dim 3.2s ease both; }
+/* Spotlight when a team member is linked from the menu (/team#name). TeamList.astro adds .is-spotlit
+   on arrival and removes it as soon as the visitor clicks, scrolls or presses a key, so it never lingers. */
+.member.is-spotlit { transform: translateY(-6px) scale(1.02); border-color: var(--blush); box-shadow: 0 0 0 2px var(--blush), 0 22px 44px -28px rgba(42, 34, 38, .28); outline: 2px solid transparent; animation: member-ripple 1.1s ease-out .25s 2; position: relative; z-index: 1; }
+.member.is-spotlit .photo img { transform: scale(1.03); }
+.team .member { transition: transform .45s cubic-bezier(.2,.8,.2,1), border-color .45s, box-shadow .45s, opacity .4s, filter .4s; }
+.team.has-spotlight .member:not(.is-spotlit) { animation: member-dim 3.2s ease both; }
 @keyframes member-ripple { 0% { outline-color: rgba(230, 184, 175, .9); outline-offset: 0; } 100% { outline-color: rgba(230, 184, 175, 0); outline-offset: 18px; } }
 @keyframes member-dim { 0% { opacity: 1; filter: none; } 12%, 65% { opacity: .45; filter: grayscale(.5); } 100% { opacity: 1; filter: none; } }
-@media (prefers-reduced-motion: reduce) { .member:target { transform: none; animation: none; } .team:has(.member:target) .member:not(:target) { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .member.is-spotlit { transform: none; animation: none; } .team.has-spotlight .member:not(.is-spotlit) { animation: none; } }
 .member .photo { aspect-ratio: 4 / 5; overflow: hidden; background: var(--cream); }
 .member .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; transition: transform .5s; }
 .member:hover .photo img { transform: scale(1.03); }

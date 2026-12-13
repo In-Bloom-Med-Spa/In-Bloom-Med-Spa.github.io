@@ -30,17 +30,31 @@ const split = (n) => {
   })}
 </div>
 <script>
-  // When arriving at /team#name, re-center on that person once the page has finished loading
-  // (fonts and photos can shift the layout after the browser's first jump).
-  const focusMember = () => {
-    const id = decodeURIComponent(location.hash.slice(1));
-    const el = id && document.getElementById(id);
-    if (!el || !el.classList.contains("member")) return;
-    el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
+  // Spotlight the team member linked from the menu (/team#name): center the card, highlight it,
+  // then return everything to normal on the visitor's first click, scroll or key press.
+  const END_EVENTS = ["pointerdown", "wheel", "touchmove", "keydown"] as const;
+  let armTimer: number | undefined;
+
+  const clear = () => {
+    document.querySelectorAll(".member.is-spotlit").forEach((m) => m.classList.remove("is-spotlit"));
+    document.querySelectorAll(".team.has-spotlight").forEach((t) => t.classList.remove("has-spotlight"));
+    END_EVENTS.forEach((e) => window.removeEventListener(e, clear, true));
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
   };
-  if (document.readyState === "complete") focusMember(); else window.addEventListener("load", focusMember, { once: true });
-  window.addEventListener("hashchange", () => requestAnimationFrame(() => {
-    const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el?.classList.contains("member")) el.scrollIntoView({ block: "center", behavior: "smooth" });
-  }));
+
+  const spotlight = (smooth: boolean) => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id ? document.getElementById(id) : null;
+    if (!el || !el.classList.contains("member")) return;
+    clear();
+    el.scrollIntoView({ block: "center", behavior: smooth ? "smooth" : ("instant" as ScrollBehavior) });
+    el.classList.add("is-spotlit");
+    el.closest(".team")?.classList.add("has-spotlight");
+    // Start listening a moment later so the page's own scroll-to-card doesn't cancel it.
+    window.clearTimeout(armTimer);
+    armTimer = window.setTimeout(() => END_EVENTS.forEach((e) => window.addEventListener(e, clear, { capture: true, passive: true })), 400);
+  };
+
+  if (document.readyState === "complete") spotlight(false); else window.addEventListener("load", () => spotlight(false), { once: true });
+  window.addEventListener("hashchange", () => requestAnimationFrame(() => spotlight(true)));
 </script>
