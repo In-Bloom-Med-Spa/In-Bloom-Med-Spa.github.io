@@ -33,8 +33,11 @@ h3 { font-size: 1.3rem; }
 strong { font-weight: 600; }
 ul { margin: 0 0 1em; padding-left: 1.2em; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+/* "Skip to content" link for keyboard and screen-reader users only: it never appears on mouse clicks,
+   taps or scrolling, only when someone presses Tab to move through the page. */
 .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: #fff; padding: .5rem 1rem; }
-.skip:focus { left: 1rem; }
+.skip:focus { left: -9999px; }
+.skip:focus-visible { left: 1rem; }
 
 .wrap { width: min(var(--wrap), 100% - 3rem); margin-inline: auto; }
 .narrow { width: min(820px, 100% - 3rem); margin-inline: auto; }
