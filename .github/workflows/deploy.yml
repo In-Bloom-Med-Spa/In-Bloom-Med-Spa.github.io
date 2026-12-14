@@ -4,7 +4,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Rebuild every night just after midnight Eastern, so dated changes (like a team member's last day) go live on time.
+    # Every night just after midnight Eastern: save any new Instagram posts to the blog, then rebuild
+    # (this also makes dated changes, like a team member's last day, go live on time).
     - cron: "7 5 * * *"
 permissions:
   contents: read
@@ -14,10 +15,38 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
+  instagram:
+    # Pulls new @inbloommedspa posts from the Behold feed into the repo. Never blocks publishing.
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sync Instagram posts
+        continue-on-error: true
+        run: node scripts/sync-instagram.mjs
+      - name: Save new posts
+        run: |
+          if [ -n "$(git status --porcelain src/data/instagram.json public/img/instagram)" ]; then
+            git config user.name "In Bloom website"
+            git config user.email "noreply@inbloommedspa.com"
+            git add src/data/instagram.json public/img/instagram
+            git commit -m "Instagram: new posts for the blog"
+            git push
+          fi
   build:
+    needs: instagram
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: withastro/action@v3
         with:
           node-version: 22
