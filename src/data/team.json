@@ -170,7 +170,8 @@
   "bookLabel": "Book with Hope",
   "bookUrl": "https://linktr.ee/HopeIntheMirror",
   "photo": "hope-goehrig",
-  "ribbon": false
+  "ribbon": false,
+  "hideFrom": "2027-02-01"
  },
  {
   "id": "lucilene-mcguckin",

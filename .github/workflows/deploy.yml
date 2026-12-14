@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Rebuild every night just after midnight Eastern, so dated changes (like a team member's last day) go live on time.
+    - cron: "7 5 * * *"
 permissions:
   contents: read
   pages: write
