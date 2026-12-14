@@ -325,7 +325,19 @@
     "url": "https://app.squareup.com/appointments/buyer/widget/u7pibbxxilkfpy/A4MX4PPRN71DQ"
    }
   },
-  "buyNow": "https://square.link/u/8IGbfl9V"
+  "buyNow": "https://square.link/u/8IGbfl9V",
+  "video": {
+   "src": "/video/diamondglow.mp4",
+   "poster": "/video/diamondglow-poster.webp",
+   "wide": true,
+   "eyebrow": "See It in Action",
+   "heading": "Watch a DiamondGlow at Work",
+   "text": [
+    "The diamond tip gently exfoliates and extracts while it infuses nourishing serums into your skin, all in one step.",
+    "No pain and no downtime, just smoother, brighter skin you can see right away."
+   ],
+   "alt": "A DiamondGlow facial in progress at In Bloom"
+  }
  },
  {
   "slug": "prx_derm_perfexion",

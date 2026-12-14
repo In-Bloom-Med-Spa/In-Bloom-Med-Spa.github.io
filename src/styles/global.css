@@ -398,3 +398,4 @@ a[href^="tel:"] { white-space: nowrap; }
   .hero-provider.shape-rounded .hp-photo { border-radius: 20px; width: min(84%, 340px); aspect-ratio: 1 / 1; }
   .hero-provider.shape-framed .hp-photo { border-radius: 16px; width: min(70%, 300px); aspect-ratio: 1 / 1; margin-right: 14px; box-shadow: 12px 12px 0 0 #fff, 12px 12px 0 2px var(--blush-dark); }
 }
+.treat-video.wide video { width: 100%; max-width: 620px; aspect-ratio: 720 / 432; pointer-events: none; }
