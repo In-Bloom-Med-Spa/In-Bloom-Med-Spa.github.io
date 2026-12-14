@@ -11,6 +11,7 @@ const p = {
   phoneHref: "tel:+18137310324",
   instagram: "https://www.instagram.com/myadvancedaesthetics/",
   handle: "@myadvancedaesthetics",
+  business: "Advanced Aesthetics",
 };
 
 const services = [
@@ -91,6 +92,7 @@ const schema = {
         <div>
           <h3>{p.name}</h3>
           <p class="pv-creds">{p.creds}</p>
+          <p class="pv-biz">{p.business}</p>
           <ul class="pv-list">
             <li>Licensed Medical Aesthetician</li>
             <li>Certified Paramedical Tattoo Professional (CPTP)</li>
@@ -201,6 +203,7 @@ const schema = {
         <h2 id="ra-h">Start with a Conversation</h2>
         <span class="bar"></span>
         <p>Send Alisha a note and she will reach out personally. Your message is private, and there is never any pressure.</p>
+        <p><strong style="font-weight:400">Business:</strong> {p.business}</p>
         <p><strong style="font-weight:400">Call or text Alisha:</strong> <a href={p.phoneHref}>{p.phone}</a></p>
         <p><strong style="font-weight:400">Instagram:</strong> <a href={p.instagram} target="_blank" rel="noopener">{p.handle}</a></p>
         <p><strong style="font-weight:400">Visit:</strong> In Bloom Aesthetics + Med Spa, {site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</p>
@@ -253,6 +256,7 @@ const schema = {
   .pv-card > div { align-self: center; }
   .pv-card h3 { margin: 0; font-size: 1.3rem; }
   .pv-creds { margin: .2rem 0 .8rem; font-family: var(--display); letter-spacing: .12em; color: #a8705f; }
+  .pv-biz { margin: -.4rem 0 .9rem; font-family: "Lora", Georgia, serif; font-style: italic; font-size: 1.1rem; color: #4a302a; }
   .pv-list { list-style: none; padding: 0; margin: 0 0 .9rem; font-size: .98rem; }
   .pv-list li { padding: .2rem 0 .2rem 1.3rem; position: relative; }
   .pv-list li::before { content: ""; position: absolute; left: 0; top: .75em; width: 7px; height: 7px; border-radius: 50%; background: var(--blush-dark); }
