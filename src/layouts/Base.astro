@@ -18,7 +18,7 @@ const {
   contactForm = true,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "/"), site.url).href;
-const ogImage = new URL(image || (hero ? `/img/hero/${hero.img}.webp` : "/img/og.jpg"), site.url).href;
+const ogImage = new URL(image || (hero && !hero.art ? `/img/hero/${hero.img}.webp` : "/img/og.jpg"), site.url).href;
 
 const business = {
   "@context": "https://schema.org",
@@ -57,7 +57,7 @@ const business = {
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#E6B8AF" />
-    {hero && <link rel="preload" as="image" href={`/img/hero/${hero.img}.webp`} imagesrcset={`/img/hero/${hero.img}-sm.webp 900w, /img/hero/${hero.img}.webp 1920w`} imagesizes="100vw" />}
+    {hero && !hero.art && <link rel="preload" as="image" href={`/img/hero/${hero.img}.webp`} imagesrcset={`/img/hero/${hero.img}-sm.webp 900w, /img/hero/${hero.img}.webp 1920w`} imagesizes="100vw" />}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
