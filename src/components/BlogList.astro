@@ -11,6 +11,14 @@ for (const p of posts) {
   if (!groups.length || groups[groups.length - 1].month !== m) groups.push({ month: m, posts: [] });
   groups[groups.length - 1].posts.push(p);
 }
+// Long captions: show the opening paragraphs (about 280 characters), the rest behind "Read more".
+const split = (text) => {
+  const paras = text.split(/\n{2,}/);
+  let n = 0, i = 0;
+  while (i < paras.length && (i === 0 || n + paras[i].length <= 280)) { n += paras[i].length; i++; }
+  if (i < paras.length && text.length - n < 120) i = paras.length; // not worth hiding a short tail
+  return { lead: paras.slice(0, i), more: paras.slice(i) };
+};
 const parts = (text) => text.split(/(@[A-Za-z0-9_.]+)/g).map((t) => (t.startsWith("@") ? { at: t.slice(1).replace(/\.$/, "") } : { t }));
 const label = (p) => (p.archived ? (p.type === "video" ? "Watch more on Instagram" : "See more on Instagram") : { video: "Watch on Instagram", album: "See all photos on Instagram", photo: "View on Instagram" }[p.type]);
 ---
@@ -34,13 +42,21 @@ const label = (p) => (p.archived ? (p.type === "video" ? "Watch more on Instagra
               </a>
               <div class="blog-body">
                 <time datetime={p.date}>{day.format(new Date(p.date))}</time>
-                {p.caption && (
-                  <div class="blog-caption">
-                    {p.caption.split(/\n{2,}/).map((para) => (
-                      <p>{parts(para).map((x) => (x.at ? <a href={`https://www.instagram.com/${x.at}/`} target="_blank" rel="noopener">@{x.at}</a> : x.t))}</p>
-                    ))}
-                  </div>
-                )}
+                {p.caption && (() => {
+                  const { lead, more } = split(p.caption);
+                  const para = (t) => <p>{parts(t).map((x) => (x.at ? <a href={`https://www.instagram.com/${x.at}/`} target="_blank" rel="noopener">@{x.at}</a> : x.t))}</p>;
+                  return (
+                    <div class="blog-caption">
+                      {lead.map(para)}
+                      {more.length > 0 && (
+                        <details class="blog-more">
+                          <summary>Read more</summary>
+                          {more.map(para)}
+                        </details>
+                      )}
+                    </div>
+                  );
+                })()}
                 <a class="text-link" href={p.link} target="_blank" rel="noopener">{label(p)}</a>
               </div>
             </article>
