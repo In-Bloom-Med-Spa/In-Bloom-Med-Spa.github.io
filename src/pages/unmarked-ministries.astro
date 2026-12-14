@@ -1,0 +1,163 @@
+---
+// Unmarked Ministries, Inc.: the nonprofit Jess founded. Keeps In Bloom clients updated and gives them a place to give.
+// Wording and figures come from unmarkedministries.org; the seat count is read live from its Partners page.
+import Base from "../layouts/Base.astro";
+const M = {
+  site: "https://unmarkedministries.org",
+  give: "https://givebutter.com/unmarked-founding-campaign",
+  email: "info@unmarkedministries.org",
+  address: "217 Hobbs St, Suite 106, Tampa, FL 33619",
+  ein: "42-5130485",
+};
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  name: "Unmarked Ministries, Inc.",
+  url: M.site,
+  email: M.email,
+  taxID: M.ein,
+  nonprofitStatus: "Nonprofit501c3",
+  founder: { "@type": "Person", name: "Jess Waldrop" },
+  address: { "@type": "PostalAddress", streetAddress: "217 Hobbs St, Suite 106", addressLocality: "Tampa", addressRegion: "FL", postalCode: "33619", addressCountry: "US" },
+};
+---
+<Base
+  title="Unmarked Ministries | Free Tattoo Removal for Trafficking Survivors | In Bloom Med Spa"
+  description="Unmarked Ministries, Inc., founded by In Bloom's Jess Waldrop, offers free laser tattoo removal and wraparound care to women who survived sex trafficking in Tampa Bay. Follow the work and give."
+  hero={{ img: "unmarked-ministries", line1: "Unmarked Ministries", line2: "You Were Always Worth Everything", alt: "A strand of pearls, the symbol of Unmarked Ministries" }}
+  schema={schema}
+  contactForm={false}
+>
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Our Heart Beyond the Spa</span>
+        <h2>Healing That Goes Deeper Than Skin</h2>
+        <span class="bar"></span>
+        <p>In Bloom has always been more than a med spa. It's a healing room, and that calling reaches beyond our treatment rooms. Our founder, Jess Waldrop, also founded <strong style="font-weight:400">Unmarked Ministries, Inc.</strong>, a faith-rooted nonprofit serving Tampa Bay.</p>
+        <p>Unmarked Ministries offers free professional laser tattoo removal to women who survived sex trafficking, so the marks someone else put on them no longer have the final word. The ministry walks with each woman as she reclaims her body, her dignity, and her God-given future.</p>
+        <p>So many of you have asked how you can be part of it. This page is where you can follow along, see what's happening, and give.</p>
+        <div class="btn-row">
+          <a class="btn" href={M.give} target="_blank" rel="noopener">Give Now</a>
+          <a class="btn ghost" href={M.site} target="_blank" rel="noopener">Visit Unmarked Ministries</a>
+        </div>
+      </div>
+      <div class="media um-mark"><img src="/img/ministry/unmarked-logo-mark.svg" alt="Unmarked Ministries pearl emblem" width="230" height="230" /></div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">What the Ministry Does</span>
+        <h2>Every Woman Deserves to Begin Again</h2>
+        <span class="bar"></span>
+      </div>
+      <div class="cards three">
+        <div class="card"><div class="icon">1</div><h3>Free Tattoo Removal</h3><p>Professional laser removal of branded or forced markings, provided at no cost by licensed laser technicians and medical professionals, in the season when she's rebuilding her life.</p></div>
+        <div class="card"><div class="icon">2</div><h3>Wraparound Care</h3><p>Connection to counseling, trauma-informed support, spiritual care, housing advocacy, and a community that stays.</p></div>
+        <div class="card"><div class="icon">3</div><h3>Partnership and Awareness</h3><p>Working alongside churches, shelters, medical providers, and advocates, and helping our community recognize and respond to trafficking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="narrow center">
+      <span class="eyebrow">The Meaning of the Pearl</span>
+      <h2>One Pearl of Great Value</h2>
+      <span class="bar"></span>
+      <p class="lead">A pearl is formed slowly, layer by layer. Healing is the same. Session by session, what never belonged fades away until only beauty remains.</p>
+      <p>When a woman completes her treatments, she receives a single pearl on a delicate chain, her own pearl of great price, as a reminder of how precious she has always been.</p>
+      <p class="um-verse">"When he found one of great value, he went away and sold everything he had and bought it."<br /><span>Matthew 13:46 (NIV)</span></p>
+    </div>
+  </section>
+
+  <section class="section blush">
+    <div class="wrap split flip">
+      <div>
+        <span class="eyebrow">A Note from Our Founder</span>
+        <h2>A Calling Six Years in the Making</h2>
+        <span class="bar"></span>
+        <blockquote class="um-quote">"Six years ago, God placed this ministry on my heart and gave me a calling to help these women. For a long time, it felt impossible. Then I found myself surrounded by amazing people who had been waiting for this work to begin. To every person who has supported me on this journey, thank you. And to those I haven't met yet, I am already grateful for you, and excited for the partnership ahead."</blockquote>
+        <p class="um-sign">Jess Waldrop<br /><span>Founder and President, Unmarked Ministries, Inc.</span></p>
+      </div>
+      <div class="media um-founder"><img src="/img/ministry/jess-waldrop-founder.webp" alt="Jess Waldrop, founder of Unmarked Ministries" width="400" height="400" loading="lazy" /></div>
+    </div>
+  </section>
+
+  <section class="section" id="the-120">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">The Founding Campaign</span>
+        <h2>Be One of the 120</h2>
+        <span class="bar"></span>
+        <p>Unmarked Ministries is inviting 120 founding partners, individuals and businesses alike, to give $1,000 each and raise $120,000 to launch free tattoo removal for survivors. One thousand dollars feels possible. One hundred twenty people feels like a community.</p>
+      </div>
+      <div class="cards three um-stats">
+        <div class="card"><b>$120,000</b><p>Founding goal</p></div>
+        <div class="card"><b>120</b><p>Founding partners, one seat each</p></div>
+        <div class="card"><b>$1,000</b><p>Per seat, or $85 a month for 12 months</p></div>
+      </div>
+      <div class="um-progress" id="um-progress" hidden>
+        <div class="um-bar"><span id="um-fill"></span></div>
+        <p><strong id="um-filled">0</strong> of 120 seats filled so far. Thank you to every partner who has said yes!</p>
+      </div>
+      <div class="split um-uses">
+        <div>
+          <h3>Where Your Gift Goes</h3>
+          <ul class="um-list">
+            <li><span>The laser</span><span>$90,000</span></li>
+            <li><span>Wraparound care fund</span><span>$12,000</span></li>
+            <li><span>Awareness and fundraising</span><span>$6,000</span></li>
+            <li><span>Formation and compliance</span><span>$6,000</span></li>
+            <li><span>Intake, confidentiality, and reserve</span><span>$6,000</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>The First Need: The Laser</h3>
+          <p>Every treatment begins with one machine. The ministry is raising funds for a medical-grade picosecond laser that clears ink in fewer sessions and treats every skin type. Owned by our community, used again and again, so treatment is always free for every survivor.</p>
+          <p>Gifts of any size are welcome, and every gift counts toward the goal.</p>
+        </div>
+      </div>
+      <div class="btn-row center">
+        <a class="btn" href={M.give} target="_blank" rel="noopener">Claim Your Seat</a>
+        <a class="btn ghost" href={`${M.site}/partners.html`} target="_blank" rel="noopener">See the Partner Wall</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="wrap">
+      <div class="center narrow">
+        <span class="eyebrow">Get Involved</span>
+        <h2>Ways to Be Part of It</h2>
+        <span class="bar"></span>
+      </div>
+      <div class="cards three">
+        <div class="card"><h3>Give</h3><p>Your gift helps purchase equipment and cover laser sessions, supplies, and care, so every treatment stays free for her.</p><p class="um-link"><a href={M.give} target="_blank" rel="noopener">Give online</a></p></div>
+        <div class="card"><h3>Serve</h3><p>Are you a licensed laser technician, nurse practitioner, or medical provider with a heart for this work? Use your skills to help survivors heal.</p><p class="um-link"><a href={`${M.site}/#contact`} target="_blank" rel="noopener">Serve with the ministry</a></p></div>
+        <div class="card"><h3>Pray</h3><p>Join the prayer team and pray for the women served, the partners, and the work God is doing through this ministry.</p><p class="um-link"><a href={`${M.site}/#contact`} target="_blank" rel="noopener">Join the prayer team</a></p></div>
+      </div>
+      <div class="narrow center um-fine">
+        <p><strong style="font-weight:400">Stay updated.</strong> Follow the work at <a href={M.site} target="_blank" rel="noopener">unmarkedministries.org</a> or write to <a href={`mailto:${M.email}`}>{M.email}</a>. Prefer to give by check? Make it payable to Unmarked Ministries, Inc. and mail it to {M.address}.</p>
+        <p>If someone is in danger now, call 911. To reach the National Human Trafficking Hotline, call <a href="tel:+18883737888">1-888-373-7888</a> or text 233733.</p>
+        <p class="um-legal">Unmarked Ministries, Inc. is a 501(c)(3) nonprofit organization, EIN {M.ein}, separate from In Bloom Aesthetics + Med Spa. Gifts are tax-deductible to the extent allowed by law and are processed securely by Givebutter, the ministry's giving partner. A copy of the official registration and financial information may be obtained from the Division of Consumer Services by calling toll-free (800-435-7352) within the state or visiting www.FloridaConsumerHelp.com. Registration does not imply endorsement, approval, or recommendation by the state.</p>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    // Show the live number of founding seats filled, read from the ministry's own Partners page.
+    fetch("https://unmarkedministries.org/partners.html", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.text() : ""; })
+      .then(function (html) {
+        var m = html.match(/var\s+SEATS_FILLED\s*=\s*(\d+)/);
+        if (!m) return;
+        var n = Math.min(120, parseInt(m[1], 10));
+        document.getElementById("um-filled").textContent = n;
+        document.getElementById("um-fill").style.width = (n / 120 * 100) + "%";
+        document.getElementById("um-progress").hidden = false;
+      })
+      .catch(function () {});
+  </script>
+</Base>

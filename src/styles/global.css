@@ -295,3 +295,30 @@ p, li, dd, blockquote { text-wrap: pretty; }
 /* Tablets: three plan cards side by side get too narrow ("Get / Started / Today!"), so stack them. */
 @media (max-width: 1000px) { .plans { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
 a[href^="tel:"] { white-space: nowrap; }
+
+/* Unmarked Ministries page */
+.um-mark { display: grid; place-items: center; }
+.um-mark img { width: min(320px, 70%); height: auto; box-shadow: none; border-radius: 50%; }
+.um-verse { font-family: var(--display); font-size: 1.15rem; color: var(--ink); margin-top: 1.6rem; }
+.um-verse span { display: block; margin-top: .4rem; font-family: var(--body); font-size: .9rem; color: var(--muted); }
+.um-quote { margin: 0 0 1.2rem; font-size: 1.08rem; line-height: 1.75; font-style: italic; color: var(--text); }
+.um-sign { font-family: var(--display); color: var(--ink); }
+.um-sign span { font-family: var(--body); font-size: .9rem; color: var(--muted); }
+.um-founder { display: grid; place-items: center; }
+.um-founder img { width: min(300px, 80%); aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.um-stats { margin-top: 2rem; }
+.um-stats .card { text-align: center; align-items: center; }
+.um-stats b { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 3vw, 2.4rem); color: var(--ink); }
+.um-stats p { color: var(--muted); }
+.um-progress { max-width: 640px; margin: 2rem auto 0; text-align: center; }
+.um-bar { height: 12px; border-radius: 99px; background: var(--blush-light); overflow: hidden; }
+.um-bar span { display: block; height: 100%; width: 0; background: var(--blush-dark); border-radius: 99px; transition: width 1.2s ease; }
+.um-progress p { margin-top: .8rem; }
+.um-uses { margin-top: 3rem; align-items: start; }
+.um-uses h3 { margin-bottom: 1rem; }
+.um-list { list-style: none; padding: 0; margin: 0; }
+.um-list li { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.um-list li span:last-child { color: var(--ink); white-space: nowrap; }
+.um-link { margin-top: auto !important; padding-top: 1rem; }
+.um-fine { margin-top: 3rem; font-size: .98rem; }
+.um-legal { font-size: .8rem; color: var(--muted); line-height: 1.6; }
