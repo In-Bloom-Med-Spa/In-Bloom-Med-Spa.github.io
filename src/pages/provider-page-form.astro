@@ -1,0 +1,271 @@
+---
+// Intake form Jess sends to each provider so Claude can build her personal page.
+// Private: noindex, not linked anywhere. Answers go to Jess by email (Web3Forms), sent in the background
+// so the provider stays on this page and sees a thank-you. Answers are saved on her phone as she types.
+import Base from "../layouts/Base.astro";
+import site from "../data/site.json";
+
+const services = [1, 2, 3, 4, 5, 6];
+const faqs = [1, 2, 3, 4, 5];
+const ibTreatments = ["DiamondGlow", "Hydrafacial", "Microneedling", "Dermaplaning", "Chemical Peels", "PRX Derm Perfexion"];
+---
+<Base
+  noindex
+  contactForm={false}
+  title="Your Page at In Bloom | Provider Form"
+  description="Private form for In Bloom providers to share what goes on their personal page."
+  hero={{ img: "room-rentals", line1: "Your Page at In Bloom", line2: "Tell Us About You", alt: "Treatment room at In Bloom Med Spa" }}
+>
+  <section class="section">
+    <div class="narrow">
+      <span class="eyebrow">For Our Providers</span>
+      <h2>A Home for Your Business on Our Website</h2>
+      <span class="bar"></span>
+      <p class="lead">Every provider at In Bloom is getting her own page on inbloommedspa.com: your story, your services, your photos and a contact form that sends new client messages straight to you. It's yours to share in your Instagram bio, by text, or on a card at a referral partner's office.</p>
+      <p>This form takes about 15 minutes. Write the way you talk to your clients; we'll polish the wording and send you a preview before anything goes live. Only the questions marked * are required. Your answers save on this device as you type, so you can come back and finish later.</p>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="narrow">
+      <form id="intake" class="contact-form intake" novalidate>
+        <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
+        <input type="hidden" name="subject" value="Provider page form" />
+        <input type="hidden" name="from_name" value="In Bloom provider form" />
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <fieldset>
+          <legend><span>1</span>About You</legend>
+          <div class="full"><label for="f-name">Your name, the way you'd like it shown *</label><input id="f-name" name="Name" required autocomplete="name" /></div>
+          <div><label for="f-creds">Credentials, exactly as they should appear</label><input id="f-creds" name="Credentials" placeholder="For example: LMA" /></div>
+          <div><label for="f-title">Your professional title</label><input id="f-title" name="Title" placeholder="For example: Licensed Medical Aesthetician" /></div>
+          <div class="full"><label for="f-biz">Business name, if you have one</label><input id="f-biz" name="Business name" /></div>
+          <div><label for="f-phone">Phone number for clients *</label><input id="f-phone" name="Client phone" type="tel" required autocomplete="tel" /></div>
+          <div><label for="f-email">Email where your page's messages should go *</label><input id="f-email" name="Email for page messages" type="email" required autocomplete="email" /></div>
+          <div><label for="f-ig">Instagram handle</label><input id="f-ig" name="Instagram" placeholder="@yourhandle" /></div>
+          <div><label for="f-web">Your own website, if you have one</label><input id="f-web" name="Website" type="url" inputmode="url" placeholder="https://" /></div>
+          <div class="full"><label for="f-book">Online booking link, if you have one</label><input id="f-book" name="Booking link" type="url" inputmode="url" placeholder="Square, Vagaro, GlossGenius or another" /></div>
+          <div class="full"><label for="f-url">Short page address you'd like</label><div class="prefix"><span>inbloommedspa.com/</span><input id="f-url" name="Page address" placeholder="yourname" autocapitalize="none" /></div></div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>2</span>Your Story</legend>
+          <div class="full"><label for="f-bio">Tell clients about yourself: your background, training and how you care for people *</label><textarea id="f-bio" name="Bio" required></textarea></div>
+          <div class="full"><label for="f-why">Why do you do this work? What do you love most about it?</label><textarea id="f-why" name="Why I do this work"></textarea></div>
+          <div class="full"><label for="f-ideal">Who do you love serving most? Describe your ideal client.</label><textarea id="f-ideal" name="Ideal client" class="short"></textarea></div>
+          <div class="full"><label for="f-certs">Licenses, certifications and advanced trainings</label><textarea id="f-certs" name="Certifications and training" class="short"></textarea></div>
+          <div><label for="f-years">Years in the industry</label><input id="f-years" name="Years of experience" inputmode="numeric" /></div>
+          <div><label for="f-since">When did you join In Bloom?</label><input id="f-since" name="Joined In Bloom" placeholder="Month and year" /></div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>3</span>Your Services</legend>
+          <p class="hint full">List the services you'd like on your page. A price can be exact, "starting at," or "ask me," whatever you prefer to show.</p>
+          {services.map((n) => (
+            <div class="svc full" data-more={n > 3 ? "svc" : undefined} hidden={n > 3}>
+              <p class="svc-n">Service {n}{n === 1 ? " *" : ""}</p>
+              <div class="svc-grid">
+                <div class="wide"><label for={`s${n}-name`}>Name</label><input id={`s${n}-name`} name={`Service ${n}: name`} required={n === 1} /></div>
+                <div><label for={`s${n}-price`}>Price</label><input id={`s${n}-price`} name={`Service ${n}: price`} /></div>
+                <div><label for={`s${n}-time`}>Time</label><input id={`s${n}-time`} name={`Service ${n}: time`} placeholder="60 min" /></div>
+                <div class="wide"><label for={`s${n}-desc`}>What it does for the client</label><textarea id={`s${n}-desc`} name={`Service ${n}: description`} class="short"></textarea></div>
+              </div>
+            </div>
+          ))}
+          <button type="button" class="add-more full" data-add="svc">+ Add another service</button>
+          <div class="full">
+            <p class="q">Which In Bloom treatments do you offer your clients?</p>
+            <div class="checks-row">
+              {ibTreatments.map((t) => <label class="chk"><input type="checkbox" name="In Bloom treatments I offer" value={t} /> {t}</label>)}
+            </div>
+          </div>
+          <div class="full"><label for="f-new">A welcome offer for new clients, if you'd like one</label><input id="f-new" name="New client offer" placeholder="Optional" /></div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>4</span>What to Expect</legend>
+          <div class="full"><label for="f-first">Walk a new client through her first visit with you</label><textarea id="f-first" name="First visit"></textarea></div>
+          <div class="full"><label for="f-after">Aftercare, healing time or follow-up visits clients should know about</label><textarea id="f-after" name="Aftercare and follow-up" class="short"></textarea></div>
+          <div>
+            <p class="q">Do you offer free consultations?</p>
+            <div class="checks-row">
+              <label class="chk"><input type="radio" name="Free consultations" value="Yes" /> Yes</label>
+              <label class="chk"><input type="radio" name="Free consultations" value="No" /> No</label>
+            </div>
+          </div>
+          <div>
+            <p class="q">Do you accept insurance?</p>
+            <div class="checks-row">
+              <label class="chk"><input type="radio" name="Accepts insurance" value="Yes" /> Yes</label>
+              <label class="chk"><input type="radio" name="Accepts insurance" value="No" /> No</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>5</span>Client Questions</legend>
+          <p class="hint full">What do clients ask you most? Add up to five questions with the answer you usually give.</p>
+          {faqs.map((n) => (
+            <div class="full faq-pair" data-more={n > 3 ? "faq" : undefined} hidden={n > 3}>
+              <label for={`q${n}`}>Question {n}</label><input id={`q${n}`} name={`FAQ ${n}: question`} />
+              <label for={`a${n}`} class="sr">Answer {n}</label><textarea id={`a${n}`} name={`FAQ ${n}: answer`} class="short" placeholder="Your answer"></textarea>
+            </div>
+          ))}
+          <button type="button" class="add-more full" data-add="faq">+ Add another question</button>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>6</span>Photos</legend>
+          <p class="hint full">After you send this form, text or email your photos to Jess. Original photos straight from your phone work best; we'll crop and size them so they match.</p>
+          <div class="full">
+            <p class="q">Which photos will you send?</p>
+            <div class="checks-row">
+              {["A professional headshot", "Photos of me at work", "Before and after photos", "Community events or trainings"].map((t) => <label class="chk"><input type="checkbox" name="Photos I'll send" value={t} /> {t}</label>)}
+            </div>
+          </div>
+          <div class="full"><label class="chk long"><input type="checkbox" name="Before and after consent" value="I have written permission from every client in my before and after photos to show them on the website" /> I have written permission from every client in my before and after photos to show them on the website.</label></div>
+          <div class="full"><label class="chk long"><input type="checkbox" name="People in photos" value="Everyone else in my photos is comfortable being on the website" /> Everyone else in my photos is comfortable being on the website.</label></div>
+          <div class="full">
+            <p class="q">Would you like to join an In Bloom photo day for fresh photos?</p>
+            <div class="checks-row">
+              <label class="chk"><input type="radio" name="Photo day" value="Yes, count me in" /> Yes, count me in</label>
+              <label class="chk"><input type="radio" name="Photo day" value="Not right now" /> Not right now</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>7</span>Anything Else</legend>
+          <div class="full"><label for="f-else">Anything else you'd love on your page, or anything you'd rather we leave off?</label><textarea id="f-else" name="Anything else"></textarea></div>
+        </fieldset>
+
+        <p class="form-error full" id="f-error" role="alert" hidden></p>
+        <button class="btn" type="submit" id="f-send">Send My Answers</button>
+      </form>
+
+      <div class="intake-done" id="done" hidden>
+        <span class="eyebrow">Thank You</span>
+        <h2>Your Answers Are on Their Way</h2>
+        <span class="bar center"></span>
+        <p class="lead">Jess has your answers. Next, text or email her your photos, and we'll send you a preview of your page before it goes live.</p>
+        <p>We're so glad you're part of In Bloom.</p>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      var f = document.getElementById("intake");
+      var KEY = "ib-provider-form";
+      // Restore saved answers on this device.
+      try {
+        var saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+        Array.prototype.forEach.call(f.elements, function (el) {
+          if (!el.name || el.type === "hidden" || el.name === "botcheck") return;
+          var v = saved[el.name];
+          if (v === undefined) return;
+          if (el.type === "checkbox" || el.type === "radio") el.checked = [].concat(v).indexOf(el.value) > -1;
+          else el.value = v;
+        });
+      } catch (e) {}
+      function collect() {
+        var o = {};
+        Array.prototype.forEach.call(f.elements, function (el) {
+          if (!el.name || el.type === "hidden" || el.name === "botcheck") return;
+          if (el.type === "checkbox" || el.type === "radio") { if (el.checked) o[el.name] = o[el.name] ? [].concat(o[el.name], el.value) : el.value; }
+          else if (el.value.trim()) o[el.name] = el.value.trim();
+        });
+        return o;
+      }
+      // "Add another" buttons reveal the next hidden service or question; rows with saved answers start open.
+      function refreshAdd(kind) {
+        var b = f.querySelector('[data-add="' + kind + '"]');
+        if (b) b.hidden = !f.querySelector('[data-more="' + kind + '"][hidden]');
+      }
+      f.querySelectorAll("[data-more]").forEach(function (row) {
+        var filled = Array.prototype.some.call(row.querySelectorAll("input, textarea"), function (el) { return el.value.trim(); });
+        if (filled) row.hidden = false;
+      });
+      f.querySelectorAll("[data-add]").forEach(function (b) {
+        var kind = b.getAttribute("data-add");
+        b.addEventListener("click", function () {
+          var next = f.querySelector('[data-more="' + kind + '"][hidden]');
+          if (next) { next.hidden = false; var i = next.querySelector("input"); if (i) i.focus(); }
+          refreshAdd(kind);
+        });
+        refreshAdd(kind);
+      });
+      f.addEventListener("input", function () { try { localStorage.setItem(KEY, JSON.stringify(collect())); } catch (e) {} });
+      f.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var err = document.getElementById("f-error");
+        var missing = Array.prototype.filter.call(f.querySelectorAll("[required]"), function (el) { return !el.value.trim(); });
+        if (missing.length) {
+          err.textContent = "Please fill in the questions marked *, then send again.";
+          err.hidden = false; missing[0].focus(); return;
+        }
+        err.hidden = true;
+        var data = collect();
+        Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k] = data[k].join(", "); });
+        data.access_key = f.access_key.value;
+        data.subject = "Provider page form: " + (data["Name"] || "New answers");
+        data.from_name = f.from_name.value;
+        data.email = data["Email for page messages"] || "";
+        data.botcheck = f.botcheck.checked;
+        var btn = document.getElementById("f-send");
+        btn.disabled = true; btn.textContent = "Sending...";
+        fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) })
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            if (!j.success) throw new Error();
+            try { localStorage.removeItem(KEY); } catch (e) {}
+            f.hidden = true;
+            var d = document.getElementById("done"); d.hidden = false; d.scrollIntoView({ behavior: "smooth", block: "start" });
+          })
+          .catch(function () {
+            btn.disabled = false; btn.textContent = "Send My Answers";
+            err.textContent = "That didn't send. Your answers are still here; please try again, or call or text Jess at (813) 990-0063.";
+            err.hidden = false;
+          });
+      });
+    })();
+  </script>
+</Base>
+
+<style>
+  .intake { grid-template-columns: 1fr; gap: 2.2rem; }
+  .intake fieldset { border: 0; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .intake legend { grid-column: 1 / -1; display: flex; align-items: center; gap: .8rem; font-family: var(--display); font-size: 1.35rem; letter-spacing: .03em; color: var(--ink); padding: 0 0 1rem; margin-bottom: .2rem; border-bottom: 1px solid var(--line); width: 100%; }
+  .intake legend span { width: 38px; height: 38px; flex: none; border-radius: 50%; background: var(--blush); display: grid; place-items: center; font-size: 1rem; }
+  .intake .full { grid-column: 1 / -1; }
+  .intake textarea.short { min-height: 84px; }
+  .intake .hint { margin: 0; font-size: .98rem; color: #6b5a55; }
+  .intake .q { margin: 0 0 .5rem; font-size: .95rem; color: var(--ink); }
+  .checks-row { display: flex; flex-wrap: wrap; gap: .5rem .8rem; }
+  .chk { display: inline-flex !important; align-items: center; gap: .5rem; margin: 0 !important; padding: .55rem .9rem; border: 1px solid #e3d8d4; border-radius: 30px; background: #fff; cursor: pointer; font-size: .95rem; min-height: 44px; }
+  .chk.long { border-radius: 12px; align-items: flex-start; line-height: 1.45; }
+  .chk input { width: 20px !important; height: 20px; flex: none; accent-color: var(--blush-dark); margin-top: 1px; }
+  .chk:has(input:checked) { background: var(--blush-light); border-color: var(--blush); }
+  .svc { background: var(--cream); border-radius: 14px; padding: 1rem 1.1rem 1.1rem; }
+  .svc-n { margin: 0 0 .6rem; font-family: var(--display); letter-spacing: .06em; font-size: .95rem; color: #a8705f; }
+  .svc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; }
+  .svc-grid .wide { grid-column: span 2; }
+  .svc-grid .wide:last-child { grid-column: 1 / -1; }
+  .prefix { display: flex; align-items: stretch; border: 1px solid #d9d0cd; border-radius: 10px; overflow: hidden; background: #fff; }
+  .prefix span { display: flex; align-items: center; padding: 0 .2rem 0 .9rem; color: #8a7a75; font-size: 16px; white-space: nowrap; }
+  .prefix input { border: 0 !important; padding-left: .1rem !important; }
+  .faq-pair { display: grid; gap: .4rem; }
+  .faq-pair textarea { margin-top: .2rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .intake [hidden] { display: none !important; }
+  .add-more { justify-self: start; font: 400 1rem var(--display); letter-spacing: .05em; color: var(--ink); background: #fff; border: 1.5px dashed var(--blush-dark); border-radius: 30px; padding: .7rem 1.3rem; min-height: 44px; cursor: pointer; }
+  .add-more:hover { background: var(--blush-light); }
+  .form-error { margin: 0; color: #9b2c1f; }
+  .intake-done { text-align: center; background: #fff; border-radius: var(--radius); padding: clamp(2rem, 5vw, 3.2rem); box-shadow: var(--shadow); }
+  @media (max-width: 760px) {
+    .intake fieldset { grid-template-columns: 1fr; }
+    .svc-grid { grid-template-columns: 1fr 1fr; }
+    .svc-grid .wide { grid-column: 1 / -1; }
+    .prefix span { font-size: 14px; }
+  }
+</style>
