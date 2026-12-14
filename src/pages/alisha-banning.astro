@@ -88,11 +88,12 @@ const schema = {
         </div>
       </div>
       <aside class="pv-card">
+        <div class="pv-head">
+          <h3><span class="pv-name">{p.name},</span> <span class="pv-creds">{p.creds}</span></h3>
+          <p class="pv-biz">{p.business}</p>
+        </div>
         <img src="/img/pics/alisha-coat.webp" alt="Alisha Banning in her treatment room at In Bloom" width="800" height="1000" loading="lazy" />
         <div>
-          <h3>{p.name}</h3>
-          <p class="pv-creds">{p.creds}</p>
-          <p class="pv-biz">{p.business}</p>
           <ul class="pv-list">
             <li>Licensed Medical Aesthetician</li>
             <li>Certified Paramedical Tattoo Professional (CPTP)</li>
@@ -254,9 +255,11 @@ const schema = {
   .pv-card { background: var(--cream); border-radius: var(--radius); padding: 1.4rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.4rem; align-items: stretch; box-shadow: var(--shadow); }
   .pv-card img { width: 100%; height: 100%; min-height: 340px; object-fit: cover; object-position: center 20%; border-radius: 18px; }
   .pv-card > div { align-self: center; }
+  .pv-card > .pv-head { grid-column: 1 / -1; align-self: start; }
   .pv-card h3 { margin: 0; font-size: 1.3rem; }
-  .pv-creds { margin: .2rem 0 .8rem; font-family: var(--display); letter-spacing: .12em; color: #a8705f; }
-  .pv-biz { margin: -.4rem 0 .9rem; font-family: "Lora", Georgia, serif; font-style: italic; font-size: 1.1rem; color: #4a302a; }
+  .pv-name { white-space: nowrap; }
+  .pv-creds { color: #a8705f; white-space: nowrap; }
+  .pv-biz { margin: .35rem 0 0; font-family: "Lora", Georgia, serif; font-style: italic; font-size: 1.1rem; color: #4a302a; }
   .pv-list { list-style: none; padding: 0; margin: 0 0 .9rem; font-size: .98rem; }
   .pv-list li { padding: .2rem 0 .2rem 1.3rem; position: relative; }
   .pv-list li::before { content: ""; position: absolute; left: 0; top: .75em; width: 7px; height: 7px; border-radius: 50%; background: var(--blush-dark); }
@@ -291,6 +294,7 @@ const schema = {
   @media (max-width: 760px) {
     .pv-pair { gap: .5rem; }
     .pv-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+    .pv-card h3 { font-size: 1.06rem; }
     .pv-quote { padding: 1.5rem; }
   }
 </style>
