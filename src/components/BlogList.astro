@@ -30,6 +30,9 @@ const label = (p) => (p.archived ? (p.type === "video" ? "Watch more on Instagra
       <span class="bar"></span>
       <p>Skincare tips, treatment spotlights, specials, and everyday moments from the spa. Follow along on Instagram at <a href={site.social.instagram} target="_blank" rel="noopener">@inbloommedspa</a>.</p>
     </div>
+    {year !== years[0] && (
+      <p class="blog-note">These posts are from {year}, so any specials, prices, or offers mentioned were for that time and may have changed. For today's pricing, see our <a href="/treatments">Services</a> or call us at <a href={`tel:${site.phone.replace(/\D/g, "")}`}>{site.phone}</a>.</p>
+    )}
     <YearNav year={year} />
     <div class="blog">
       {groups.map((g) => (
