@@ -36,6 +36,15 @@ const faq = [
   ["Is this a safe place to talk about what I've been through?", "Yes. Your consultation is private and unhurried. Many of Alisha's clients say the conversation was one of the most healing parts of the whole process."],
 ];
 
+const gallery = [
+  ["g-treatment", "Alisha performing a treatment with Jess Waldrop beside her"],
+  ["g-heal-cancer", "Alisha in a pink Heal Cancer shirt at In Bloom"],
+  ["g-pink-day", "Alisha with a client and a pink ribbon gift bag"],
+  ["g-skinceuticals", "Alisha and Jess at a SkinCeuticals training"],
+  ["g-zo", "Alisha with the team at a ZO Skin Health event"],
+  ["g-event", "Alisha and Jess at an In Bloom community event"],
+];
+
 const interests = ["Areola Restoration Tattooing", "Scar Camouflage Tattooing", "Oncology Skincare", "Anti-Aging Skin Treatments", "DiamondGlow or Hydrafacial", "Something else"];
 
 const schema = {
@@ -54,7 +63,7 @@ const schema = {
   contactForm={false}
   title="Areola Restoration Tattooing in Fishhawk | Alisha Banning, LMA, CPTP | In Bloom Med Spa"
   description="Areola restoration tattooing, scar camouflage and oncology skincare with Alisha Banning, LMA, CPTP, at In Bloom Aesthetics + Med Spa in Fishhawk, Lithia FL. Gentle, private care after mastectomy and breast reconstruction."
-  hero={{ art: "provider", photo: "alisha-banning", line1: "Alisha Banning, LMA, CPTP", line2: "Areola Restoration and Paramedical Tattooing", alt: "Alisha Banning, Licensed Medical Aesthetician and Paramedical Tattoo Artist" }}
+  hero={{ art: "provider", photo: "alisha-portrait", line1: "Alisha Banning, LMA, CPTP", line2: "Areola Restoration and Paramedical Tattooing", alt: "Alisha Banning, Licensed Medical Aesthetician and Paramedical Tattoo Artist" }}
   schema={schema}
 >
   <section class="section">
@@ -71,7 +80,7 @@ const schema = {
         </div>
       </div>
       <aside class="pv-card">
-        <img src="/img/pics/alisha-banning.webp" alt="Alisha Banning" width="800" height="1000" loading="lazy" />
+        <img src="/img/pics/alisha-coat.webp" alt="Alisha Banning in her treatment room at In Bloom" width="800" height="1000" loading="lazy" />
         <div>
           <h3>{p.name}</h3>
           <p class="pv-creds">{p.creds}</p>
@@ -97,6 +106,15 @@ const schema = {
         <p>I'm passionate about areola restoration because it's more than a procedure; it's a moment of restoration. After everything a woman has walked through, I get to be part of helping her feel whole again. To me, this work is about dignity, healing, and reminding her that her beauty was never lost. It's being restored.</p>
         <cite>Alisha Banning, LMA, CPTP</cite>
       </blockquote>
+    </div>
+  </section>
+
+  <section class="section cream">
+    <div class="wrap">
+      <div class="center"><span class="eyebrow">Life at In Bloom</span><h2>Alisha at Work and in Community</h2><span class="bar center"></span></div>
+      <div class="pv-gallery">
+        {gallery.map(([f, a]) => <img src={`/img/alisha/${f}.webp`} alt={a} width="800" height="1000" loading="lazy" />)}
+      </div>
     </div>
   </section>
 
@@ -232,6 +250,8 @@ const schema = {
   .pv-quote { margin: 2.2rem auto 0; padding: 2rem 2.2rem; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); text-align: left; }
   .pv-quote p { font-family: "Lora", Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.7; color: #4a302a; margin: 0 0 1rem; }
   .pv-quote cite { font-style: normal; font-family: var(--display); letter-spacing: .1em; font-size: .9rem; color: #a8705f; }
+  .pv-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+  .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-note { max-width: 620px; margin: 0 auto; font-size: .98rem; }
   .pv-veil { position: relative; margin-top: 2rem; }
   .pv-pairs { display: grid; gap: 2rem; transition: filter .4s; }
@@ -250,6 +270,7 @@ const schema = {
   }
   @media (max-width: 760px) {
     .pv-pair { gap: .5rem; }
+    .pv-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
     .pv-quote { padding: 1.5rem; }
   }
 </style>
