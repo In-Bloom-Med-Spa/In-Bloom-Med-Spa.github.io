@@ -337,3 +337,6 @@ a[href^="tel:"] { white-space: nowrap; }
   .hero-um .um-art img { width: 112px; }
   .um-art-verse { font-size: .95rem; }
 }
+/* Treatment video (vertical clip) */
+.treat-video { display: grid; place-items: center; }
+.treat-video video { width: min(340px, 100%); aspect-ratio: 9 / 16; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; object-fit: cover; }

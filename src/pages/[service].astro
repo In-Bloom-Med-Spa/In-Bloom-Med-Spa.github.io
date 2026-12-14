@@ -57,6 +57,22 @@ const schema = [
     </div>
   </section>
 
+  {s.video && (
+    <section class="section">
+      <div class="wrap split flip video-split">
+        <div>
+          <span class="eyebrow">{s.video.eyebrow}</span>
+          <h2>{s.video.heading}</h2>
+          <span class="bar"></span>
+          {s.video.text.map((p) => <p>{p}</p>)}
+        </div>
+        <div class="media treat-video">
+          <video src={s.video.src} poster={s.video.poster} autoplay muted loop playsinline controls preload="metadata" aria-label={s.video.alt} width="360" height="640"></video>
+        </div>
+      </div>
+    </section>
+  )}
+
   <section class="section">
     <div class={s.steps.img ? `wrap split ${s.steps.imgSide === "left" ? "flip" : ""}` : "narrow"}>
       <div>

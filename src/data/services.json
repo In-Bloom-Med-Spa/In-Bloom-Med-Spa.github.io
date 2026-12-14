@@ -109,7 +109,18 @@
     "url": "https://app.squareup.com/appointments/buyer/widget/ocooj7q0v3zovm/A4MX4PPRN71DQ"
    }
   },
-  "buyNow": "https://square.link/u/ibJXbDAX"
+  "buyNow": "https://square.link/u/ibJXbDAX",
+  "video": {
+   "src": "/video/hydrafacial-treatment.mp4",
+   "poster": "/video/hydrafacial-treatment-poster.jpg",
+   "eyebrow": "See It in Action",
+   "heading": "Watch a Hydrafacial at Work",
+   "text": [
+    "That gentle sound is the Hydrafacial tip at work, cleansing, exfoliating, and lifting away impurities while it delivers hydrating serums into your skin.",
+    "No pain and no downtime, just fresh, glowing skin you can see right away. Tap the video to turn on the sound."
+   ],
+   "alt": "Close-up of a Hydrafacial tip gliding across a client's skin"
+  }
  },
  {
   "slug": "microneedling",
