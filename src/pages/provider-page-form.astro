@@ -5,9 +5,8 @@
 import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
 
-const services = [1, 2, 3, 4, 5, 6];
+const services = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const faqs = [1, 2, 3, 4, 5];
-const ibTreatments = ["DiamondGlow", "Hydrafacial", "Microneedling", "Dermaplaning", "Chemical Peels", "PRX Derm Perfexion"];
 ---
 <Base
   noindex
@@ -73,12 +72,6 @@ const ibTreatments = ["DiamondGlow", "Hydrafacial", "Microneedling", "Dermaplani
             </div>
           ))}
           <button type="button" class="add-more full" data-add="svc">+ Add another service</button>
-          <div class="full">
-            <p class="q">Which In Bloom treatments do you offer your clients?</p>
-            <div class="checks-row">
-              {ibTreatments.map((t) => <label class="chk"><input type="checkbox" name="In Bloom treatments I offer" value={t} /> {t}</label>)}
-            </div>
-          </div>
           <div class="full"><label for="f-new">A welcome offer for new clients, if you'd like one</label><input id="f-new" name="New client offer" placeholder="Optional" /></div>
         </fieldset>
 
