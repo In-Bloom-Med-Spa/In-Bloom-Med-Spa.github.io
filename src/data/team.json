@@ -30,7 +30,9 @@
   "business": "Embodiment Wellness Clinic",
   "services": [
    "Weight Loss",
-   "Botox"
+   "Botox",
+   "Dysport",
+   "Filler"
   ],
   "phone": "813.477.6201",
   "website": {
@@ -51,7 +53,6 @@
   "services": [
    "Hormone Therapy",
    "IV Therapy",
-   "Phlebotomy",
    "Weight Loss"
   ],
   "phone": "813.763.2414",
