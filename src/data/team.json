@@ -153,6 +153,26 @@
   "ribbon": false
  },
  {
+  "id": "hope-goehrig",
+  "name": "Hope Goehrig",
+  "title": "Licensed Esthetician",
+  "credential": "Licensed Esthetician",
+  "business": "Student of In Bloom Skincare Institute",
+  "services": [
+   "Custom Facial",
+   "Dermaplaning Facial"
+  ],
+  "phone": "813.399.3205",
+  "website": {
+   "label": "Website",
+   "url": "https://linktr.ee/HopeIntheMirror"
+  },
+  "bookLabel": "Book with Hope",
+  "bookUrl": "https://linktr.ee/HopeIntheMirror",
+  "photo": "hope-goehrig",
+  "ribbon": false
+ },
+ {
   "id": "lucilene-mcguckin",
   "name": "Lucilene McGuckin",
   "title": "Licensed Esthetician",
