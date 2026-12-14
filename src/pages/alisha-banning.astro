@@ -248,8 +248,9 @@ const schema = {
 </Base>
 
 <style>
-  .pv-card { background: var(--cream); border-radius: var(--radius); padding: 1.6rem; display: grid; grid-template-columns: 150px 1fr; gap: 1.4rem; align-items: center; box-shadow: var(--shadow); }
-  .pv-card img { width: 150px; height: 188px; object-fit: cover; object-position: center top; border-radius: 90px 90px 10px 10px; }
+  .pv-card { background: var(--cream); border-radius: var(--radius); padding: 1.4rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.4rem; align-items: stretch; box-shadow: var(--shadow); }
+  .pv-card img { width: 100%; height: 100%; min-height: 340px; object-fit: cover; object-position: center 20%; border-radius: 18px; }
+  .pv-card > div { align-self: center; }
   .pv-card h3 { margin: 0; font-size: 1.3rem; }
   .pv-creds { margin: .2rem 0 .8rem; font-family: var(--display); letter-spacing: .12em; color: #a8705f; }
   .pv-list { list-style: none; padding: 0; margin: 0 0 .9rem; font-size: .98rem; }
@@ -279,7 +280,7 @@ const schema = {
   .pv-veil-title { font-family: var(--display); font-size: 1.2rem; letter-spacing: .08em; }
   @media (max-width: 1100px) {
     .pv-card { grid-template-columns: 1fr; text-align: center; }
-    .pv-card img { margin: 0 auto; }
+    .pv-card img { width: min(100%, 340px); height: 420px; min-height: 0; margin: 0 auto; }
     .pv-list li { padding-left: 0; } .pv-list li::before { display: none; }
   }
   @media (max-width: 760px) {
