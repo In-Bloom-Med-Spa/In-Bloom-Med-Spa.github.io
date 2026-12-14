@@ -83,7 +83,7 @@ const business = {
       };
       // Headings break at natural phrase boundaries: short connecting words stay with the word after them
       // ("Come See Us / in Fishhawk", never "Come See / Us in Fishhawk") and names are never split.
-      const NAMES = ["In Bloom Med Spa", "In Bloom", "Med Spa", "Dr. Beloso", "Hydrafacial Syndeo", "PRX Derm Perfexion", "PRX Booster", "Skincare Institute", "Room Rentals", "Gift Cards", "Chemical Peel", "ZO 3 Step Peel", "Body Treatments", "Spa Body", "Fishhawk Blvd", "Zero Downtime"];
+      const NAMES = ["Ministries, Inc.", "In Bloom Med Spa", "In Bloom", "Med Spa", "Dr. Beloso", "Hydrafacial Syndeo", "PRX Derm Perfexion", "PRX Booster", "Skincare Institute", "Room Rentals", "Gift Cards", "Chemical Peel", "ZO 3 Step Peel", "Body Treatments", "Spa Body", "Fishhawk Blvd", "Zero Downtime"];
       // Connecting words that belong with the word after them (not pronouns like "us"/"you").
       const SMALL = /(^|[\s\u00A0])(a|an|the|to|in|of|for|and|&|with|your|our|at|on|by|or|is|my|from|into) +(?!In[\s\u00A0]Bloom)(?=\S)/gi;
       // Hand-picked phrase groups for headings where meaning matters most ("|" = allowed break).
