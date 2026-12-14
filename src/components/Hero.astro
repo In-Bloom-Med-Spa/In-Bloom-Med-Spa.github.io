@@ -20,11 +20,12 @@ const FOCUS: Record<string, string> = {
   "room-rentals": "35% 55%",   // treatment chair and room
   "treatments": "66% 12%",     // Haylee's face at the top
 };
-const { img, line1, line2, alt = "", art, photo, quote } = Astro.props;
+const { img, line1, line2, alt = "", art, photo, quote, shape, note } = Astro.props;
 const focus = FOCUS[img] ?? "50% 40%";
 ---
 {art === "provider" ? (
-<div class="hero hero-provider">
+<div class={`hero hero-provider${shape ? ` shape-${shape}` : ""}`}>
+  {note && <p class="hp-note">{note.kicker && <span class="hp-kicker">{note.kicker}</span>}<span class="hp-big">{note.text}</span></p>}
   <img class="hp-photo" src={`/img/pics/${photo}.webp`} alt={alt} width="800" height="1000" fetchpriority="high" />
   {quote && <p class="hp-quote">{quote}</p>}
   <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>

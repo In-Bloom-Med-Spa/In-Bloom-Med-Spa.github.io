@@ -383,3 +383,18 @@ a[href^="tel:"] { white-space: nowrap; }
   .hero-provider .hp-photo { position: static; align-self: center; height: auto; width: min(62%, 260px); aspect-ratio: 4 / 5; border-radius: 140px 140px 12px 12px; }
   .hero-provider .title { position: static; max-width: min(94%, 100% - 20px); }
 }
+/* Provider banner, "framed" shape: rounded photo on a white card with a thin blush edge (Jess picked option D, Dec 14) */
+.hero-provider.shape-framed .hp-photo { top: 9%; bottom: auto; height: 78%; border-radius: 18px; right: calc(var(--pr) + 18px); box-shadow: 18px 18px 0 0 #fff, 18px 18px 0 2px var(--blush-dark), 0 24px 50px rgba(120, 70, 60, .16); }
+/* Provider banner, "rounded" shape: one big soft-cornered photo (Jess picked option A, Dec 14) */
+.hero-provider.shape-rounded { --pw: min(44%, 560px); }
+.hero-provider.shape-rounded .hp-photo { top: 7%; bottom: auto; height: 86%; border-radius: 28px; box-shadow: 0 24px 50px rgba(120, 70, 60, .18); }
+/* Short message in the open space at the top left of a provider-style banner */
+.hero-provider .hp-note { position: absolute; z-index: 2; left: 40px; top: clamp(28px, 11%, 90px); max-width: calc(100% - var(--pw) - var(--pr) - 90px); margin: 0; }
+.hp-kicker { display: block; font-family: var(--display); font-size: clamp(.8rem, 1.1vw, 1.05rem); letter-spacing: .25em; text-transform: uppercase; color: #a8705f; margin-bottom: .7rem; }
+.hp-big { display: block; font-family: "Lora", Georgia, serif; font-style: italic; font-size: clamp(1.6rem, 4.3vw, 4.1rem); line-height: 1.2; color: #4a302a; }
+@media (max-width: 760px) {
+  .hero-provider .hp-note { position: static; max-width: none; padding: 0 20px; text-align: center; align-self: stretch; }
+  .hp-big { font-size: clamp(1.5rem, 6.5vw, 2rem); }
+  .hero-provider.shape-rounded .hp-photo { border-radius: 20px; width: min(84%, 340px); aspect-ratio: 1 / 1; }
+  .hero-provider.shape-framed .hp-photo { border-radius: 16px; width: min(70%, 300px); aspect-ratio: 1 / 1; margin-right: 14px; box-shadow: 12px 12px 0 0 #fff, 12px 12px 0 2px var(--blush-dark); }
+}
