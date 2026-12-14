@@ -322,3 +322,5 @@ a[href^="tel:"] { white-space: nowrap; }
 .um-link { margin-top: auto !important; padding-top: 1rem; }
 .um-fine { margin-top: 3rem; font-size: .98rem; }
 .um-legal { font-size: .8rem; color: var(--muted); line-height: 1.6; }
+.um-home { background: linear-gradient(135deg, #eaf2f1 0%, #dbe9e6 100%); }
+.um-home .um-mark img { width: min(260px, 60%); }
