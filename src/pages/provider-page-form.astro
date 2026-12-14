@@ -15,6 +15,22 @@ const faqs = [1, 2, 3, 4, 5];
   description="Private form for In Bloom providers to share what goes on their personal page."
   hero={{ art: "provider", shape: "rounded", note: { kicker: "Grow. Heal. Bloom.", text: "Let's make 2027 our best year yet." }, photo: "team-selfie", line1: "Your Page at In Bloom", line2: "Tell Us About You", alt: "Jess Waldrop with two In Bloom providers" }}
 >
+  <section class="section" id="gate">
+    <div class="narrow center">
+      <span class="eyebrow">For In Bloom Providers</span>
+      <h2>Enter Your Passcode</h2>
+      <span class="bar center"></span>
+      <p>This page is just for our team. Enter the passcode Jess sent you.</p>
+      <form id="gate-form" class="gate-form">
+        <label for="gate-code" class="sr">Passcode</label>
+        <input id="gate-code" autocomplete="off" autocapitalize="none" placeholder="Passcode" />
+        <button class="btn" type="submit">Open the Form</button>
+      </form>
+      <p class="form-error" id="gate-error" role="alert" hidden>That passcode didn't match. Please check the text from Jess and try again.</p>
+    </div>
+  </section>
+
+  <div id="gated" hidden>
   <section class="section">
     <div class="narrow">
       <span class="eyebrow">For Our Providers</span>
@@ -139,7 +155,22 @@ const faqs = [1, 2, 3, 4, 5];
     </div>
   </section>
 
+  </div>
+
   <script is:inline>
+    // Simple team passcode so the general public doesn't see this form. Change CODE to change the passcode.
+    (function () {
+      var CODE = "bloom2027", K = "ib-provider-pass";
+      var gate = document.getElementById("gate"), gated = document.getElementById("gated");
+      function open() { gate.hidden = true; gated.hidden = false; }
+      try { if (localStorage.getItem(K) === CODE) open(); } catch (e) {}
+      document.getElementById("gate-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var v = document.getElementById("gate-code").value.trim().toLowerCase().replace(/\s+/g, "");
+        if (v === CODE) { try { localStorage.setItem(K, CODE); } catch (e) {} open(); }
+        else document.getElementById("gate-error").hidden = false;
+      });
+    })();
     (function () {
       var f = document.getElementById("intake");
       var KEY = "ib-provider-form";
@@ -246,6 +277,10 @@ const faqs = [1, 2, 3, 4, 5];
   .intake [hidden] { display: none !important; }
   .add-more { justify-self: start; font: 400 1rem var(--display); letter-spacing: .05em; color: var(--ink); background: #fff; border: 1.5px dashed var(--blush-dark); border-radius: 30px; padding: .7rem 1.3rem; min-height: 44px; cursor: pointer; }
   .add-more:hover { background: var(--blush-light); }
+  .gate-form { display: flex; flex-wrap: wrap; gap: .8rem; justify-content: center; margin: 1.6rem auto 0; max-width: 460px; }
+  .gate-form input { flex: 1 1 220px; font: 300 16px var(--body); border: 1px solid #d9d0cd; border-radius: 30px; padding: .85rem 1.2rem; min-height: 48px; }
+  .gate-form input:focus { outline: 2px solid var(--blush); border-color: var(--blush); }
+  #gate .form-error { margin-top: 1rem; }
   .form-error { margin: 0; color: #9b2c1f; }
   .intake-done { text-align: center; background: #fff; border-radius: var(--radius); padding: clamp(2rem, 5vw, 3.2rem); box-shadow: var(--shadow); }
   @media (max-width: 760px) {
