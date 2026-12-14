@@ -180,7 +180,7 @@ const schema = {
           <a class="btn" href="#reach-alisha">Book a Facial with Alisha</a>
         </div>
       </div>
-      <div class="media"><video class="pv-video" src="/video/diamondglow.mp4" poster="/video/diamondglow-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="A DiamondGlow facial in progress at In Bloom" width="720" height="432"></video></div>
+      <div class="media"><img class="pv-facial-img" src="/img/alisha/diamondglow.webp" alt="A DiamondGlow facial in progress at In Bloom" width="900" height="1125" loading="lazy" /></div>
     </div>
   </section>
 
@@ -267,7 +267,7 @@ const schema = {
   .pv-facials a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
   .pv-facials a:hover { color: var(--blush-dark); }
   .pv-facials span { font-size: .98rem; }
-  .pv-video { width: 100%; height: auto; display: block; border-radius: var(--radius); background: #e9dcd6; }
+  .pv-facial-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: var(--radius); }
   .pv-note { max-width: 620px; margin: 0 auto; font-size: .98rem; }
   .pv-veil { position: relative; margin-top: 2rem; }
   .pv-pairs { display: grid; gap: 2rem; transition: filter .4s; }
