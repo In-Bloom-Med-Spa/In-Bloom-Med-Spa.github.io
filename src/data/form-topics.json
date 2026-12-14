@@ -90,6 +90,15 @@
     "book": false
   },
   {
+    "slug": "weight-loss",
+    "label": "Medical Weight Loss",
+    "heading": "Support for Your Health Goals",
+    "message": "Thanks for your interest in medical weight loss. Someone from our team will reach out soon to talk through your goals and connect you with Lyndsey Wash, PA-C, or Brianne Taylor, APRN-FNP-C.",
+    "link": "/about#team",
+    "linkLabel": "Meet Our Team",
+    "book": false
+  },
+  {
     "slug": "iv",
     "label": "IV Therapy",
     "heading": "Feel Your Best from the Inside Out",
