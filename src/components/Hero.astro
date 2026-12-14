@@ -20,10 +20,16 @@ const FOCUS: Record<string, string> = {
   "room-rentals": "35% 55%",   // treatment chair and room
   "treatments": "66% 12%",     // Haylee's face at the top
 };
-const { img, line1, line2, alt = "", art } = Astro.props;
+const { img, line1, line2, alt = "", art, photo, quote } = Astro.props;
 const focus = FOCUS[img] ?? "50% 40%";
 ---
-{art === "unmarked" ? (
+{art === "provider" ? (
+<div class="hero hero-provider">
+  <img class="hp-photo" src={`/img/pics/${photo}.webp`} alt={alt} width="800" height="1000" fetchpriority="high" />
+  {quote && <p class="hp-quote">{quote}</p>}
+  <h1 class="title"><span class="l1">{line1}</span>{line2 && <span class="l2">{line2}</span>}</h1>
+</div>
+) : art === "unmarked" ? (
 <div class="hero hero-um">
   <div class="um-art">
     <img src="/img/ministry/unmarked-logo-mark.svg" alt="Unmarked Ministries, Inc. pearl emblem" width="230" height="230" fetchpriority="high" />
