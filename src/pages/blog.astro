@@ -1,63 +1,14 @@
 ---
-// Blog: every @inbloommedspa Instagram post, newest first, grouped by month.
-// Posts live in src/data/instagram.json; new ones are added every night by scripts/sync-instagram.mjs.
+// Blog home: this year's posts. Earlier years live at /blog/<year>.
 import Base from "../layouts/Base.astro";
-import site from "../data/site.json";
-import posts from "../data/instagram.json";
-
-const month = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "America/New_York" });
-const day = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" });
-const groups = [];
-for (const p of posts) {
-  const m = month.format(new Date(p.date));
-  if (!groups.length || groups[groups.length - 1].month !== m) groups.push({ month: m, posts: [] });
-  groups[groups.length - 1].posts.push(p);
-}
-// Caption text, with @mentions linked to Instagram profiles.
-const parts = (text) => text.split(/(@[A-Za-z0-9_.]+)/g).map((t) => (t.startsWith("@") ? { at: t.slice(1).replace(/\.$/, "") } : { t }));
-const label = { video: "Watch on Instagram", album: "See all photos on Instagram", photo: "View on Instagram" };
+import BlogList from "../components/BlogList.astro";
+import { years, postsFor } from "../data/blog";
+const year = years[0];
 ---
 <Base
   title="Blog | News, Tips and Moments from In Bloom Med Spa, Fishhawk"
   description="Skincare tips, treatment spotlights, specials, and everyday moments from In Bloom Med Spa in Fishhawk, straight from our Instagram."
   hero={{ img: "home", line1: "Blog", line2: "News and Moments from In Bloom" }}
 >
-  <section class="section">
-    <div class="wrap">
-      <div class="center narrow">
-        <span class="eyebrow">From Our Instagram</span>
-        <h2>What's Happening at In Bloom</h2>
-        <span class="bar"></span>
-        <p>Skincare tips, treatment spotlights, specials, and everyday moments from the spa. Follow along on Instagram at <a href={site.social.instagram} target="_blank" rel="noopener">@inbloommedspa</a>.</p>
-      </div>
-
-      <div class="blog">
-        {groups.map((g) => (
-          <section class="blog-month" aria-label={g.month}>
-            <h3 class="blog-month-h">{g.month}</h3>
-            {g.posts.map((p) => (
-              <article class="blog-post" id={`post-${p.id}`}>
-                <a class={`blog-media ${p.type}`} href={p.link} target="_blank" rel="noopener" aria-label={label[p.type]}>
-                  <img src={p.image} alt="" loading="lazy" width="1000" height="1000" />
-                </a>
-                <div class="blog-body">
-                  <time datetime={p.date}>{day.format(new Date(p.date))}</time>
-                  <div class="blog-caption">
-                    {p.caption.split(/\n{2,}/).map((para) => (
-                      <p>{parts(para).map((x) => (x.at ? <a href={`https://www.instagram.com/${x.at}/`} target="_blank" rel="noopener">@{x.at}</a> : x.t))}</p>
-                    ))}
-                  </div>
-                  <a class="text-link" href={p.link} target="_blank" rel="noopener">{label[p.type]}</a>
-                </div>
-              </article>
-            ))}
-          </section>
-        ))}
-      </div>
-
-      <div class="btn-row center" style="margin-top:3rem">
-        <a class="btn" href={site.social.instagram} target="_blank" rel="noopener">Follow @inbloommedspa</a>
-      </div>
-    </div>
-  </section>
+  <BlogList posts={postsFor(year)} year={year} />
 </Base>

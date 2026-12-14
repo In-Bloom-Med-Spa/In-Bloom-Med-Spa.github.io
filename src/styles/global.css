@@ -361,3 +361,8 @@ a[href^="tel:"] { white-space: nowrap; }
 .blog-card time, .blog-card p { padding: 0 1.4rem; }
 .blog-card time { font-family: var(--display); font-size: .85rem; letter-spacing: .08em; color: var(--muted); margin-bottom: .5rem; display: block; }
 .blog-card p { color: var(--text); }
+.blog-years { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin: 2.2rem auto 0; }
+.blog-years a, .blog-years span { font-family: var(--display); letter-spacing: .08em; padding: .45rem 1.05rem; border-radius: 999px; border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.blog-years a:hover { border-color: var(--blush-dark); color: var(--blush-dark); }
+.blog-years span { background: var(--blush); border-color: var(--blush); }
+.blog + .blog-years { margin-top: 3.5rem; }

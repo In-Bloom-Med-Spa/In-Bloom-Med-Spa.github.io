@@ -1,0 +1,8 @@
+---
+import { years } from "../data/blog";
+const { year } = Astro.props;
+const href = (y) => (y === years[0] ? "/blog" : `/blog/${y}`);
+---
+<nav class="blog-years" aria-label="Blog posts by year">
+  {years.map((y) => (y === year ? <span aria-current="page">{y}</span> : <a href={href(y)}>{y}</a>))}
+</nav>

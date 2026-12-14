@@ -1,0 +1,16 @@
+---
+import Base from "../../layouts/Base.astro";
+import BlogList from "../../components/BlogList.astro";
+import { years, postsFor } from "../../data/blog";
+export function getStaticPaths() {
+  return years.slice(1).map((year) => ({ params: { year } }));
+}
+const { year } = Astro.params;
+---
+<Base
+  title={`Blog ${year} | In Bloom Med Spa, Fishhawk`}
+  description={`Skincare tips, treatment spotlights, and moments from In Bloom Med Spa in Fishhawk during ${year}.`}
+  hero={{ img: "home", line1: "Blog", line2: `${year} at In Bloom` }}
+>
+  <BlogList posts={postsFor(year)} year={year} />
+</Base>
