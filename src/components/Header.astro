@@ -8,7 +8,6 @@ const nav = [
       { label: "About Us", href: "/about" },
       { label: "About Dr. Beloso", href: "/about_dr_beloso" },
       { label: "Unmarked Ministries, Inc.", href: "/unmarked-ministries" },
-      { label: "Blog", href: "/blog" },
       { label: "Meet the Team", href: "/about#team" },
       ...team.map((m) => ({ label: m.name, cred: m.credential, href: `/about#${m.id}`, indent: true })),
     ] },
@@ -30,6 +29,7 @@ const nav = [
       { label: "In Bloom Institute", href: "/in_bloom_institute" },
       { label: "Treatment Room Rentals", href: "/treatment_room_rentals" },
     ] },
+  { label: "Blog", href: "/blog" },
 ];
 ---
 <a class="skip" href="#main">Skip to content</a>

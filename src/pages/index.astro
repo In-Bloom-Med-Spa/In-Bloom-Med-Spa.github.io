@@ -18,6 +18,9 @@ const more = [
   ["/treatment_room_rentals", "Treatment Room Rentals", "Fully equipped treatment rooms for estheticians, medical professionals, and beauty experts."],
   ["/gift_cards", "Gift Cards", "The perfect gift for you, your friends, and loved ones."],
 ];
+import posts from "../data/instagram.json";
+const latest = posts.slice(0, 3);
+const postDate = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" });
 ---
 <Base
   title="In Bloom Med Spa | Medical Aesthetics & Skincare in Fishhawk, Lithia FL"
@@ -70,6 +73,26 @@ const more = [
           <a class="card" href={href}><h3>{t}</h3><p>{d}</p><span class="text-link" style="margin-top:1.2rem;align-self:flex-start">Learn more</span></a>
         ))}
       </div>
+    </div>
+  </section>
+
+  <section class="section cream" aria-labelledby="blog-home-h">
+    <div class="wrap">
+      <div class="center">
+        <span class="eyebrow">From Our Blog</span>
+        <h2 id="blog-home-h">What's Happening at In Bloom</h2>
+        <span class="bar"></span>
+      </div>
+      <div class="cards three blog-home">
+        {latest.map((p) => (
+          <a class="card blog-card" href={`/blog#post-${p.id}`}>
+            <span class={`blog-media ${p.type}`}><img src={p.image} alt="" loading="lazy" width="1000" height="1000" /></span>
+            <time datetime={p.date}>{postDate.format(new Date(p.date))}</time>
+            <p>{p.caption.split("\n")[0].slice(0, 120)}{p.caption.split("\n")[0].length > 120 ? "…" : ""}</p>
+          </a>
+        ))}
+      </div>
+      <div class="btn-row center" style="margin-top:2rem"><a class="btn" href="/blog">See All Posts</a></div>
     </div>
   </section>
 

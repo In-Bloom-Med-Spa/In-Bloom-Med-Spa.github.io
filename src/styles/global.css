@@ -355,3 +355,9 @@ a[href^="tel:"] { white-space: nowrap; }
 @media (max-width: 760px) {
   .blog-post { grid-template-columns: 1fr; gap: 1.2rem; }
 }
+.blog-home { margin-top: 2rem; }
+.blog-card { padding: 0 0 1.4rem; overflow: hidden; }
+.blog-card .blog-media { border-radius: 0; box-shadow: none; margin-bottom: 1.1rem; }
+.blog-card time, .blog-card p { padding: 0 1.4rem; }
+.blog-card time { font-family: var(--display); font-size: .85rem; letter-spacing: .08em; color: var(--muted); margin-bottom: .5rem; display: block; }
+.blog-card p { color: var(--text); }
