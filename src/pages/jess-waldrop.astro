@@ -189,7 +189,10 @@ const schema = {
           <a class="btn" href="/in_bloom_institute">Explore the Institute</a>
         </div>
       </div>
-      <div class="media"><img class="pv-side-img" src="/img/pics/jess-training.webp" alt="Hope practicing dermaplaning on a kiwi during training at In Bloom" width="800" height="1000" loading="lazy" /></div>
+      <div class="media pv-train">
+        <img class="pv-train-main" src="/img/pics/jess-mentoring.webp" alt="Jess mentoring an esthetician over a skincare education workbook" width="1200" height="800" loading="lazy" />
+        <img class="pv-train-inset" src="/img/pics/jess-training.webp" alt="Hope practicing dermaplaning on a kiwi during training at In Bloom" width="800" height="1000" loading="lazy" />
+      </div>
     </div>
   </section>
 
@@ -314,6 +317,10 @@ const schema = {
   @media (max-width: 760px) { .pv-videos { gap: .8rem; flex-wrap: nowrap; } .pv-video { width: 50%; } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
   .pv-visit-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
   .pv-ministry-logo { display: block; width: min(220px, 60%); height: auto; margin: 0 auto 1.2rem; }
+  .pv-train { position: relative; padding-bottom: 18%; }
+  .pv-train-main { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
+  .pv-train-inset { position: absolute; right: -4%; bottom: 0; width: 38%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: var(--radius); border: 6px solid #fff; box-shadow: var(--shadow); }
+  @media (max-width: 760px) { .pv-train { padding-bottom: 22%; } .pv-train-inset { right: 0; width: 40%; border-width: 4px; } }
   .pv-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-side-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; border-radius: var(--radius); }
