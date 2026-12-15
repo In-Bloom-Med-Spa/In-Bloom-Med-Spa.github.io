@@ -66,8 +66,10 @@ const schema = [
           <span class="bar"></span>
           {s.video.text.map((p) => <p>{p}</p>)}
         </div>
-        <div class="media treat-video">
-          <video src={s.video.src} poster={s.video.poster} autoplay muted loop playsinline controls preload="metadata" aria-label={s.video.alt} width="360" height="640"></video>
+        <div class={`media treat-video${s.video.wide ? " wide" : ""}`}>
+          {s.video.wide
+            ? <video src={s.video.src} poster={s.video.poster} autoplay muted loop playsinline preload="metadata" aria-label={s.video.alt} width="720" height="432"></video>
+            : <video src={s.video.src} poster={s.video.poster} autoplay muted loop playsinline controls preload="metadata" aria-label={s.video.alt} width="360" height="640"></video>}
         </div>
       </div>
     </section>
