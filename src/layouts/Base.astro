@@ -16,6 +16,7 @@ const {
   contactHeading,
   noindex = false,
   contactForm = true,
+  bookButton = true, // false on a provider's own page: the header "Book Consultation" button books with Jess
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, "").replace(/\/index$/, "/"), site.url).href;
 const ogImage = new URL(image || (hero && !hero.art ? `/img/hero/${hero.img}.webp` : "/img/og.jpg"), site.url).href;
@@ -69,7 +70,7 @@ const business = {
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
   </head>
   <body>
-    <Header />
+    <Header bookButton={bookButton} />
     {hero && <Hero {...hero} />}
     <main id="main"><slot /></main>
     <Footer formHeading={formHeading} interest={interest} contactHeading={contactHeading} contactForm={contactForm} />
