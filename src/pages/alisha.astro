@@ -153,7 +153,7 @@ const schema = {
       <div class="cards three" style="margin-top:2rem">
         {services.map(([t, m, d]) => <div class="card"><h3>{t}</h3><p class="pv-meta">{m}</p><p>{d}</p></div>)}
       </div>
-      <p class="center pv-free">Every journey starts with a free consultation. <a href="#reach-alisha">Request yours</a>.</p>
+      <div class="center pv-free"><p>Every journey starts with a free consultation.</p><a class="btn" href="#reach-alisha">Request a Free Consultation</a></div>
     </div>
   </section>
 
@@ -311,7 +311,8 @@ const schema = {
   .pv-ft em { font-style: normal; font-size: .9rem; color: #a8705f; white-space: nowrap; }
   .pv-facials b { font-weight: 400; font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); }
   .pv-meta { margin: -.3rem 0 .6rem; font-size: .92rem; color: #a8705f; }
-  .pv-free { margin-top: 2rem; }
+  .pv-free { margin-top: 2.2rem; }
+  .pv-free p { margin: 0 0 1rem; }
   .pv-facials a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
   .pv-facials a:hover { color: var(--blush-dark); }
   .pv-facials span { font-size: .98rem; }
