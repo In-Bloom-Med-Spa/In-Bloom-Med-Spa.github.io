@@ -157,10 +157,13 @@ const schema = {
   </section>
 
   <section class="section cream">
-    <div class="narrow">
-      <h2 class="center">Your First Visit</h2>
-      <span class="bar center"></span>
-      <ol class="steps">{steps.map(([t, d]) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol>
+    <div class="wrap split">
+      <div>
+        <h2>Your First Visit</h2>
+        <span class="bar"></span>
+        <ol class="steps">{steps.map(([t, d]) => <li><div><h3>{t}</h3><p>{d}</p></div></li>)}</ol>
+      </div>
+      <div class="media"><img class="pv-visit-img" src="/img/pics/jess-consultation.webp" alt="Jess talking through a treatment plan with a smiling client" width="1100" height="833" loading="lazy" /></div>
     </div>
   </section>
 
@@ -307,6 +310,7 @@ const schema = {
   .pv-video figcaption a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
   .pv-video figcaption a:hover { color: var(--blush-dark); }
   @media (max-width: 760px) { .pv-videos { gap: .8rem; flex-wrap: nowrap; } .pv-video { width: 50%; } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
+  .pv-visit-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
   .pv-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-side-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; display: block; border-radius: var(--radius); }
