@@ -338,6 +338,14 @@ const schema = {
   @media (max-width: 760px) {
     .pv-pair { gap: .5rem; }
     .pv-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+    /* Phones: long paragraphs read left-aligned; headings stay centered */
+    .narrow.center > p { text-align: left; }
+    /* Facials: photo first, shorter, then the list */
+    .split.flip .media { order: -1; }
+    .pv-facial-img { aspect-ratio: 4 / 3; object-position: center 40%; }
+    /* Before and after: keep the soft blur inside the photo area */
+    .pv-veil { overflow: hidden; border-radius: var(--radius); }
+    .pv-veil:not(.is-open) .pv-pairs { filter: blur(22px) saturate(.5) brightness(1.08); }
     .pv-card h3 { font-size: 1.06rem; }
     .pv-quote { padding: 1.5rem; }
   }
