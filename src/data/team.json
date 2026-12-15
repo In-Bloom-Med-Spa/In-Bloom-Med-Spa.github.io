@@ -1,196 +1,198 @@
 [
- {
-  "id": "jess-waldrop",
-  "name": "Jess Waldrop",
-  "title": "Licensed Medical Aesthetician (LMA)",
-  "credential": "LMA",
-  "business": "In Bloom Aesthetics + Med Spa",
-  "services": [
-   "DiamondGlow",
-   "Hydrafacial",
-   "Microneedling",
-   "PRX Derm Perfexion",
-   "Benev Exosomes",
-   "Anti-Aging"
-  ],
-  "phone": "813.990.0063",
-  "website": {
-   "label": "Website",
-   "url": "https://www.inbloommedspa.com"
+  {
+    "id": "jess-waldrop",
+    "name": "Jess Waldrop",
+    "title": "Licensed Medical Aesthetician (LMA)",
+    "credential": "LMA",
+    "business": "In Bloom Aesthetics + Med Spa",
+    "services": [
+      "DiamondGlow",
+      "Hydrafacial",
+      "Microneedling",
+      "PRX Derm Perfexion",
+      "Benev Exosomes",
+      "Anti-Aging"
+    ],
+    "phone": "813.990.0063",
+    "website": {
+      "label": "Website",
+      "url": "https://www.inbloommedspa.com"
+    },
+    "bookLabel": "Book with Jess",
+    "bookUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services",
+    "photo": "jess-waldrop",
+    "ribbon": false
   },
-  "bookLabel": "Book with Jess",
-  "bookUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services",
-  "photo": "jess-waldrop",
-  "ribbon": false
- },
- {
-  "id": "lyndsey-wash",
-  "name": "Lyndsey Wash",
-  "title": "Physician Assistant (PA-C)",
-  "credential": "PA-C",
-  "business": "Embodiment Wellness Clinic",
-  "services": [
-   "Medical Weight Loss",
-   "Botox",
-   "Dysport",
-   "Filler"
-  ],
-  "phone": "813.477.6201",
-  "website": {
-   "label": "Website",
-   "url": "https://embodiment-wellness.com"
+  {
+    "id": "lyndsey-wash",
+    "name": "Lyndsey Wash",
+    "title": "Physician Assistant (PA-C)",
+    "credential": "PA-C",
+    "business": "Embodiment Wellness Clinic",
+    "services": [
+      "Medical Weight Loss",
+      "Botox",
+      "Dysport",
+      "Filler"
+    ],
+    "phone": "813.477.6201",
+    "website": {
+      "label": "Website",
+      "url": "https://embodiment-wellness.com"
+    },
+    "bookLabel": "Book with Lyndsey",
+    "bookUrl": "https://embodiment-wellness.com/contact/",
+    "photo": "lyndsey-wash",
+    "ribbon": false
   },
-  "bookLabel": "Book with Lyndsey",
-  "bookUrl": "https://embodiment-wellness.com/contact/",
-  "photo": "lyndsey-wash",
-  "ribbon": false
- },
- {
-  "id": "brianne-taylor",
-  "name": "Brianne Taylor",
-  "title": "Family Nurse Practitioner (APRN-FNP-C)",
-  "credential": "APRN-FNP-C",
-  "business": "Embodiment Wellness Clinic",
-  "services": [
-   "Hormone Therapy",
-   "IV Therapy",
-   "Medical Weight Loss"
-  ],
-  "phone": "813.763.2414",
-  "website": {
-   "label": "Website",
-   "url": "https://embodiment-wellness.com"
+  {
+    "id": "brianne-taylor",
+    "name": "Brianne Taylor",
+    "title": "Family Nurse Practitioner (APRN-FNP-C)",
+    "credential": "APRN-FNP-C",
+    "business": "Embodiment Wellness Clinic",
+    "services": [
+      "Hormone Therapy",
+      "IV Therapy",
+      "Medical Weight Loss"
+    ],
+    "phone": "813.763.2414",
+    "website": {
+      "label": "Website",
+      "url": "https://embodiment-wellness.com"
+    },
+    "bookLabel": "Book with Brianne",
+    "bookUrl": "https://embodiment-wellness.com/contact/",
+    "photo": "brianne-taylor",
+    "ribbon": false
   },
-  "bookLabel": "Book with Brianne",
-  "bookUrl": "https://embodiment-wellness.com/contact/",
-  "photo": "brianne-taylor",
-  "ribbon": false
- },
- {
-  "id": "haylee-christopher",
-  "name": "Haylee Christopher",
-  "title": "Aesthetician",
-  "credential": "Aesthetician",
-  "business": "HD Aesthetics",
-  "services": [
-   "Acne Expert (Face Reality)",
-   "Hydrafacial",
-   "Anti-Aging",
-   "Holistic Skin Restoration"
-  ],
-  "phone": "813.438.9070",
-  "website": {
-   "label": "Website",
-   "url": "https://hd-skin-aesthetics.square.site/"
+  {
+    "id": "haylee-christopher",
+    "name": "Haylee Christopher",
+    "title": "Aesthetician",
+    "credential": "Aesthetician",
+    "business": "HD Aesthetics",
+    "services": [
+      "Acne Expert (Face Reality)",
+      "Hydrafacial",
+      "Anti-Aging",
+      "Holistic Skin Restoration"
+    ],
+    "phone": "813.438.9070",
+    "website": {
+      "label": "Website",
+      "url": "https://hd-skin-aesthetics.square.site/"
+    },
+    "bookLabel": "Book with Haylee",
+    "bookUrl": "https://hd-skin-aesthetics.square.site/",
+    "photo": "haylee-christopher",
+    "ribbon": false
   },
-  "bookLabel": "Book with Haylee",
-  "bookUrl": "https://hd-skin-aesthetics.square.site/",
-  "photo": "haylee-christopher",
-  "ribbon": false
- },
- {
-  "id": "amber-goulding",
-  "name": "Amber Goulding",
-  "title": "Aesthetician",
-  "credential": "Aesthetician",
-  "business": "Amber Nicole Aesthetics",
-  "services": [
-   "Acne Expert (Face Reality)",
-   "DiamondGlow",
-   "Microneedling"
-  ],
-  "phone": "813.507.5418",
-  "website": {
-   "label": "Website",
-   "url": "https://ambernicoleaesthetics.square.site/"
+  {
+    "id": "amber-goulding",
+    "name": "Amber Goulding",
+    "title": "Aesthetician",
+    "credential": "Aesthetician",
+    "business": "Amber Nicole Aesthetics",
+    "services": [
+      "Acne Expert (Face Reality)",
+      "DiamondGlow",
+      "Microneedling"
+    ],
+    "phone": "813.507.5418",
+    "website": {
+      "label": "Website",
+      "url": "https://ambernicoleaesthetics.square.site/"
+    },
+    "bookLabel": "Book with Amber",
+    "bookUrl": "https://ambernicoleaesthetics.square.site/s/appointments",
+    "photo": "amber-goulding",
+    "ribbon": false
   },
-  "bookLabel": "Book with Amber",
-  "bookUrl": "https://ambernicoleaesthetics.square.site/s/appointments",
-  "photo": "amber-goulding",
-  "ribbon": false
- },
- {
-  "id": "alisha-banning",
-  "name": "Alisha Banning",
-  "title": "Licensed Medical Aesthetician (LMA) and Paramedical Tattoo Artist",
-  "credential": "LMA",
-  "business": "Advanced Aesthetics",
-  "services": [
-   "Anti-Aging",
-   "Dermaplaning",
-   "Microneedling",
-   "Scar Camouflage",
-   "Areola Tattooing"
-  ],
-  "phone": "813.252.1452",
-  "website": {
-   "label": "Instagram",
-   "url": "https://www.instagram.com/myadvancedaesthetics/"
+  {
+    "id": "alisha-banning",
+    "name": "Alisha Banning",
+    "title": "Licensed Medical Aesthetician (LMA) and Paramedical Tattoo Artist",
+    "credential": "LMA, CPTP",
+    "business": "Advanced Aesthetics",
+    "services": [
+      "Areola Tattooing",
+      "Scar Camouflage",
+      "Oncology Skincare",
+      "Custom Facials",
+      "Dermaplaning",
+      "DiamondGlow"
+    ],
+    "phone": "813.252.1452",
+    "website": {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/myadvancedaesthetics/"
+    },
+    "bookLabel": "Visit Alisha's Page",
+    "bookUrl": "/alisha",
+    "photo": "alisha-banning",
+    "ribbon": true,
+    "page": "/alisha"
   },
-  "bookLabel": "Book with Alisha",
-  "bookUrl": "https://www.instagram.com/myadvancedaesthetics/",
-  "photo": "alisha-banning",
-  "ribbon": true
- },
- {
-  "id": "b-marie-maniatis",
-  "name": "B. Marie Maniatis",
-  "title": "Scalp Micropigmentation Specialist",
-  "credential": "SMP Specialist",
-  "business": "Atlas Aesthetix",
-  "services": [
-   "Scalp Micropigmentation",
-   "Scar Coverage"
-  ],
-  "phone": "720.607.5883",
-  "website": {
-   "label": "Website",
-   "url": "https://www.atlasaesthetix.com/"
+  {
+    "id": "b-marie-maniatis",
+    "name": "B. Marie Maniatis",
+    "title": "Scalp Micropigmentation Specialist",
+    "credential": "SMP Specialist",
+    "business": "Atlas Aesthetix",
+    "services": [
+      "Scalp Micropigmentation",
+      "Scar Coverage"
+    ],
+    "phone": "720.607.5883",
+    "website": {
+      "label": "Website",
+      "url": "https://www.atlasaesthetix.com/"
+    },
+    "bookLabel": "Book with B. Marie",
+    "bookUrl": "https://www.atlasaesthetix.com/",
+    "photo": "b-marie-maniatis",
+    "ribbon": false
   },
-  "bookLabel": "Book with B. Marie",
-  "bookUrl": "https://www.atlasaesthetix.com/",
-  "photo": "b-marie-maniatis",
-  "ribbon": false
- },
- {
-  "id": "hope-goehrig",
-  "name": "Hope Goehrig",
-  "title": "Licensed Esthetician",
-  "credential": "Licensed Esthetician",
-  "business": "Student of In Bloom Skincare Institute",
-  "services": [
-   "Custom Facial",
-   "Dermaplaning Facial"
-  ],
-  "phone": "813.399.3205",
-  "website": {
-   "label": "Website",
-   "url": "https://linktr.ee/HopeIntheMirror"
+  {
+    "id": "hope-goehrig",
+    "name": "Hope Goehrig",
+    "title": "Licensed Esthetician",
+    "credential": "Licensed Esthetician",
+    "business": "Student of In Bloom Skincare Institute",
+    "services": [
+      "Custom Facial",
+      "Dermaplaning Facial"
+    ],
+    "phone": "813.399.3205",
+    "website": {
+      "label": "Website",
+      "url": "https://linktr.ee/HopeIntheMirror"
+    },
+    "bookLabel": "Book with Hope",
+    "bookUrl": "https://linktr.ee/HopeIntheMirror",
+    "photo": "hope-goehrig",
+    "ribbon": false,
+    "hideFrom": "2027-02-01"
   },
-  "bookLabel": "Book with Hope",
-  "bookUrl": "https://linktr.ee/HopeIntheMirror",
-  "photo": "hope-goehrig",
-  "ribbon": false,
-  "hideFrom": "2027-02-01"
- },
- {
-  "id": "lucilene-mcguckin",
-  "name": "Lucilene McGuckin",
-  "title": "Licensed Esthetician",
-  "credential": "Licensed Esthetician",
-  "business": "Wax and Glow by Luci",
-  "services": [
-   "Waxing for All Skin Types",
-   "Dermaplaning"
-  ],
-  "phone": "",
-  "website": {
-   "label": "Website",
-   "url": "https://waxandglowbyluci.glossgenius.com/"
-  },
-  "bookLabel": "Book with Lucilene",
-  "bookUrl": "https://waxandglowbyluci.glossgenius.com/",
-  "photo": "lucilene-mcguckin",
-  "ribbon": false
- }
+  {
+    "id": "lucilene-mcguckin",
+    "name": "Lucilene McGuckin",
+    "title": "Licensed Esthetician",
+    "credential": "Licensed Esthetician",
+    "business": "Wax and Glow by Luci",
+    "services": [
+      "Waxing for All Skin Types",
+      "Dermaplaning"
+    ],
+    "phone": "",
+    "website": {
+      "label": "Website",
+      "url": "https://waxandglowbyluci.glossgenius.com/"
+    },
+    "bookLabel": "Book with Lucilene",
+    "bookUrl": "https://waxandglowbyluci.glossgenius.com/",
+    "photo": "lucilene-mcguckin",
+    "ribbon": false
+  }
 ]
