@@ -90,7 +90,7 @@ const schema = {
       </div>
       <aside class="pv-card">
         <div class="pv-head">
-          <h3><span class="pv-name">{p.name},</span> <span class="pv-creds">{p.creds}</span></h3>
+          <h3><span class="pv-name">{p.name}, <span class="pv-creds">{p.creds}</span></span><img class="pv-ribbon" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon" title="Care for women touched by breast cancer" width="360" height="360" /></h3>
           <p class="pv-biz">{p.business}</p>
         </div>
         <img src="/img/pics/alisha-coat.webp" alt="Alisha Banning in her treatment room at In Bloom" width="800" height="1141" loading="lazy" />
@@ -126,6 +126,7 @@ const schema = {
 
   <section class="section blush">
     <div class="narrow center">
+      <img class="pv-ribbon-lg" src="/img/pics/pink-ribbon.webp" alt="Pink ribbon" width="360" height="360" />
       <span class="eyebrow">Areola Restoration</span>
       <h2>More Than Pigment on Skin</h2>
       <span class="bar center"></span>
@@ -150,7 +151,7 @@ const schema = {
     <div class="wrap">
       <div class="center"><span class="eyebrow">Restorative Services</span><h2>How Alisha Can Help</h2><span class="bar center"></span></div>
       <div class="cards three" style="margin-top:2rem">
-        {services.map(([t, m, d]) => <div class="card"><h3>{t}</h3><p class="pv-meta">{m}</p><p>{d}</p></div>)}
+        {services.map(([t, m, d]) => <div class="card"><h3>{t}{(t.startsWith("Areola") || t.startsWith("Oncology")) && <img class="pv-ribbon" src="/img/pics/pink-ribbon.webp" alt="" aria-hidden="true" width="360" height="360" />}</h3><p class="pv-meta">{m}</p><p>{d}</p></div>)}
       </div>
       <div class="center pv-free"><p>Every journey starts with a free consultation.</p><a class="btn" href="#reach-alisha">Request a Free Consultation</a></div>
     </div>
@@ -313,6 +314,9 @@ const schema = {
   .pv-facials b { font-weight: 400; font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); }
   .pv-meta { margin: -.3rem 0 .6rem; font-size: .92rem; color: #a8705f; }
   .pv-center-row { flex-direction: column; align-items: center; justify-content: center; gap: .9rem; }
+  .pv-ribbon { width: 24px; height: auto; display: inline-block; vertical-align: -5px; margin-left: .45rem; }
+  .pv-card h3 .pv-ribbon { width: 22px; margin: 0 0 0 .4rem; display: inline-block; border-radius: 0; vertical-align: -4px; }
+  .pv-ribbon-lg { width: 44px; height: auto; display: block; margin: 0 auto .8rem; }
   .pv-free { margin-top: 2.2rem; }
   .pv-free p { margin: 0 0 1rem; }
   .pv-facials a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
