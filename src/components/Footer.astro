@@ -1,7 +1,7 @@
 ---
 import site from "../data/site.json";
 import topics from "../data/form-topics.json";
-const { formHeading = "Fill out the form for more information about the spa.", interest = "", contactHeading = "Come See Us in Fishhawk", contactForm = true } = Astro.props;
+const { formHeading = "Fill out the form for more information about the spa.", interest = "", contactHeading = "Come See Us in Fishhawk", contactForm = true, bookButton = true } = Astro.props;
 const mapSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`;
 const year = new Date().getFullYear();
 ---
@@ -82,7 +82,7 @@ const year = new Date().getFullYear();
       <ul>
         <li>{site.address.street}</li><li>{site.address.city}, {site.address.state} {site.address.zip}</li>
         <li><a href={site.phoneHref}>{site.phone}</a></li><li><a href={`mailto:${site.email}`}>{site.email}</a></li><li><a href={site.social.instagram} target="_blank" rel="noopener">Instagram @inbloommedspa</a></li>
-        <li style="margin-top:.8rem"><a class="btn sm" href={site.links.book} target="_blank" rel="noopener">Book Online</a></li>
+        {bookButton && <li style="margin-top:.8rem"><a class="btn sm" href={site.links.book} target="_blank" rel="noopener">Book Online</a></li>}
       </ul>
     </div>
   </div>

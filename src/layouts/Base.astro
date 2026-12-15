@@ -73,7 +73,7 @@ const business = {
     <Header bookButton={bookButton} />
     {hero && <Hero {...hero} />}
     <main id="main"><slot /></main>
-    <Footer formHeading={formHeading} interest={interest} contactHeading={contactHeading} contactForm={contactForm} />
+    <Footer formHeading={formHeading} interest={interest} contactHeading={contactHeading} contactForm={contactForm} bookButton={bookButton} />
       <script>
       // Keep the last two words of headings, paragraphs and list items together so a single word is never
       // stranded on its own line (works in every browser; CSS text-wrap handles the rest of the balancing).
