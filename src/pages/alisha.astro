@@ -1,5 +1,5 @@
 ---
-// Alisha Banning's provider page (DRAFT: noindex and not linked from the menu until Jess approves).
+// Alisha Banning's provider page (live Dec 14, 2026). Linked from her team card, the About menu and the areola thank-you page.
 // Her own contact form is at the bottom; the site-wide contact band is turned off on this page.
 import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
@@ -68,7 +68,6 @@ const schema = {
 };
 ---
 <Base
-  noindex
   contactForm={false}
   title="Areola Restoration Tattooing in Fishhawk | Alisha Banning, LMA, CPTP | In Bloom Med Spa"
   description="Areola restoration, paramedical and scar camouflage tattooing, oncology skincare and custom facials with Alisha Banning of Advanced Aesthetics at In Bloom Aesthetics + Med Spa in Fishhawk, Lithia FL. Free consultations."
@@ -165,29 +164,7 @@ const schema = {
     </div>
   </section>
 
-  <section class="section" id="results">
-    <div class="wrap">
-      <div class="center"><span class="eyebrow">Real Results</span><h2>Before and After</h2><span class="bar center"></span>
-        <p class="pv-note">Shared with our client's permission. These photos show breast reconstruction before and after areola restoration.</p>
-      </div>
-      <div class="pv-veil" data-veil>
-        <div class="pv-pairs">
-          <figure class="pv-pair">
-            <div><img src="/img/alisha/full_before.webp" alt="Reconstructed breasts before areola restoration tattooing" width="900" height="900" loading="lazy" /><span>Before</span></div>
-            <div><img src="/img/alisha/full_after.webp" alt="The same client after areola restoration tattooing" width="900" height="900" loading="lazy" /><span>After</span></div>
-          </figure>
-          <figure class="pv-pair">
-            <div><img src="/img/alisha/close_before.webp" alt="Close-up of a reconstructed breast before areola restoration" width="800" height="1000" loading="lazy" /><span>Before</span></div>
-            <div><img src="/img/alisha/close_after.webp" alt="Close-up after areola restoration tattooing" width="800" height="1000" loading="lazy" /><span>After</span></div>
-          </figure>
-        </div>
-        <button class="pv-veil-btn" type="button" data-veil-btn>
-          <span class="pv-veil-title">Sensitive Photos</span>
-          <span>These images show healed breast reconstruction. Tap to view.</span>
-        </button>
-      </div>
-    </div>
-  </section>
+  {/* Before and after photos: held back until Alisha confirms her client agreed to them being on the website (Dec 14). */}
 
   <section class="section blush">
     <div class="wrap split flip">
@@ -233,7 +210,7 @@ const schema = {
         <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
         <input type="hidden" name="subject" value="New message for Alisha from inbloommedspa.com" />
         <input type="hidden" name="from_name" value="In Bloom website" />
-        <input type="hidden" name="redirect" value={`${site.url}/thank-you?topic=areola`} />
+        <input type="hidden" name="redirect" value={`${site.url}/thank-you?topic=alisha`} />
         <input type="hidden" name="provider" value="Alisha Banning" />
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <div class="full"><label for="ra-name">Name *</label><input id="ra-name" name="name" required autocomplete="name" /></div>
@@ -279,7 +256,7 @@ const schema = {
     document.querySelectorAll("form.pv-form").forEach(function (f) {
       f.addEventListener("submit", function () {
         var name = (f.elements["name"].value || "").trim();
-        f.redirect.value = location.origin + "/thank-you?topic=areola";
+        f.redirect.value = location.origin + "/thank-you?topic=alisha";
         f.subject.value = "New message for Alisha: " + f.interest.value + (name ? " from " + name : "");
         try { sessionStorage.setItem("ib-first-name", name.split(/\s+/)[0] || ""); } catch (e) {}
       });
