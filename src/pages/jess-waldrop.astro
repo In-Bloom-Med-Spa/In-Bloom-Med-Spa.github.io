@@ -26,6 +26,11 @@ const treatments = [
   ["Dermaplaning", "$185", "Gently clears away dead skin and peach fuzz for smooth, bright skin and flawless makeup.", "/dermaplaning"],
 ];
 
+const videos = [
+  ["jess-diamondglow", "DiamondGlow Facial", "/diamondglow", "A DiamondGlow facial at In Bloom: exfoliate, extract, infuse, glow"],
+  ["jess-hydrafacial", "Hydrafacial Syndeo", "/hydrafacial", "A Hydrafacial treatment at In Bloom"],
+];
+
 const steps = [
   ["Let's Talk About Your Skin", "Jess looks closely at your skin and listens to what bothers you and what you hope for. No jargon and no pressure, just an honest conversation."],
   ["A Plan Made for You", "Together you choose the treatments that will make the biggest difference for your skin, your schedule and your budget."],
@@ -134,6 +139,23 @@ const schema = {
     </div>
   </section>
 
+  <section class="section blush">
+    <div class="wrap">
+      <div class="center"><span class="eyebrow">See It in Action</span><h2>Inside Jess's Treatment Room</h2><span class="bar center"></span></div>
+      <div class="pv-videos">
+        {videos.map(([f, t, u, a]) => (
+          <figure class="pv-video">
+            <div class="pv-video-box">
+              <video src={`/video/${f}.mp4`} poster={`/video/${f}-poster.jpg`} autoplay muted loop playsinline preload="metadata" aria-label={a}></video>
+              <button class="pv-sound" type="button" aria-pressed="false" data-sound>Sound On</button>
+            </div>
+            <figcaption><a href={u}>{t}</a></figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <section class="section cream">
     <div class="narrow">
       <h2 class="center">Your First Visit</h2>
@@ -224,6 +246,15 @@ const schema = {
   </section>
 
   <script is:inline>
+    // Videos play silently; a tap on "Sound On" turns that video's sound on (and the other one's off).
+    document.querySelectorAll("[data-sound]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.parentElement.querySelector("video"), on = v.muted;
+        document.querySelectorAll(".pv-video video").forEach(function (o) { o.muted = true; });
+        document.querySelectorAll("[data-sound]").forEach(function (o) { o.textContent = "Sound On"; o.setAttribute("aria-pressed", "false"); });
+        if (on) { v.muted = false; v.play(); b.textContent = "Sound Off"; b.setAttribute("aria-pressed", "true"); }
+      });
+    });
     // Send visitors to the matching thank-you message on this site, greeted by first name.
     var TOPICS = { "Hydrafacial": "hydrafacial", "DiamondGlow": "diamondglow", "Microneedling": "microneedling", "Exosome Therapy": "microneedling", "PRX Derm Perfexion": "prx", "Chemical Peel": "chemical-peel", "Dermaplaning": "dermaplaning", "Membership Plans": "membership", "In Bloom Skincare Institute": "institute" };
     document.querySelectorAll("form.pv-form").forEach(function (f) {
@@ -267,6 +298,15 @@ const schema = {
   .pv-price { font-family: "Lora", Georgia, serif; font-style: italic; color: #a8705f; white-space: nowrap; }
   .pv-treat p { margin: 0; font-size: .98rem; flex: 1; }
   .pv-more { font-family: var(--display); font-size: .85rem; letter-spacing: .1em; color: #a8705f; }
+  .pv-videos { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; }
+  .pv-video { margin: 0; width: min(320px, 100%); text-align: center; }
+  .pv-video-box { position: relative; }
+  .pv-video video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; display: block; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; }
+  .pv-sound { position: absolute; right: 12px; bottom: 12px; font: inherit; font-family: var(--display); font-size: .8rem; letter-spacing: .1em; background: rgba(255,255,255,.92); color: var(--ink); border: 0; border-radius: 20px; padding: .45rem .9rem; cursor: pointer; }
+  .pv-video figcaption { margin-top: .9rem; }
+  .pv-video figcaption a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
+  .pv-video figcaption a:hover { color: var(--blush-dark); }
+  @media (max-width: 760px) { .pv-videos { gap: .8rem; flex-wrap: nowrap; } .pv-video { width: 50%; } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
   .pv-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-side-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 25%; display: block; border-radius: var(--radius); }
