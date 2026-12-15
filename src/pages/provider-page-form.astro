@@ -123,11 +123,11 @@ const faqs = [1, 2, 3, 4, 5];
           <div class="full">
             <p class="q">Which photos will you send?</p>
             <div class="checks-row">
-              {["A professional headshot", "Photos of me at work", "Before and after photos", "Community events or trainings"].map((t) => <label class="chk"><input type="checkbox" name="Photos I'll send" value={t} /> {t}</label>)}
+              {["A professional headshot", "Photos of me at work", "Before and after photos", "Community events or trainings"].map((t) => <label class="chk"><input type="checkbox" name="Photos to send" value={t} /> {t}</label>)}
             </div>
           </div>
-          <div class="full"><label class="chk long"><input type="checkbox" name="Before and after consent" value="I have written permission from every client in my before and after photos to show them on the website" /> I have written permission from every client in my before and after photos to show them on the website.</label></div>
-          <div class="full"><label class="chk long"><input type="checkbox" name="People in photos" value="Everyone else in my photos is comfortable being on the website" /> Everyone else in my photos is comfortable being on the website.</label></div>
+          <div class="full"><label class="chk long"><input type="checkbox" name="Before and after photo permission" value="Yes" /> I have written permission from every client in my before and after photos to show them on the website.</label></div>
+          <div class="full"><label class="chk long"><input type="checkbox" name="Everyone in photos is OK being on the website" value="Yes" /> Everyone else in my photos is comfortable being on the website.</label></div>
           <div class="full">
             <p class="q">Would you like to join an In Bloom photo day for fresh photos?</p>
             <div class="checks-row">
@@ -225,6 +225,9 @@ const faqs = [1, 2, 3, 4, 5];
         err.hidden = true;
         var data = collect();
         Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k] = data[k].join(", "); });
+        // Yes/no questions always show in the email, even when left unchecked.
+        ["Before and after photo permission", "Everyone in photos is OK being on the website"].forEach(function (k) { data[k] = data[k] ? "Yes" : "No"; });
+        if (!data["Photos to send"]) data["Photos to send"] = "None checked";
         data.access_key = f.access_key.value;
         data.subject = "Provider page form: " + (data["Name"] || "New answers");
         data.from_name = f.from_name.value;
