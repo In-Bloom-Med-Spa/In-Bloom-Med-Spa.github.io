@@ -254,6 +254,22 @@ const schema = {
   </section>
 
   <script is:inline>
+    // Keep "Alisha Banning, LMA, CPTP" on one line in the banner: shrink the name only as much as a narrow screen needs.
+    (function () {
+      function fit() {
+        var el = document.querySelector(".hero .title .l1");
+        if (!el) return;
+        el.style.whiteSpace = "nowrap";
+        el.style.fontSize = "";
+        var fs = parseFloat(getComputedStyle(el).fontSize);
+        while (el.scrollWidth > el.clientWidth + 1 && fs > 15) { fs -= 1; el.style.fontSize = fs + "px"; }
+        var l2 = document.querySelector(".hero .title .l2");
+        if (l2) { l2.style.fontSize = ""; var f2 = parseFloat(getComputedStyle(l2).fontSize); if (f2 > fs * 0.78) l2.style.fontSize = Math.max(13, fs * 0.78) + "px"; }
+      }
+      fit();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fit(); setTimeout(fit, 300); });
+      window.addEventListener("resize", fit);
+    })();
     // Sensitive photos stay softly blurred until a visitor chooses to see them.
     document.querySelectorAll("[data-veil]").forEach(function (v) {
       var b = v.querySelector("[data-veil-btn]");
@@ -286,7 +302,7 @@ const schema = {
   .pv-links { margin: 0; font-size: .98rem; }
   .pv-quote { margin: 2.2rem auto 0; padding: 2rem 2.2rem; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); text-align: left; }
   .pv-quote p { font-family: "Lora", Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.7; color: #4a302a; margin: 0 0 1rem; }
-  .pv-quote cite { font-style: normal; font-family: var(--display); letter-spacing: .1em; font-size: .9rem; color: #a8705f; }
+  .pv-quote cite { white-space: nowrap; font-style: normal; font-family: var(--display); letter-spacing: .1em; font-size: .9rem; color: #a8705f; }
   .pv-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-facials { list-style: none; padding: 0; margin: 1.4rem 0 .4rem; display: grid; gap: .9rem; }
