@@ -9,7 +9,7 @@ const nav = [
       { label: "About Dr. Beloso", href: "/about_dr_beloso" },
       { label: "Unmarked Ministries, Inc.", href: "/unmarked-ministries" },
       { label: "Meet the Team", href: "/about#team" },
-      ...team.map((m) => ({ label: m.name, cred: m.credential, href: m.page ?? `/about#${m.id}`, indent: true })),
+      ...team.map((m) => ({ label: m.name, cred: m.credential, href: `/about#${m.id}`, indent: true })),
     ] },
   { label: "Contact", children: [
       { label: "Contact Us", href: "/contact" },
