@@ -29,6 +29,7 @@ const treatments = [
 const videos = [
   ["jess-diamondglow", "DiamondGlow Facial", "/diamondglow", "A DiamondGlow facial at In Bloom: exfoliate, extract, infuse, glow"],
   ["jess-hydrafacial", "Hydrafacial Syndeo", "/hydrafacial", "A Hydrafacial treatment at In Bloom"],
+  ["jess-zo-peel", "ZO 3-Step Peel", "/chemical_peel", "Jess giving a ZO Skin Health 3-Step Peel"],
 ];
 
 const steps = [
@@ -307,14 +308,14 @@ const schema = {
   .pv-treat p { margin: 0; font-size: .98rem; flex: 1; }
   .pv-more { font-family: var(--display); font-size: .85rem; letter-spacing: .1em; color: #a8705f; }
   .pv-videos { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; }
-  .pv-video { margin: 0; width: min(320px, 100%); text-align: center; }
+  .pv-video { margin: 0; width: min(300px, 100%); text-align: center; }
   .pv-video-box { position: relative; }
   .pv-video video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; }
   .pv-sound { position: absolute; right: 12px; bottom: 12px; font: inherit; font-family: var(--display); font-size: .8rem; letter-spacing: .1em; background: rgba(255,255,255,.92); color: var(--ink); border: 0; border-radius: 20px; padding: .45rem .9rem; cursor: pointer; }
   .pv-video figcaption { margin-top: .9rem; }
   .pv-video figcaption a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
   .pv-video figcaption a:hover { color: var(--blush-dark); }
-  @media (max-width: 760px) { .pv-videos { gap: .8rem; flex-wrap: nowrap; } .pv-video { width: 50%; } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
+  @media (max-width: 760px) { .pv-videos { gap: .8rem; } .pv-video { width: calc(50% - .4rem); } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
   .pv-visit-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
   .pv-ministry-logo { display: block; width: min(220px, 60%); height: auto; margin: 0 auto 1.2rem; }
   .pv-train { position: relative; padding-bottom: 18%; }
