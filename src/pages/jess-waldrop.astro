@@ -229,7 +229,7 @@ const schema = {
         <p>Send Jess a note and she will reach out to you personally. Not sure what you need yet? That's perfectly fine. Just tell her what's on your mind.</p>
         <p><strong style="font-weight:400">Call or text:</strong> <a href={p.phoneHref}>{p.phone}</a></p>
         <p><strong style="font-weight:400">Instagram:</strong> <a href={p.instagram} target="_blank" rel="noopener">{p.handle}</a></p>
-        <p><strong style="font-weight:400">Visit:</strong> {p.business}, {site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</p>
+        <p class="pv-visit"><strong style="font-weight:400">Visit:</strong> {p.business}<br /><span class="pv-addr">{site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</span></p>
         <div class="btn-row"><a class="btn" href={p.book} target="_blank" rel="noopener">Book Online</a></div>
       </div>
       <form class="pv-form contact-form" action="https://api.web3forms.com/submit" method="POST">
@@ -324,6 +324,7 @@ const schema = {
   .pv-train-main { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
   .pv-train-inset { position: absolute; right: -4%; bottom: 0; width: 38%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: var(--radius); border: 6px solid #fff; box-shadow: var(--shadow); }
   @media (max-width: 760px) { .pv-train { padding-bottom: 22%; } .pv-train-inset { right: 0; width: 40%; border-width: 4px; } }
+  .pv-addr { white-space: nowrap; font-size: min(1em, 3.9vw); }
   .pv-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-side-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; border-radius: var(--radius); }
