@@ -2,6 +2,7 @@
 // Top menu, matching the original: Home · About ▾ · Contact ▾ · What We Do ▾
 import site from "../data/site.json";
 import team from "../data/team";
+const { bookButton = true } = Astro.props;
 const nav = [
   { label: "Home", href: "/" },
   { label: "About", children: [
@@ -62,7 +63,7 @@ const nav = [
         ))}
       </ul>
     </nav>
-    <a class="btn sm header-book" href={site.links.book} target="_blank" rel="noopener">Book Consultation</a>
+    {bookButton && <a class="btn sm header-book" href={site.links.book} target="_blank" rel="noopener">Book Consultation</a>}
   </div>
 </header>
 <script>

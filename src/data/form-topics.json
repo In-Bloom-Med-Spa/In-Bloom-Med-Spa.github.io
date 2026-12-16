@@ -129,9 +129,9 @@
     "slug": "areola",
     "label": "Areola Tattooing",
     "heading": "Restoring Confidence with Care",
-    "message": "Thank you for reaching out about areola tattooing. Someone from our team will be in touch soon to connect you with Alisha Banning, LMA, who provides this care with compassion and skill.",
-    "link": "/about#alisha-banning",
-    "linkLabel": "Meet Alisha",
+    "message": "Thank you for reaching out about areola tattooing. Someone from our team will be in touch soon to connect you with Alisha Banning, LMA, CPTP, who provides this care with compassion and skill.",
+    "link": "/alisha",
+    "linkLabel": "Visit Alisha's Page",
     "book": false
   },
   {
@@ -177,6 +177,16 @@
     "message": "Thanks for your interest in renting a treatment room at In Bloom. We'll reach out soon to answer your questions and set up a time for you to come see the space.",
     "link": "/treatment_room_rentals",
     "linkLabel": "See the Rooms",
+    "book": false
+  },
+  {
+    "slug": "alisha",
+    "hidden": true,
+    "label": "Message for Alisha",
+    "heading": "Your Note Is on Its Way",
+    "message": "Thank you for reaching out! Alisha received your message and will be in touch with you personally soon.",
+    "link": "/alisha",
+    "linkLabel": "Back to Alisha's Page",
     "book": false
   },
   {
