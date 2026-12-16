@@ -27,10 +27,10 @@ const treatments = [
 ];
 
 const videos = [
-  ["jess-diamondglow", "DiamondGlow Facial", "/diamondglow", "A DiamondGlow facial at In Bloom: exfoliate, extract, infuse, glow"],
-  ["jess-hydrafacial", "Hydrafacial Syndeo", "/hydrafacial", "A Hydrafacial treatment at In Bloom"],
-  ["jess-zo-peel", "ZO 3-Step Peel", "/chemical_peel", "Jess giving a ZO Skin Health 3-Step Peel"],
-  ["jess-prx", "PRX Derm Perfexion", "/prx_derm_perfexion", "Jess giving a PRX Derm Perfexion treatment"],
+  ["jess-diamondglow", "DiamondGlow Facial", "/diamondglow", "A DiamondGlow facial at In Bloom: exfoliate, extract, infuse, glow", "DiamondGlow"],
+  ["jess-hydrafacial", "Hydrafacial Syndeo", "/hydrafacial", "A Hydrafacial treatment at In Bloom", "Hydrafacial"],
+  ["jess-zo-peel", "ZO 3-Step Peel", "/chemical_peel", "Jess giving a ZO Skin Health 3-Step Peel", "ZO Peel"],
+  ["jess-prx", "PRX Derm Perfexion", "/prx_derm_perfexion", "Jess giving a PRX Derm Perfexion treatment", "PRX"],
 ];
 
 const steps = [
@@ -146,14 +146,17 @@ const schema = {
   <section class="section blush">
     <div class="wrap">
       <div class="center"><span class="eyebrow">See for Yourself</span><h2>Watch the Glow Happen</h2><span class="bar center"></span></div>
-      <div class="pv-videos">
-        {videos.map(([f, t, u, a]) => (
-          <figure class="pv-video">
+      <div class="pv-player">
+        <div class="pv-tabs" role="tablist" aria-label="Treatment videos">
+          {videos.map(([f, t, u, a, sh], i) => <button type="button" role="tab" class="pv-tab" aria-selected={i === 0 ? "true" : "false"} aria-controls={`pv-${f}`} id={`tab-${f}`} data-tab={i}>{sh}</button>)}
+        </div>
+        {videos.map(([f, t, u, a], i) => (
+          <figure class="pv-video" id={`pv-${f}`} role="tabpanel" aria-labelledby={`tab-${f}`} hidden={i !== 0}>
             <div class="pv-video-box">
-              <video src={`/video/${f}.mp4`} poster={`/video/${f}-poster.jpg`} autoplay muted loop playsinline preload="metadata" aria-label={a}></video>
+              <video src={`/video/${f}.mp4`} poster={`/video/${f}-poster.jpg`} muted loop playsinline preload={i === 0 ? "auto" : "none"} autoplay={i === 0} aria-label={a}></video>
               <button class="pv-sound" type="button" aria-pressed="false" data-sound>Sound On</button>
             </div>
-            <figcaption><a href={u}>{t}</a></figcaption>
+            <figcaption><a href={u}>Learn About {t}</a></figcaption>
           </figure>
         ))}
       </div>
@@ -257,6 +260,27 @@ const schema = {
   </section>
 
   <script is:inline>
+    // One video at a time: the tabs switch which treatment video shows and plays.
+    (function () {
+      var tabs = [].slice.call(document.querySelectorAll(".pv-tab"));
+      var panels = [].slice.call(document.querySelectorAll(".pv-player .pv-video"));
+      function show(i, focus) {
+        tabs.forEach(function (t, k) { t.setAttribute("aria-selected", k === i ? "true" : "false"); t.tabIndex = k === i ? 0 : -1; });
+        panels.forEach(function (p, k) {
+          var v = p.querySelector("video");
+          if (k === i) { p.hidden = false; v.preload = "auto"; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+          else { p.hidden = true; v.pause(); v.muted = true; }
+        });
+        document.querySelectorAll("[data-sound]").forEach(function (o) { o.textContent = "Sound On"; o.setAttribute("aria-pressed", "false"); });
+        if (focus) tabs[i].focus();
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener("click", function () { show(i); });
+        t.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); show((i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length, true); }
+        });
+      });
+    })();
     // Videos play silently; a tap on "Sound On" turns that video's sound on (and the other one's off).
     document.querySelectorAll("[data-sound]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -309,15 +333,21 @@ const schema = {
   .pv-price { font-family: "Lora", Georgia, serif; font-style: italic; color: #a8705f; white-space: nowrap; }
   .pv-treat p { margin: 0; font-size: .98rem; flex: 1; }
   .pv-more { font-family: var(--display); font-size: .85rem; letter-spacing: .1em; color: #a8705f; }
-  .pv-videos { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem; }
-  .pv-video { margin: 0; width: min(258px, 100%); text-align: center; }
+  .pv-player { margin: 2rem auto 0; }
+  .pv-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 1.2rem; }
+  .pv-tab { font: inherit; font-family: var(--display); font-size: .9rem; letter-spacing: .06em; color: var(--ink); background: rgba(255,255,255,.7); border: 1px solid #e3c9c1; border-radius: 999px; padding: .6rem 1.1rem; min-height: 44px; cursor: pointer; transition: background .2s, border-color .2s; }
+  .pv-tab:hover { border-color: var(--blush-dark); }
+  .pv-tab[aria-selected="true"] { background: var(--blush); border-color: var(--blush); }
+  .pv-tab:focus-visible { outline: 2px solid var(--blush-dark); outline-offset: 2px; }
+  .pv-video { margin: 0 auto; width: min(440px, 100%); text-align: center; }
+  .pv-video[hidden] { display: none; }
   .pv-video-box { position: relative; }
   .pv-video video { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; border-radius: var(--radius); box-shadow: var(--shadow); background: #000; }
   .pv-sound { position: absolute; right: 12px; bottom: 12px; font: inherit; font-family: var(--display); font-size: .8rem; letter-spacing: .1em; background: rgba(255,255,255,.92); color: var(--ink); border: 0; border-radius: 20px; padding: .45rem .9rem; cursor: pointer; }
   .pv-video figcaption { margin-top: .9rem; }
   .pv-video figcaption a { font-family: var(--display); font-size: 1.1rem; letter-spacing: .04em; color: var(--ink); text-decoration: none; }
   .pv-video figcaption a:hover { color: var(--blush-dark); }
-  @media (max-width: 760px) { .pv-videos { gap: .8rem; } .pv-video { width: calc(50% - .4rem); } .pv-sound { right: 6px; bottom: 6px; font-size: .68rem; padding: .35rem .6rem; } .pv-video figcaption a { font-size: .95rem; } }
+  @media (max-width: 760px) { .pv-tab { font-size: .8rem; padding: .5rem .85rem; } }
   .pv-visit-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; display: block; border-radius: var(--radius); box-shadow: var(--shadow); }
   .pv-ministry-logo { display: block; width: min(220px, 60%); height: auto; margin: 0 auto 1.2rem; }
   .pv-train { position: relative; padding-bottom: 18%; }
