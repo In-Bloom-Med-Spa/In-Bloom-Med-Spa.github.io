@@ -229,7 +229,7 @@ const schema = {
         <p><strong style="font-weight:400">Business:</strong> {p.business}</p>
         <p><strong style="font-weight:400">Call or text Alisha:</strong> <a href={p.phoneHref}>{p.phone}</a></p>
         <p><strong style="font-weight:400">Instagram:</strong> <a href={p.instagram} target="_blank" rel="noopener">{p.handle}</a></p>
-        <p><strong style="font-weight:400">Visit:</strong> In Bloom Aesthetics + Med Spa, {site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</p>
+        <p class="pv-visit"><strong style="font-weight:400">Visit:</strong> In Bloom Aesthetics + Med Spa<br /><span class="pv-addr">{site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</span></p>
       </div>
       <form class="pv-form contact-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
@@ -290,6 +290,7 @@ const schema = {
 </Base>
 
 <style>
+  .pv-addr { white-space: nowrap; font-size: min(1em, 3.9vw); }
   .pv-card { background: var(--cream); border-radius: var(--radius); padding: 1.6rem; display: grid; grid-template-columns: 1fr; gap: 1.2rem; text-align: center; box-shadow: var(--shadow); }
   .pv-card img { width: min(100%, 320px); height: auto; border-radius: 18px; display: block; margin: 0 auto; }
   .pv-card .pv-list li { padding-left: 0; }
