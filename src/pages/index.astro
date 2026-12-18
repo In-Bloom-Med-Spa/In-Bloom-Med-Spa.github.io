@@ -3,14 +3,14 @@ import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
 const brands = [
   ["hf", "Hydrafacial Syndeo"], ["zo", "ZO Skin Health"], ["dg", "DiamondGlow"], ["benev", "Benev Exosomes"], ["botox", "Botox"],
-  ["prx", "PRX Derm Perfexion"], ["sculpt", "Sculptra"], ["sc", "SkinCeuticals"], ["nxt", "Rejuvapen NXT"], ["cs", "Colorescience"],
+  ["sculpt", "Sculptra"], ["sc", "SkinCeuticals"], ["nxt", "Rejuvapen NXT"], ["cs", "Colorescience"],
   ["dp", "Dermaplane Pro"], ["sm", "SkinMedica"], ["ds", "Dysport"], ["ff", "FactorFive"],
 ];
 const tiles = [
   ["hydrafacial", "hydrafacial-collage", "Hydrafacial Syndeo", "$299"],
-  ["microneedling", "microneedling-collage", "Microneedling", "From $285"],
+  ["microneedling", "microneedling-collage", "Microneedling", "$325"],
   ["diamondglow", "diamondglow-collage", "DiamondGlow", "$250"],
-  ["prx_derm_perfexion", "prx-collage", "PRX Derm Perfexion", "$1,250 series"],
+  ["chemical_peel", "chemical-peel-treatment", "Chemical Peels", "From $85"],
 ];
 const more = [
   ["/memberships", "In Bloom Membership", "One simple monthly membership: your favorite treatment each month, plus savings on everything else."],
@@ -24,7 +24,7 @@ const postDate = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric
 ---
 <Base
   title="In Bloom Med Spa | Medical Aesthetics & Skincare in Fishhawk, Lithia FL"
-  description="In Bloom Med Spa in Fishhawk, Lithia, FL specializes in medical aesthetics and skincare: Hydrafacial Syndeo, DiamondGlow, Microneedling, PRX Derm Perfexion, Dermaplaning and Chemical Peels."
+  description="In Bloom Med Spa in Fishhawk, Lithia, FL specializes in medical aesthetics and skincare: Hydrafacial Syndeo, DiamondGlow, Microneedling, Dermaplaning and Chemical Peels."
   hero={{ img: "home", line1: "In Bloom", line2: "Aesthetics + Med Spa", alt: "Inside In Bloom Aesthetics + Med Spa in Fishhawk" }}
 >
   <section class="section">
@@ -50,7 +50,7 @@ const postDate = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric
         <span class="eyebrow">What We Do</span>
         <h2>Our Signature Treatments</h2>
         <span class="bar"></span>
-        <p class="narrow" style="margin-bottom:2.5rem">Explore our range of exceptional skincare services: the Hydrafacial Syndeo for deep cleansing and hydration, Microneedling to stimulate collagen and reduce scars, the DiamondGlow facial for radiant skin, PRX Derm Perfexion for non-peeling skin tightening, <a href="/dermaplaning">Dermaplaning</a> for smoothness, and targeted <a href="/chemical_peel">Chemical Peels</a> for specific skin concerns.</p>
+        <p class="narrow" style="margin-bottom:2.5rem">Explore our range of exceptional skincare services: the Hydrafacial Syndeo for deep cleansing and hydration, Microneedling to stimulate collagen and reduce scars, the DiamondGlow facial for radiant skin, <a href="/dermaplaning">Dermaplaning</a> for smoothness, and targeted <a href="/chemical_peel">Chemical Peels</a> for specific skin concerns.</p>
       </div>
       <div class="feature-tiles">
         {tiles.map(([href, img, label, price]) => (

@@ -137,7 +137,7 @@
   "intro": {
    "paras": [
     "Microneedling, also known as Collagen Induction Therapy, creates tiny, controlled micro-injuries that wake up the skin's fibroblasts and trigger its own repair system to generate new collagen. This helps minimize texture and pores, reduce fine lines and wrinkles, and tighten the skin. Microneedling is my favorite monthly treatment for anti-aging!",
-    "I love to pair Microneedling with treatments such as PRX Derm Perfexion for incredible results! To speed up collagen and elastin production, I love to introduce Growth Factors and Exosomes, both derived from human cells. I also provide clients with product options such as antioxidants and peptides.",
+    "To speed up collagen and elastin production, I love to pair Microneedling with Growth Factors and Exosomes, both derived from human cells, for incredible results! I also provide clients with product options such as antioxidants and peptides.",
     "Rejuvapen NXT is a medical-grade, state-of-the-art precision microneedling device. It helps your skin become firmer and regain its elasticity. Fine lines and wrinkles are visibly reduced, pores become finer, circulation is stimulated, and the overall condition of your skin improves."
    ],
    "img": "microneedling-treatment",
@@ -213,7 +213,7 @@
     },
     {
      "q": "How much is a Microneedling treatment?",
-     "a": "The cost of a Microneedling treatment varies depending on the products used. Microneedling with Growth Factors is $285, Microneedling with PRX is $450, and a series of three Exosome treatments is $945. Whether you choose peptides, Growth Factors, or Exosomes, we can customize a treatment to suit your needs."
+     "a": "The cost of a Microneedling treatment varies depending on the products used. Microneedling with Growth Factors is $325, and Exosome Therapy is $350 per session. Whether you choose peptides, Growth Factors, or Exosomes, we can customize a treatment to suit your needs."
     }
    ]
   },
@@ -224,8 +224,7 @@
     "label": "Book a Consultation",
     "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
    }
-  },
-  "buyNow": "https://square.link/u/kpi0piF0"
+  }
  },
  {
   "slug": "diamondglow",
@@ -340,128 +339,9 @@
   }
  },
  {
-  "slug": "prx_derm_perfexion",
-  "name": "PRX Derm Perfexion",
-  "price": "1250",
-  "metaTitle": "PRX Derm Perfexion | Non-Invasive Skin Treatment in Fishhawk, Lithia",
-  "metaDescription": "Revitalize your skin with PRX Derm Perfexion at In Bloom Med Spa in Fishhawk, Lithia. Experience transformative results without downtime.",
-  "hero": {
-   "img": "prx",
-   "line1": "PRX Derm Perfexion",
-   "line2": "Instantly Transform Your Skin"
-  },
-  "headline": "Revitalize Your Skin with Zero Downtime Required",
-  "intro": {
-   "paras": [
-    "PRX Derm Perfexion is a chemical collagen stimulator made with TCA (trichloroacetic acid), hydrogen peroxide, and kojic acid.",
-    "PRX is applied with pressure, which helps it penetrate deep into the skin to remove pigment and smooth out fine lines and wrinkles. This treatment is amazing for tightening sagging skin on the face and body and for reducing acne scars, large pores, stretch marks, and dull, dry skin.",
-    "This is a series of weekly treatments over 4–6 weeks, and each one takes about 30 minutes! You'll see instant glowing results! You'll also receive two products to take home with you, a serum and a cream, to use for the remainder of your treatment."
-   ],
-   "img": "prx-derm-perfexion-treatment",
-   "alt": "PRX Derm Perfexion treatment at In Bloom Med Spa",
-   "imgSide": "left",
-   "btn": {
-    "label": "Book a Consultation",
-    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
-   }
-  },
-  "why": {
-   "heading": "Why Choose PRX Derm Perfexion?",
-   "img": "prx-derm-perfexion-treatment-2",
-   "alt": "PRX Derm Perfexion application",
-   "imgSide": "right",
-   "items": [
-    {
-     "t": "No Peeling, Just Results",
-     "d": "Unlike traditional peels, PRX Derm Perfexion enhances your skin without any visible peeling, allowing for a treatment with no social downtime."
-    },
-    {
-     "t": "Immediate Improvement",
-     "d": "See noticeable results in skin tightness and texture right after the first treatment."
-    },
-    {
-     "t": "Long-Term Benefits",
-     "d": "With regular treatments, PRX Derm Perfexion progressively improves skin tone, elasticity, and hydration."
-    }
-   ]
-  },
-  "steps": {
-   "heading": "The PRX Derm Perfexion Process",
-   "img": "prx-derm-perfexion-treatment-3",
-   "alt": "PRX Derm Perfexion process",
-   "imgSide": "left",
-   "items": [
-    {
-     "t": "Customized Consultation",
-     "d": "Start with a detailed skin analysis to tailor the treatment specifically to your needs."
-    },
-    {
-     "t": "Targeted Application",
-     "d": "The PRX-T33 solution is applied using a technique that maximizes absorption and effectiveness without damaging the skin."
-    },
-    {
-     "t": "Activation and Nourishment",
-     "d": "The formula works to stimulate deep tissue regeneration while nourishing the skin’s surface."
-    }
-   ]
-  },
-  "beforeAfter": {
-   "heading": "See the Transformation: Before and After PRX Derm Perfexion",
-   "img": "prx-before-after",
-   "paras": [
-    "Experience the visible impact of PRX Derm Perfexion through our collection of before and after photos.",
-    "Each image captures the significant improvements in skin texture, tone, and overall appearance, highlighting the transformative effects of this no-downtime treatment.",
-    "Witness how PRX Derm Perfexion revitalizes skin by addressing fine lines, wrinkles, and other signs of aging, making it possible to achieve a fresher, younger look effortlessly."
-   ],
-   "results": [
-    "prx-01",
-    "prx-02",
-    "prx-03",
-    "prx-04",
-    "prx-05",
-    "prx-06",
-    "prx-07",
-    "prx-08",
-    "prx-09",
-    "prx-10",
-    "prx-11",
-    "prx-12"
-   ]
-  },
-  "faq": {
-   "bg": "#ffffff",
-   "dark": false,
-   "img": "prx-products",
-   "alt": "PRX-T33 and WIQO take-home products",
-   "items": [
-    {
-     "q": "What makes PRX Derm Perfexion different from other peels?",
-     "a": "It offers the benefits of a deep chemical peel without the peeling, redness, and downtime."
-    },
-    {
-     "q": "How often should I undergo PRX Derm Perfexion treatment?",
-     "a": "PRX Derm Perfexion is a series of weekly treatments over 4–6 weeks, and each treatment takes about 30 minutes. After your treatment plan is finished, we recommend boosters (single treatments) to maintain your results."
-    },
-    {
-     "q": "How much does a PRX treatment cost?",
-     "a": "The cost of PRX starts at $1,250 for a series of 4–6 weekly treatments and includes two medical-grade products (WIQO smoothing serum and moisturizing face cream) to use at home throughout your treatment."
-    }
-   ]
-  },
-  "cta": {
-   "heading": "Rediscover Your Skin’s Youthful Radiance",
-   "text": "Unlock the potential of your skin with PRX Derm Perfexion at In Bloom Med Spa. Schedule your appointment today and experience a revolutionary treatment that delivers unparalleled results without interruption to your daily life. Call us at (813) 990-0063 or click the button below to book a consultation!",
-   "btn": {
-    "label": "Book a Consultation",
-    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
-   }
-  },
-  "buyNow": "https://square.link/u/8RalKC3x"
- },
- {
   "slug": "chemical_peel",
   "name": "Chemical Peel",
-  "price": "50",
+  "price": "85",
   "metaTitle": "Professional Chemical Peels | Transform Your Skin at In Bloom Med Spa, Fishhawk",
   "metaDescription": "Reveal younger, healthier-looking skin with our expert Chemical Peels at In Bloom Med Spa in Fishhawk, Lithia. Tailored treatments for dramatic results.",
   "hero": {
@@ -472,7 +352,8 @@
   "headline": "Advanced Skin Resurfacing with Professional Chemical Peels",
   "intro": {
    "paras": [
-    "Transform your skin with a Chemical Peel at In Bloom Med Spa. Our peels are designed to address a wide range of skin concerns, from fine lines and wrinkles to acne scars and uneven pigmentation. By removing damaged outer layers of skin, Chemical Peels stimulate the regeneration of a fresh, new layer, resulting in smoother, more youthful skin."
+    "Transform your skin with a Chemical Peel at In Bloom Med Spa. Our peels are designed to address a wide range of skin concerns, from fine lines and wrinkles to acne scars and uneven pigmentation. By removing damaged outer layers of skin, Chemical Peels stimulate the regeneration of a fresh, new layer, resulting in smoother, more youthful skin.",
+    "We offer PCA SKIN® professional peels, starting at $85, chosen just for your skin to brighten dull skin, even out discoloration, soften fine lines, and calm breakouts with minimal downtime. For deeper resurfacing, the ZO 3 Step Peel tackles melasma, acne, rough texture, and enlarged pores."
    ],
    "img": "chemical-peel-treatment",
    "alt": "Chemical peel application at In Bloom Med Spa",
@@ -533,7 +414,7 @@
     },
     {
      "q": "What does a Chemical Peel cost?",
-     "a": "Prices for Chemical Peels can range from as low as $50 up to $325 depending on the type of products and chemical peel you choose."
+     "a": "PCA SKIN® Chemical Peels start at $85, and the ZO 3 Step Peel is $325. During your consultation, we'll help you choose the peel that fits your skin and your goals."
     }
    ]
   },
@@ -652,7 +533,7 @@
    "paras": [
     "At In Bloom Med Spa, our body treatments are meticulously designed to deliver transformative, results-driven outcomes. They are designed to detoxify, hydrate, and relax your body, providing a comprehensive wellness experience.",
     "We also specialize in minimizing scars and reducing stretch marks, using the latest advancements in skincare technology.",
-    "Our signature approach combines the power of Microneedling with PRX Derm Perfexion and Exosomes, delivering exceptional results that smooth out scars and improve skin texture. This powerful combination stimulates collagen production and accelerates skin healing, leaving you with visibly smoother, rejuvenated skin. In addition to our scar and texture treatments, we also offer cutting-edge hair restoration services.",
+    "Our signature approach combines the power of Microneedling with Exosomes, delivering exceptional results that smooth out scars and improve skin texture. This powerful combination stimulates collagen production and accelerates skin healing, leaving you with visibly smoother, rejuvenated skin. In addition to our scar and texture treatments, we also offer cutting-edge hair restoration services.",
     "By utilizing Microneedling and microchanneling techniques on the scalp, paired with the application of exosomes, we can effectively stimulate hair growth and improve scalp health. This innovative treatment targets thinning areas and promotes the natural regrowth of hair, providing our clients with a fuller, more vibrant look. At In Bloom Med Spa, we are committed to helping you achieve your aesthetic goals with the most advanced and effective treatments available."
    ],
    "img": "body-treatment",

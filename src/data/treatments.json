@@ -27,49 +27,31 @@
   "btnUrl": "https://app.squareup.com/appointments/buyer/widget/v4861ovt7orpfl/A4MX4PPRN71DQ"
  },
  {
-  "name": "PRX Derm Perfexion",
-  "price": "$1,250",
-  "desc": "Transform your skin without downtime with PRX Derm Perfexion, an innovative treatment designed to deeply rejuvenate the skin by promoting collagen production and skin elasticity, offering a more youthful appearance.",
-  "page": "prx_derm_perfexion",
-  "img": "prx-derm-logo",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/8RalKC3x"
- },
- {
-  "name": "PRX Booster",
-  "price": "$325",
-  "desc": "Enhance your skin’s texture and tone with the PRX Booster, a quick and effective treatment perfect for maintaining the results of your regular PRX Derm Perfexion sessions.",
-  "page": "prx_derm_perfexion",
-  "img": "prx-vials",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/U1F1r3QM"
- },
- {
   "name": "Microneedling with Growth Factors",
-  "price": "$285",
+  "price": "$325",
   "desc": "Boost your skin’s natural healing process with Microneedling enhanced by growth factors. This advanced treatment targets fine lines and scars and improves overall skin texture by stimulating collagen production.",
   "page": "microneedling",
   "img": "rejuvapen-nxt",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/kpi0piF0"
+  "btnLabel": "Book Online Now!",
+  "btnUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
  },
  {
-  "name": "Microneedling with PRX",
-  "price": "$450",
-  "desc": "Combine the benefits of microneedling with PRX solutions for a potent treatment that not only rejuvenates the skin but also tightens and brightens, delivering dramatic results.",
-  "page": "microneedling",
-  "img": "microneedling-prx",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/XTe9M8zc"
+  "name": "Renew Dermal Solution",
+  "price": "$250",
+  "desc": "Factor 5 Renewal Dermal Solution (RDS) is a two-step treatment that exfoliates while restoring proteins and peptides to reduce wrinkles, scars, and dark spots for firmer, smoother, radiant skin.",
+  "page": "",
+  "img": "renew-dermal-solution",
+  "btnLabel": "Book Online Now!",
+  "btnUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
  },
  {
-  "name": "Exosome Therapy (3 sessions)",
-  "price": "$945",
-  "desc": "Leverage cutting-edge exosome technology in this series of three treatments designed to regenerate and repair skin cells, significantly improving skin vitality and youthfulness.",
+  "name": "Exosome Therapy",
+  "price": "$350",
+  "desc": "Advanced exosome therapy that repairs and regenerates skin at the cellular level, enhancing youthfulness, improving texture, and promoting long-term skin health.",
   "page": "microneedling",
   "img": "exosome-therapy",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/Qk4fooLO"
+  "btnLabel": "Book Online Now!",
+  "btnUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
  },
  {
   "name": "ZO 3 Step Peel",
@@ -81,12 +63,12 @@
   "btnUrl": "https://square.link/u/bogHjp1q"
  },
  {
-  "name": "ZO 3 Step Peel (3 sessions)",
-  "price": "$800",
-  "desc": "Commit to skin excellence with a series of three ZO 3 Step Peels. This package intensifies the rejuvenation process, providing sustained improvements in skin tone and clarity over time.",
+  "name": "PCA Chemical Peel",
+  "price": "$85",
+  "desc": "Customized just for your skin, PCA SKIN® professional peels gently exfoliate to brighten dull skin, even out discoloration, soften fine lines, and calm breakouts, with minimal downtime.",
   "page": "chemical_peel",
-  "img": "zo-3-step-peel",
-  "btnLabel": "Get It Today!",
-  "btnUrl": "https://square.link/u/tbIVJHq0"
+  "img": "pca-chemical-peels",
+  "btnLabel": "Book Online Now!",
+  "btnUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
  }
 ]
