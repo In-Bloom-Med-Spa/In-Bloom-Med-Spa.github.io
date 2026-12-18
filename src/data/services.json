@@ -414,7 +414,7 @@
     },
     {
      "q": "What does a Chemical Peel cost?",
-     "a": "PCA SKIN® Chemical Peels start at $85, and the ZO 3 Step Peel is $325. During your consultation, we'll help you choose the peel that fits your skin and your goals."
+     "a": "PCA SKIN® Chemical Peels start at $85, and the ZO 3 Step Peel is $250. During your consultation, we'll help you choose the peel that fits your skin and your goals."
     }
    ]
   },
@@ -425,8 +425,7 @@
     "label": "Book a Consultation",
     "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
    }
-  },
-  "buyNow": "https://square.link/u/bogHjp1q"
+  }
  },
  {
   "slug": "dermaplaning",
