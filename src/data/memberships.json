@@ -10,9 +10,21 @@
    "price": "$259/mo",
    "chooseHeading": "Each month, choose one:",
    "choices": [
-    { "name": "Hydrafacial Syndeo", "value": "a $299 value", "img": "hydrafacial-syndeo-machine", "href": "/hydrafacial" },
-    { "name": "DiamondGlow Facial", "value": "a $250 value", "img": "diamondglow-machine", "href": "/diamondglow" },
-    { "name": "Microneedling with Growth Factors", "value": "a $325 value", "img": "rejuvapen-nxt", "href": "/microneedling" }
+    {
+     "name": "Hydrafacial Syndeo",
+     "img": "hydrafacial-syndeo-machine",
+     "href": "/hydrafacial"
+    },
+    {
+     "name": "DiamondGlow Facial",
+     "img": "diamondglow-machine",
+     "href": "/diamondglow"
+    },
+    {
+     "name": "Microneedling",
+     "img": "rejuvapen-nxt",
+     "href": "/microneedling"
+    }
    ],
    "perks": [
     "10% Off All Other Treatments & Products"

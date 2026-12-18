@@ -19,7 +19,7 @@ const [amt] = p.price.split("/");
         <li>
           <a href={c.href}>
             <span class="po-img"><img src={`/img/pics/${c.img}.webp`} alt={c.name} loading="lazy" /></span>
-            <span class="po-txt"><strong>{c.name}</strong><span>{c.value}</span></span>
+            <span class="po-txt"><strong>{c.name}</strong>{c.value && <span>{c.value}</span>}</span>
           </a>
         </li>
       ))}
