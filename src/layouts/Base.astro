@@ -105,6 +105,7 @@ const business = {
         "Treatments and Services:|Details and Pricing",
         "The Perfect Gift|for You, Your Friends,|and Loved Ones",
         "Become a member today|to save big on treatments,|products, and more!",
+        "One Membership,|One Simple Price",
       ];
       const norm = (t: string) => t.replace(/[\s\u00A0]+/g, " ").trim();
       const groupMap = new Map(GROUPS.map((g) => [norm(g.replace(/\|/g, " ")), g.split("|")]));

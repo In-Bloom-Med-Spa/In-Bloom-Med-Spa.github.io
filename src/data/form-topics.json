@@ -145,11 +145,11 @@
   },
   {
     "slug": "membership",
-    "label": "Membership Plans",
+    "label": "In Bloom Membership",
     "heading": "Welcome to the Family",
-    "message": "Thanks for your interest in an In Bloom membership. We'll be in touch soon to help you pick the plan that fits you best. No contracts and no pressure, just a simple way to save on the care you love.",
+    "message": "Thanks for your interest in an In Bloom membership. We'll be in touch soon to answer your questions and get you started. No contracts and no pressure, just a simple way to save on the care you love.",
     "link": "/memberships",
-    "linkLabel": "Compare Membership Plans",
+    "linkLabel": "See the In Bloom Membership",
     "book": false
   },
   {
