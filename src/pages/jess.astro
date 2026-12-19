@@ -85,7 +85,7 @@ const schema = {
         <p>You'll never feel pressured here. Jess recommends only what your skin truly needs, and if you don't need something, she'll tell you. Her goal is to earn your trust, not to sell you another product.</p>
         <p>Many of her clients have been coming to her for years, and they'll tell you they feel like family. Jess knows your name, your story and your skin, and her treatment room is a place to slow down, be heard and be cared for.</p>
         <div class="btn-row">
-          <a class="btn" href={p.book} target="_blank" rel="noopener">Book with Jess</a>
+          <a class="btn" href="#book">Book with Jess</a>
           <a class="text-link" href={p.phoneHref}>Call or Text {p.phone}</a>
         </div>
       </div>
@@ -131,7 +131,7 @@ const schema = {
           ))}
         </ul>
         <div class="btn-row">
-          <a class="btn" href={p.book} target="_blank" rel="noopener">Book with Jess</a>
+          <a class="btn" href="#book">Book with Jess</a>
           <a class="text-link" href="/treatments">See All Services</a>
         </div>
       </div>
@@ -145,6 +145,18 @@ const schema = {
         <p class="pv-member-note">{plan.note}</p>
         <a class="btn" href="/memberships">Learn About the Membership</a>
       </aside>
+    </div>
+  </section>
+
+  <section class="section cream" id="book" aria-labelledby="book-h">
+    <div class="wrap">
+      <div class="center"><span class="eyebrow">Online Booking</span><h2 id="book-h">Book with Jess</h2><span class="bar center"></span>
+        <p class="pv-book-intro">Pick your treatment and a time that works for you. Your appointment goes straight to Jess's calendar.</p>
+      </div>
+      <div class="pv-book">
+        <iframe src={p.book} title="Book an appointment with Jess at In Bloom (Square Appointments)" loading="lazy"></iframe>
+      </div>
+      <p class="pv-book-alt">Trouble seeing the calendar? <a href={p.book} target="_blank" rel="noopener">Open booking in a new window</a> or call or text <a href={p.phoneHref}>{p.phone}</a>.</p>
     </div>
   </section>
 
@@ -239,7 +251,7 @@ const schema = {
         <p><strong style="font-weight:400">Call or text:</strong> <a href={p.phoneHref}>{p.phone}</a></p>
         <p><strong style="font-weight:400">Instagram:</strong> <a href={p.instagram} target="_blank" rel="noopener">{p.handle}</a></p>
         <p class="pv-visit"><strong style="font-weight:400">Visit:</strong> {p.business}<br /><span class="pv-addr">{site.address.street}, {site.address.city}, {site.address.state} {site.address.zip}</span></p>
-        <div class="btn-row"><a class="btn" href={p.book} target="_blank" rel="noopener">Book Online</a></div>
+        <div class="btn-row"><a class="btn" href="#book">Book Online</a></div>
       </div>
       <form class="pv-form contact-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value={site.web3formsAccessKey} />
@@ -343,6 +355,11 @@ const schema = {
   .pv-train-inset { position: absolute; right: -4%; bottom: 0; width: 38%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: var(--radius); border: 6px solid #fff; box-shadow: var(--shadow); }
   @media (max-width: 760px) { .pv-train { padding-bottom: 22%; } .pv-train-inset { right: 0; width: 40%; border-width: 4px; } }
   .pv-addr { white-space: nowrap; font-size: min(1em, 3.9vw); }
+  .pv-book-intro { max-width: 560px; margin: 0 auto; }
+  .pv-book { max-width: 860px; margin: 2rem auto 0; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .pv-book iframe { display: block; width: 100%; height: 820px; border: 0; }
+  .pv-book-alt { text-align: center; margin: 1.2rem 0 0; font-size: .95rem; }
+  @media (max-width: 760px) { .pv-book iframe { height: 720px; } .pv-book-intro { text-align: left; } }
   .pv-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
   .pv-gallery img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); display: block; }
   .pv-side-img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; border-radius: var(--radius); }
