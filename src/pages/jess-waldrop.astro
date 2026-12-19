@@ -3,6 +3,8 @@
 // Same layout family as Alisha's page. Her own contact form is at the bottom; the site-wide contact band is off here.
 import Base from "../layouts/Base.astro";
 import site from "../data/site.json";
+import treatmentData from "../data/treatments.json";
+import memberships from "../data/memberships.json";
 
 const p = {
   name: "Jess Waldrop",
@@ -15,16 +17,9 @@ const p = {
   book: "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services",
 };
 
-// Jess's treatments, prices as on the Services & Pricing page.
-const treatments = [
-  ["Hydrafacial Syndeo", "$299", "Cleanses, exfoliates, extracts and hydrates in one visit, with LED light therapy. Jess's favorite for healing acne, fading pigment and waking up dry, dull skin.", "/hydrafacial"],
-  ["DiamondGlow Facial", "$250", "Diamond-tip resurfacing that clears pores and infuses a serum chosen for your skin, for an instant, healthy glow.", "/diamondglow"],
-  ["Microneedling", "from $285", "Tiny, controlled channels wake up your skin's own collagen to soften fine lines, acne scars and uneven texture. Choose growth factors, PRX or exosomes.", "/microneedling"],
-  ["PRX Derm Perfexion", "from $1,250", "A weekly series over 4–6 weeks that renews and firms the skin without peeling or downtime. Includes two take-home products.", "/prx_derm_perfexion"],
-  ["Exosome Therapy", "$945 for 3", "A series of three microneedling treatments with Benev exosomes to support repair and bring back your skin's vitality.", "/microneedling"],
-  ["Chemical Peels", "from $325", "The ZO 3 Step Peel and other medical-grade peels for melasma, acne, fine lines, rough texture and enlarged pores.", "/chemical_peel"],
-  ["Dermaplaning", "$185", "Gently clears away dead skin and peach fuzz for smooth, bright skin and flawless makeup.", "/dermaplaning"],
-];
+// Jess's treatments and prices come straight from the Services & Pricing data, so they always match.
+const treatments = treatmentData.map((t) => ({ name: t.name, price: t.price, href: t.page ? `/${t.page}` : "" }));
+const plan = memberships.plans[0];
 
 const videos = [
   ["jess-hydrafacial", "Hydrafacial Syndeo", "/hydrafacial", "A Hydrafacial treatment at In Bloom", "Hydrafacial", "Cleanse, exfoliate, extract and hydrate in one relaxing visit. You walk out with clear, glowing skin and no downtime."],
@@ -55,13 +50,11 @@ const gallery = [
 
 const faq = [
   ["Which treatment is right for me?", "That's exactly what your first visit is for. Jess will look at your skin, ask about your goals and walk you through the options that make sense for you, starting with the simplest one that will get you real results."],
-  ["Is there any downtime?", "Hydrafacial, DiamondGlow, dermaplaning and PRX Derm Perfexion have no downtime, so you can go right back to your day. For microneedling and peels, Jess will tell you exactly what to expect for your skin before you begin."],
-  ["How often should I come in?", "It depends on the treatment and your goals. Many clients come every 4–6 weeks for facials and microneedling. PRX Derm Perfexion is a weekly series over 4–6 weeks."],
+  ["Is there any downtime?", "Hydrafacial, DiamondGlow and dermaplaning have no downtime, so you can go right back to your day. For microneedling and peels, Jess will tell you exactly what to expect for your skin before you begin."],
   ["Do you see men?", "Absolutely. Skin is skin, and more and more men come to Jess for acne scars, sun damage, texture and fine lines. Your visit will be just as simple and straightforward."],
-  ["Do I have to sign up for a membership?", "No. Memberships are completely optional, with no contracts. They are simply an easy way to keep up with your skin and save along the way."],
 ];
 
-const interests = ["Hydrafacial", "DiamondGlow", "Microneedling", "PRX Derm Perfexion", "Exosome Therapy", "Chemical Peel", "Dermaplaning", "Membership Plans", "In Bloom Skincare Institute", "Not sure yet"];
+const interests = ["Hydrafacial", "DiamondGlow", "Microneedling", "Exosome Therapy", "Renew Dermal Solution", "Chemical Peel", "Dermaplaning", "In Bloom Membership", "In Bloom Skincare Institute", "Not sure yet"];
 
 const schema = {
   "@context": "https://schema.org",
@@ -71,14 +64,14 @@ const schema = {
   telephone: "+1-813-990-0063",
   sameAs: [p.instagram],
   worksFor: { "@id": `${site.url}/#business` },
-  knowsAbout: ["Hydrafacial", "DiamondGlow", "Microneedling", "PRX Derm Perfexion", "Exosome therapy", "Chemical peels", "Anti-aging skincare"],
+  knowsAbout: ["Hydrafacial", "DiamondGlow", "Microneedling", "Exosome therapy", "Chemical peels", "Dermaplaning", "Anti-aging skincare"],
 };
 ---
 <Base
   noindex
   contactForm={false}
   title="Jess Waldrop, LMA | Medical Aesthetician in Fishhawk | In Bloom Med Spa"
-  description="Meet Jess Waldrop, LMA, owner of In Bloom Aesthetics + Med Spa in Fishhawk, Lithia FL. Hydrafacial, DiamondGlow, microneedling, PRX Derm Perfexion, exosomes and peels with real, lasting results."
+  description="Meet Jess Waldrop, LMA, owner of In Bloom Aesthetics + Med Spa in Fishhawk, Lithia FL. Hydrafacial, DiamondGlow, microneedling, exosomes, peels and the In Bloom Membership, with real, lasting results."
   hero={{ art: "provider", photo: "jess-waldrop-philosophy", line1: "Jess Waldrop, LMA", line2: "Spa Owner and Medical Aesthetician", alt: "Jess Waldrop, Licensed Medical Aesthetician and owner of In Bloom Med Spa" }}
   schema={schema}
 >
@@ -124,21 +117,35 @@ const schema = {
   </section>
 
   <section class="section">
-    <div class="wrap">
-      <div class="center"><span class="eyebrow">Treatments</span><h2>Treatments with Jess</h2><span class="bar center"></span></div>
-      <div class="pv-treats">
-        {treatments.map(([t, price, d, u]) => (
-          <a class="pv-treat" href={u}>
-            <span class="pv-treat-top"><h3>{t}</h3><span class="pv-price">{price}</span></span>
-            <p>{d}</p>
-            <span class="pv-more">Learn More</span>
-          </a>
-        ))}
+    <div class="wrap pv-menu-wrap">
+      <div class="pv-menu">
+        <span class="eyebrow">Treatments</span>
+        <h2>Treatments with Jess</h2>
+        <span class="bar"></span>
+        <ul class="pv-menu-list">
+          {treatments.map((t) => (
+            <li>
+              {t.href ? <a href={t.href}>{t.name}</a> : <span>{t.name}</span>}
+              <span class="pv-dots" aria-hidden="true"></span>
+              <span class="pv-price">{t.price}</span>
+            </li>
+          ))}
+        </ul>
+        <div class="btn-row">
+          <a class="btn" href={p.book} target="_blank" rel="noopener">Book with Jess</a>
+          <a class="text-link" href="/treatments">See All Services</a>
+        </div>
       </div>
-      <div class="btn-row center" style="justify-content:center;margin-top:2rem">
-        <a class="btn" href={p.book} target="_blank" rel="noopener">Book with Jess</a>
-        <a class="text-link" href="/memberships">See Membership Plans</a>
-      </div>
+      <aside class="pv-member">
+        <span class="eyebrow">Membership</span>
+        <h3>{plan.name}</h3>
+        <p class="pv-member-price">{plan.price}</p>
+        <p class="pv-member-sub">{plan.chooseHeading}</p>
+        <ul>{plan.choices.map((c) => <li>{c.name}</li>)}</ul>
+        <p class="pv-member-perk">Plus 10% off all other treatments and products</p>
+        <p class="pv-member-note">{plan.note}</p>
+        <a class="btn" href="/memberships">Learn About the Membership</a>
+      </aside>
     </div>
   </section>
 
@@ -270,7 +277,7 @@ const schema = {
       });
     });
     // Send visitors to the matching thank-you message on this site, greeted by first name.
-    var TOPICS = { "Hydrafacial": "hydrafacial", "DiamondGlow": "diamondglow", "Microneedling": "microneedling", "Exosome Therapy": "microneedling", "PRX Derm Perfexion": "prx", "Chemical Peel": "chemical-peel", "Dermaplaning": "dermaplaning", "Membership Plans": "membership", "In Bloom Skincare Institute": "institute" };
+    var TOPICS = { "Hydrafacial": "hydrafacial", "DiamondGlow": "diamondglow", "Microneedling": "microneedling", "Exosome Therapy": "microneedling", "Chemical Peel": "chemical-peel", "Dermaplaning": "dermaplaning", "In Bloom Membership": "membership", "In Bloom Skincare Institute": "institute" };
     document.querySelectorAll("form.pv-form").forEach(function (f) {
       f.addEventListener("submit", function () {
         var name = (f.elements["name"].value || "").trim();
@@ -301,17 +308,22 @@ const schema = {
   .pv-quote { margin: 2.2rem auto 0; padding: 2rem 2.2rem; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); text-align: left; }
   .pv-quote p { font-family: "Lora", Georgia, serif; font-style: italic; font-size: clamp(1.05rem, 1.6vw, 1.3rem); line-height: 1.7; color: #4a302a; margin: 0 0 1rem; }
   .pv-quote cite { font-style: normal; font-family: var(--display); letter-spacing: .1em; font-size: .9rem; color: #a8705f; }
-  .pv-treats { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; margin-top: 2rem; }
-  .pv-treats > a { flex: 0 1 calc((100% - 3.6rem) / 4); min-width: 250px; }
-  @media (max-width: 1100px) { .pv-treats > a { flex-basis: calc((100% - 1.2rem) / 2); } }
-  @media (max-width: 600px) { .pv-treats > a { flex-basis: 100%; } }
-  .pv-treat { display: flex; flex-direction: column; gap: .5rem; background: var(--cream); border-radius: var(--radius); padding: 1.4rem 1.5rem; color: var(--ink); text-decoration: none; border: 1px solid transparent; transition: border-color .2s, transform .2s; }
-  .pv-treat:hover { border-color: var(--blush-dark); transform: translateY(-2px); }
-  .pv-treat-top { display: flex; flex-direction: column; gap: .3rem; }
-  .pv-treat h3 { margin: 0; font-size: 1.15rem; }
+  .pv-menu-wrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
+  .pv-menu-list { list-style: none; padding: 0; margin: 1.6rem 0 2rem; }
+  .pv-menu-list li { display: flex; align-items: baseline; gap: .6rem; padding: .7rem 0; border-bottom: 1px solid #efe2dc; font-size: 1.05rem; }
+  .pv-menu-list a { color: var(--ink); text-decoration: none; }
+  .pv-menu-list a:hover { color: #a8705f; }
+  .pv-dots { flex: 1; border-bottom: 1px dotted #d9bfb5; transform: translateY(-.25em); min-width: 1rem; }
   .pv-price { font-family: "Lora", Georgia, serif; font-style: italic; color: #a8705f; white-space: nowrap; }
-  .pv-treat p { margin: 0; font-size: .98rem; flex: 1; }
-  .pv-more { font-family: var(--display); font-size: .85rem; letter-spacing: .1em; color: #a8705f; }
+  .pv-member { background: var(--cream); border-radius: var(--radius); padding: 2.2rem 2rem; text-align: center; box-shadow: var(--shadow); border: 2px solid #e3c9c1; }
+  .pv-member h3 { margin: .2rem 0 .3rem; font-size: 1.6rem; }
+  .pv-member-price { font-family: "Lora", Georgia, serif; font-style: italic; font-size: 2rem; color: #4a302a; margin: 0 0 1rem; }
+  .pv-member-sub { margin: 0 0 .4rem; font-weight: 400; }
+  .pv-member ul { list-style: none; padding: 0; margin: 0 0 1rem; }
+  .pv-member li { padding: .2rem 0; }
+  .pv-member-perk { margin: 0 0 .3rem; }
+  .pv-member-note { margin: 0 0 1.4rem; font-family: "Lora", Georgia, serif; font-style: italic; color: #a8705f; }
+  @media (max-width: 900px) { .pv-menu-wrap { grid-template-columns: minmax(0, 1fr); gap: 2.2rem; } }
   .pv-vrow { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 420px); justify-content: center; align-items: center; gap: 3rem; margin-top: 2.5rem; }
   .pv-vrow.flip { grid-template-columns: minmax(0, 420px) minmax(0, 360px); }
   .pv-vrow.flip .pv-video { order: 2; }
