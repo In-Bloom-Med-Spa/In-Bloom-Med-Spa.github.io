@@ -18,7 +18,7 @@ const p = {
 };
 
 // Jess's treatments and prices come straight from the Services & Pricing data, so they always match.
-const treatments = treatmentData.map((t) => ({ name: t.name, price: t.price, href: t.page ? `/${t.page}` : "" }));
+const treatments = treatmentData.filter((t) => !t.group).map((t) => ({ name: t.name, price: t.price, href: t.page ? `/${t.page}` : "" }));
 const plan = memberships.plans[0];
 
 const videos = [
