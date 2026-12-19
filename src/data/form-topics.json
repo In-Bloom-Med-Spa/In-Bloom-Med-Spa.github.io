@@ -27,15 +27,6 @@
     "book": true
   },
   {
-    "slug": "prx",
-    "label": "PRX Derm Perfexion",
-    "heading": "Real Results, Zero Downtime",
-    "message": "Thanks for asking about PRX Derm Perfexion. We'll reach out soon to walk you through the treatment series and answer any questions. You can see real before-and-after results while you wait.",
-    "link": "/prx_derm_perfexion",
-    "linkLabel": "Explore PRX Derm Perfexion",
-    "book": true
-  },
-  {
     "slug": "chemical-peel",
     "label": "Chemical Peel",
     "heading": "A Brighter Complexion Ahead",
@@ -145,11 +136,11 @@
   },
   {
     "slug": "membership",
-    "label": "Membership Plans",
+    "label": "In Bloom Membership",
     "heading": "Welcome to the Family",
-    "message": "Thanks for your interest in an In Bloom membership. We'll be in touch soon to help you pick the plan that fits you best. No contracts and no pressure, just a simple way to save on the care you love.",
+    "message": "Thanks for your interest in an In Bloom membership. We'll be in touch soon to answer your questions and get you started. No contracts and no pressure, just a simple way to save on the care you love.",
     "link": "/memberships",
-    "linkLabel": "Compare Membership Plans",
+    "linkLabel": "See the In Bloom Membership",
     "book": false
   },
   {

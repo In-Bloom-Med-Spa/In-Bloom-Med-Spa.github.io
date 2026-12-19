@@ -18,8 +18,8 @@ const schema = {
 const isPhoto = (n) => /treatment/.test(n);
 ---
 <Base
-  title="Treatments, Pricing & Membership Plans | In Bloom Med Spa, Fishhawk"
-  description="Explore our full range of skincare treatments and membership plans at In Bloom Med Spa in Fishhawk, Lithia. Find detailed descriptions, pricing, and benefits to enhance your beauty regimen."
+  title="Treatments, Pricing & Membership | In Bloom Med Spa, Fishhawk"
+  description="Explore our full range of skincare treatments and our monthly membership at In Bloom Med Spa in Fishhawk, Lithia. Find detailed descriptions, pricing, and benefits to enhance your beauty regimen."
   hero={{ img: "treatments", line1: "Services", line2: "Details and Pricing", alt: "Hydrafacial treatment at In Bloom Med Spa" }}
   schema={schema}
 >
@@ -27,20 +27,24 @@ const isPhoto = (n) => /treatment/.test(n);
     <div class="narrow center">
       <h2>Treatments and Services: Details and Pricing</h2>
       <span class="bar"></span>
-      <p class="lead">Explore our comprehensive selection of skincare treatments, designed to cater to a variety of skin concerns and aesthetic goals. Each treatment is detailed below, along with pricing and links to dedicated pages for more information. Discover the perfect skincare solution for you and learn about our exclusive membership plans that offer enhanced benefits and savings.</p>
+      <p class="lead">Explore our comprehensive selection of skincare treatments, designed to cater to a variety of skin concerns and aesthetic goals. Each treatment is detailed below, along with pricing and links to dedicated pages for more information. Discover the perfect skincare solution for you and learn about the In Bloom Membership, which offers enhanced benefits and savings.</p>
     </div>
     <div class="wrap cards three" style="margin-top:3rem">
       {treatments.map((t) => (
         <article class="treat">
+          {t.page ? (
           <a class={isPhoto(t.img) ? "thumb photo" : "thumb"} href={`/${t.page}`}>
             <img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" />
           </a>
+          ) : (
+          <div class={isPhoto(t.img) ? "thumb photo" : "thumb"}><img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" /></div>
+          )}
           <div class="body">
             <div class="top"><h3>{t.name}</h3><span class="price">{t.price}</span></div>
             <p>{t.desc}</p>
             <div class="actions">
               <a class="btn sm" href={t.btnUrl} target="_blank" rel="noopener">{t.btnLabel}</a>
-              <a class="text-link" href={`/${t.page}`}>Learn more</a>
+              {t.page ? <a class="text-link" href={`/${t.page}`}>Learn more</a> : <span class="text-link" aria-hidden="true" style="visibility:hidden">Learn more</span>}
             </div>
           </div>
         </article>

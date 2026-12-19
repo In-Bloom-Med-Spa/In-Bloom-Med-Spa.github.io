@@ -1,17 +1,29 @@
 ---
 import m from "../data/memberships.json";
+const p = m.plans[0];
+const [amt] = p.price.split("/");
 ---
-<div class="plans">
-  {m.plans.map((p, i) => {
-    const [amt, per] = p.price.split("/");
-    return (
-      <div class={`plan ${i === 1 ? "featured" : ""}`}>
-        <h3>{p.name}</h3>
-        <p class="amt">{amt}</p>
-        <p class="per">per month</p>
-        <ul>{p.perks.map((x) => <li>{x}</li>)}</ul>
-        <a class={`btn ${i === 1 ? "" : "ghost"}`} href={p.joinUrl} target="_blank" rel="noopener">Get Started Today!</a>
-      </div>
-    );
-  })}
+<div class="plan-one">
+  <div class="po-head">
+    <h3>{p.name.replace(/ Membership$/, "")}</h3>
+    <span class="po-kicker">Membership</span>
+    <p class="po-price"><span class="amt">{amt}</span><span class="per">/mo</span></p>
+    <span class="po-rule"></span>
+    <p class="po-note">{p.note}</p>
+    <a class="btn" href={p.joinUrl}>{p.joinLabel}</a>
+  </div>
+  <div class="po-body">
+    <p class="po-choose">{p.chooseHeading}</p>
+    <ul class="po-choices">
+      {p.choices.map((c) => (
+        <li>
+          <a href={c.href}>
+            <span class="po-img"><img src={`/img/pics/${c.img}.webp`} alt={c.name} loading="lazy" /></span>
+            <span class="po-txt"><strong>{c.name}</strong>{c.value && <span>{c.value}</span>}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="po-plus"><span>Plus</span>{p.perks.join(" · ")}</p>
+  </div>
 </div>
