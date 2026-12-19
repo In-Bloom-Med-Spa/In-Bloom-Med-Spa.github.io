@@ -1,0 +1,21 @@
+---
+const { t } = Astro.props;
+const isPhoto = (n) => /treatment/.test(n);
+---
+<article class="treat">
+  {t.page ? (
+  <a class={isPhoto(t.img) ? "thumb photo" : "thumb"} href={`/${t.page}`}>
+    <img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" />
+  </a>
+  ) : (
+  <div class={isPhoto(t.img) ? "thumb photo" : "thumb"}><img src={`/img/pics/${t.img}.webp`} alt={t.name} loading="lazy" /></div>
+  )}
+  <div class="body">
+    <div class="top"><h3>{t.name}</h3><span class="price">{t.price}</span></div>
+    <p>{t.desc}</p>
+    <div class="actions">
+      <a class="btn sm" href={t.btnUrl} target="_blank" rel="noopener">{t.btnLabel}</a>
+      {t.page ? <a class="text-link" href={`/${t.page}`}>Learn more</a> : <span class="text-link" aria-hidden="true" style="visibility:hidden">Learn more</span>}
+    </div>
+  </div>
+</article>

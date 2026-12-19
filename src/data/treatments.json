@@ -39,7 +39,7 @@
   "name": "Renew Dermal Solution",
   "price": "$250",
   "desc": "Factor 5 Renewal Dermal Solution (RDS) is a two-step treatment that exfoliates while restoring proteins and peptides to reduce wrinkles, scars, and dark spots for firmer, smoother, radiant skin.",
-  "page": "",
+  "page": "renew_dermal_solution",
   "img": "renew-dermal-solution",
   "btnLabel": "Book Online Now!",
   "btnUrl": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
@@ -74,19 +74,21 @@
  {
   "name": "Botox / Dysport",
   "price": "",
-  "desc": "Soften frown lines, forehead lines, and crow's feet for a smoother, more rested look. Offered by Lyndsey Wash, PA-C, of Embodiment Wellness Clinic, right here at In Bloom.",
+  "desc": "Soften frown lines, forehead lines, and crow's feet for a smoother, more rested look.",
   "page": "",
   "img": "botox-dysport-treatment",
   "btnLabel": "Book with Lyndsey",
-  "btnUrl": "https://embodiment-wellness.com"
+  "btnUrl": "https://embodiment-wellness.com",
+  "group": "additional"
  },
  {
   "name": "Lip Filler",
   "price": "",
-  "desc": "Add soft volume, shape, and hydration to your lips, with a plan tailored to your features. Offered by Lyndsey Wash, PA-C, of Embodiment Wellness Clinic, right here at In Bloom.",
+  "desc": "Add soft volume, shape, and hydration to your lips, with a plan tailored to your features.",
   "page": "",
   "img": "lip-filler-treatment",
   "btnLabel": "Book with Lyndsey",
-  "btnUrl": "https://embodiment-wellness.com"
+  "btnUrl": "https://embodiment-wellness.com",
+  "group": "additional"
  }
 ]

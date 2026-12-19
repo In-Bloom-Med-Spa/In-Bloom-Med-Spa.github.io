@@ -29,7 +29,7 @@ const schema = [
   },
 ];
 ---
-<Base title={s.metaTitle} description={s.metaDescription} hero={{ ...s.hero, alt: `${s.name} at In Bloom Med Spa` }} schema={schema} interest={s.name === "Hydrafacial Syndeo" ? "Hydrafacial" : s.name}>
+<Base title={s.metaTitle} description={s.metaDescription} hero={{ ...s.hero, alt: `${s.name} at In Bloom Med Spa` }} schema={schema} interest={s.interest ?? (s.name === "Hydrafacial Syndeo" ? "Hydrafacial" : s.name)}>
   <section class="section">
     <div class={`wrap split ${s.intro.imgSide === "left" ? "flip" : ""}`}>
       <div>

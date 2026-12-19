@@ -435,3 +435,5 @@ a[href^="tel:"] { white-space: nowrap; }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M1.5 1.5 8 8l6.5-6.5' fill='none' stroke='%23b0705f' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 1.1rem center; background-size: 16px 10px; }
 .contact-form select:hover { border-color: var(--blush-dark); }
+.extra-services { margin-top: 4rem; padding: 3rem clamp(1.2rem, 3vw, 3rem); background: var(--cream); border-radius: var(--radius); }
+.extra-services .cards.two { margin-top: 2rem; max-width: 820px; margin-inline: auto; }

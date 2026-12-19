@@ -428,6 +428,96 @@
   }
  },
  {
+  "slug": "renew_dermal_solution",
+  "name": "Renew Dermal Solution",
+  "price": "250",
+  "metaTitle": "Renew Dermal Solution (RDS) | The No-Peel Peel at In Bloom Med Spa, Fishhawk",
+  "metaDescription": "FACTORFIVE Renew Dermal Solution (RDS) at In Bloom Med Spa in Fishhawk, Lithia FL: a two-step treatment that exfoliates and restores for smoother, brighter skin without the peeling.",
+  "hero": {
+   "img": "chemical-peel",
+   "line1": "Renew Dermal Solution",
+   "line2": "Fresh Skin Without the Peeling"
+  },
+  "headline": "Renew Dermal Solution: The Peel That Doesn't Peel",
+  "intro": {
+   "paras": [
+    "Renew Dermal Solution (RDS) from FACTORFIVE is a two-step treatment that gives you the benefits of a professional peel without the flaking and downtime. The first step gently exfoliates and opens the way; the second calms the skin and restores it with proteins, peptides, and human stem cell factors.",
+    "RDS is a great fit if you want to soften fine lines and wrinkles, fade dark spots, and improve scarring and texture, so your skin looks firmer, smoother, and brighter. Each treatment is $250."
+   ],
+   "img": "chemical-peel-treatment-2",
+   "alt": "Renew Dermal Solution treatment at In Bloom Med Spa",
+   "imgSide": "left",
+   "btn": {
+    "label": "Book Online",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "why": {
+   "heading": "Why Renew Dermal Solution?",
+   "img": "chemical-peel-treatment",
+   "alt": "Skin renewal treatment in Lithia, FL",
+   "imgSide": "right",
+   "items": [
+    {
+     "t": "No Visible Peeling",
+     "d": "Your skin renews itself without the shedding and flaking of a traditional peel, so you can get back to your day."
+    },
+    {
+     "t": "Two Steps, One Visit",
+     "d": "RDS1 Penetrating Solution exfoliates, then RDS2 Calming Solution soothes and restores proteins and peptides to the skin."
+    },
+    {
+     "t": "Results That Keep Building",
+     "d": "Skin keeps improving through the week after your treatment, and a series builds on those results."
+    }
+   ]
+  },
+  "steps": {
+   "heading": "The RDS Process",
+   "items": [
+    {
+     "t": "Skin Consultation",
+     "d": "We look at your skin and your goals together to make sure RDS is the right fit, and plan how many treatments you'll need."
+    },
+    {
+     "t": "Two-Step Treatment",
+     "d": "We apply the RDS1 Penetrating Solution to exfoliate, followed by the RDS2 Calming Solution to calm and restore the skin."
+    },
+    {
+     "t": "Simple Aftercare",
+     "d": "You'll leave with easy aftercare instructions to protect your results while your skin renews over the following days."
+    }
+   ]
+  },
+  "faq": {
+   "bg": "#f3e4df",
+   "dark": false,
+   "items": [
+    {
+     "q": "Will my skin peel after RDS?",
+     "a": "RDS is designed to renew the skin without the visible peeling of a traditional chemical peel, so most clients go right back to their normal routine."
+    },
+    {
+     "q": "How many treatments will I need?",
+     "a": "Some clients see a difference after one treatment, and many choose a series of treatments spaced about 7 to 10 days apart. We'll recommend a plan at your consultation."
+    },
+    {
+     "q": "What does Renew Dermal Solution cost?",
+     "a": "Each Renew Dermal Solution treatment is $250."
+    }
+   ]
+  },
+  "cta": {
+   "heading": "Renew Your Skin with RDS",
+   "text": "Ready for smoother, brighter skin without the peeling? Call (813) 990-0063 or click the button below to book your Renew Dermal Solution treatment.",
+   "btn": {
+    "label": "Book Online",
+    "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   }
+  },
+  "interest": "Chemical Peel"
+ },
+ {
   "slug": "dermaplaning",
   "name": "Dermaplaning",
   "price": "185",
