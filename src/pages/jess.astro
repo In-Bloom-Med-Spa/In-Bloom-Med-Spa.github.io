@@ -152,6 +152,7 @@ const schema = {
     <div class="wrap">
       <div class="center"><span class="eyebrow">Online Booking</span><h2 id="book-h">Book with Jess</h2><span class="bar center"></span>
         <p class="pv-book-intro">Pick your treatment and a time that works for you. Your appointment goes straight to Jess's calendar.</p>
+        <p class="pv-gift"><svg class="pv-gift-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="9" y="22" width="30" height="20" rx="2.5" fill="#fbf7f5"/><rect x="6.5" y="15" width="35" height="8" rx="2.5" fill="#f7e6e2"/><path d="M24 15v27M9 22v17.5A2.5 2.5 0 0 0 11.5 42h25a2.5 2.5 0 0 0 2.5-2.5V22M6.5 17.5A2.5 2.5 0 0 1 9 15h30a2.5 2.5 0 0 1 2.5 2.5v3A2.5 2.5 0 0 1 39 23H9a2.5 2.5 0 0 1-2.5-2.5z"/><path d="M24 15c-2.2-4.8-6.6-8.6-9.6-6.8-2.4 1.5-.6 5.6 3.4 6.8M24 15c2.2-4.8 6.6-8.6 9.6-6.8 2.4 1.5.6 5.6-3.4 6.8"/><circle cx="24" cy="15" r="1.6" fill="#b0705f" stroke="none"/></svg><span>New Clients Receive a Gift</span></p>
       </div>
       <div class="pv-book">
         <iframe src={p.book} title="Book an appointment with Jess at In Bloom (Square Appointments)" loading="lazy"></iframe>
@@ -373,6 +374,10 @@ const schema = {
   @media (max-width: 760px) { .pv-train { padding-bottom: 22%; } .pv-train-inset { right: 0; width: 40%; border-width: 4px; } }
   .pv-addr { white-space: nowrap; font-size: min(1em, 3.9vw); }
   .pv-book-intro { max-width: 560px; margin: 0 auto; }
+  .pv-gift { display: inline-flex; align-items: center; gap: .7rem; margin: 1.4rem auto 0; padding: .55rem 1.4rem .55rem .9rem; background: #fff; border: 1px solid var(--blush); border-radius: 999px; font-family: var(--display); font-size: .95rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); box-shadow: 0 6px 18px rgba(60, 35, 30, .06); }
+  .pv-gift-icon { width: 34px; height: 34px; flex: none; fill: none; stroke: #b0705f; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .pv-gift-icon rect { stroke: none; }
+  @media (max-width: 760px) { .pv-gift { font-size: .82rem; letter-spacing: .05em; } }
   .pv-book { max-width: 860px; margin: 2rem auto 0; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
   .pv-book iframe { display: block; width: 100%; height: 820px; border: 0; }
   .pv-book-alt { text-align: center; margin: 1.2rem 0 0; font-size: .95rem; }
