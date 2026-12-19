@@ -17,7 +17,7 @@ import team from "../data/team";
             {m.phone && <a href={`tel:+1${m.phone.replace(/\D/g, "")}`}>{m.phone}</a>}
             <a href={m.website.url} target="_blank" rel="noopener">{m.website.label}</a>
           </div>
-          {m.page ? <a class="btn sm" href={m.page}>{m.bookLabel}</a> : <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a>}
+          {/^https?:/.test(m.bookUrl) ? <a class="btn sm" href={m.bookUrl} target="_blank" rel="noopener">{m.bookLabel}</a> : <a class="btn sm" href={m.bookUrl || m.page}>{m.bookLabel}</a>}
         </div>
       </div>
     </article>
