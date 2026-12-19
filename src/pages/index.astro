@@ -10,7 +10,7 @@ const tiles = [
   ["hydrafacial", "hydrafacial-collage", "Hydrafacial Syndeo", "$299"],
   ["microneedling", "microneedling-collage", "Microneedling", "$325"],
   ["diamondglow", "diamondglow-collage", "DiamondGlow", "$250"],
-  ["chemical_peel", "chemical-peel-treatment", "Chemical Peels", "From $85"],
+  ["https://embodiment-wellness.com", "injections-lyndsey", "Injections", "With Lyndsey"],
 ];
 const more = [
   ["/memberships", "In Bloom Membership", "One simple monthly membership: your favorite treatment each month, plus savings on everything else."],
@@ -54,7 +54,7 @@ const postDate = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric
       </div>
       <div class="feature-tiles">
         {tiles.map(([href, img, label, price]) => (
-          <a class="tile" href={`/${href}`}><img src={`/img/pics/${img}.webp`} alt={`${label} at In Bloom Med Spa`} loading="lazy" /><span>{label}<small>{price}</small></span></a>
+          <a class="tile" href={href.startsWith("http") ? href : `/${href}`} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}><img src={`/img/pics/${img}.webp`} alt={`${label} at In Bloom Med Spa`} loading="lazy" /><span>{label}<small>{price}</small></span></a>
         ))}
       </div>
       <div class="btn-row center"><a class="btn ghost" href="/treatments">View All Med Spa Services</a></div>
