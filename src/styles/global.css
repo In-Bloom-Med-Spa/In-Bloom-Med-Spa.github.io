@@ -439,3 +439,10 @@ a[href^="tel:"] { white-space: nowrap; }
 .extra-services .cards.two { margin-top: 2rem; max-width: 820px; margin-inline: auto; }
 .waitlist-note { margin-top: 1.4rem; padding: .9rem 1.1rem; background: var(--cream); border-left: 3px solid var(--blush); border-radius: 6px; }
 .waitlist-note a { white-space: nowrap; margin-left: .25rem; }
+.um-statement { font-family: "Lora", Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.35; color: #24403e; margin: 0 0 1rem; }
+.um-statement span { color: #9a7b3c; }
+.um-facts { list-style: none; padding: 0; margin: 0 0 1.4rem; display: grid; gap: .45rem; }
+.um-facts li { position: relative; padding-left: 1.5rem; color: #24403e; }
+.um-facts li::before { content: ""; position: absolute; left: 0; top: .55em; width: .6rem; height: .6rem; border-radius: 50%; background: #c9b27a; box-shadow: 0 0 0 3px rgba(201,178,122,.25); }
+.um-facts strong { font-weight: 600; }
+.um-home .um-mark img { width: min(340px, 80%); height: auto; max-height: none; box-shadow: none; border-radius: 0; }
