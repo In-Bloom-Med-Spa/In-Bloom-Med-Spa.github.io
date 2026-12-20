@@ -74,7 +74,16 @@ const more = [
   </section>
 
 
-  <section class="section um-home" aria-labelledby="um-home-h">
+  <section class="section tight" aria-label="Brands and technology we use">
+    <p class="eyebrow center">Brands &amp; Technology We Trust</p>
+    <div class="brands">
+      <div class="track">
+        {[...brands, ...brands].map(([f, name], i) => <img src={`/img/brands/${f}.webp`} alt={i < brands.length ? name : ""} aria-hidden={i >= brands.length ? "true" : undefined} width="140" height="140" loading="lazy" />)}
+      </div>
+    </div>
+  </section>
+
+  <section slot="after-contact" class="section um-home" aria-labelledby="um-home-h">
     <div class="wrap split">
       <div class="media um-mark"><img src="/img/ministry/unmarked-logo-full.svg" alt="Unmarked Ministries, Inc. logo" width="420" height="388" loading="lazy" /></div>
       <div>
@@ -92,15 +101,6 @@ const more = [
           <a class="btn" href="/unmarked-ministries">Learn About the Ministry</a>
           <a class="btn ghost" href="https://givebutter.com/unmarked-founding-campaign" target="_blank" rel="noopener">Give Now</a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section tight" aria-label="Brands and technology we use">
-    <p class="eyebrow center">Brands &amp; Technology We Trust</p>
-    <div class="brands">
-      <div class="track">
-        {[...brands, ...brands].map(([f, name], i) => <img src={`/img/brands/${f}.webp`} alt={i < brands.length ? name : ""} aria-hidden={i >= brands.length ? "true" : undefined} width="140" height="140" loading="lazy" />)}
       </div>
     </div>
   </section>
