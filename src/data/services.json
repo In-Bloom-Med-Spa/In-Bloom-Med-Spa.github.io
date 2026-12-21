@@ -450,16 +450,12 @@
    "btn": {
     "label": "Book Online",
     "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
-   },
-   "inset": {
-    "img": "rds-dropper",
-    "alt": "A dropper applying Renew Dermal Solution to the forehead"
    }
   },
   "why": {
    "heading": "Why Renew Dermal Solution?",
-   "img": "rds-ff-lineup",
-   "alt": "FACTORFIVE skincare products",
+   "img": "rds-dropper",
+   "alt": "A dropper applying Renew Dermal Solution to the forehead",
    "imgSide": "right",
    "items": [
     {
@@ -474,11 +470,7 @@
      "t": "Results That Keep Building",
      "d": "Skin keeps improving through the week after your treatment, and a series builds on those results."
     }
-   ],
-   "inset": {
-    "img": "rds-factorfive",
-    "alt": "FACTORFIVE post-treatment serum at In Bloom Med Spa"
-   }
+   ]
   },
   "steps": {
    "heading": "The RDS Process",
