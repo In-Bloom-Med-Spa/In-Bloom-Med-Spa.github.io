@@ -444,18 +444,22 @@
     "Renew Dermal Solution (RDS) from FACTORFIVE is a two-step treatment that gives you the benefits of a professional peel without the flaking and downtime. The first step gently exfoliates and opens the way; the second calms the skin and restores it with proteins, peptides, and human stem cell factors.",
     "RDS is a great fit if you want to soften fine lines and wrinkles, fade dark spots, and improve scarring and texture, so your skin looks firmer, smoother, and brighter. Each treatment is $250."
    ],
-   "img": "rds-dropper",
-   "alt": "A dropper applying Renew Dermal Solution to a client's forehead at In Bloom Med Spa",
+   "img": "rds-jess",
+   "alt": "Jess Waldrop caring for a smiling client during a facial at In Bloom Med Spa",
    "imgSide": "left",
    "btn": {
     "label": "Book Online",
     "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
+   },
+   "inset": {
+    "img": "rds-dropper",
+    "alt": "A dropper applying Renew Dermal Solution to the forehead"
    }
   },
   "why": {
    "heading": "Why Renew Dermal Solution?",
-   "img": "rds-factorfive",
-   "alt": "FACTORFIVE post-treatment serum at In Bloom Med Spa",
+   "img": "rds-ff-lineup",
+   "alt": "FACTORFIVE skincare products",
    "imgSide": "right",
    "items": [
     {
@@ -470,7 +474,11 @@
      "t": "Results That Keep Building",
      "d": "Skin keeps improving through the week after your treatment, and a series builds on those results."
     }
-   ]
+   ],
+   "inset": {
+    "img": "rds-factorfive",
+    "alt": "FACTORFIVE post-treatment serum at In Bloom Med Spa"
+   }
   },
   "steps": {
    "heading": "The RDS Process",
