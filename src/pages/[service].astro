@@ -57,6 +57,20 @@ const schema = [
     </div>
   </section>
 
+  {s.benefits && (
+    <section class="section blush">
+      <div class="wrap">
+        <div class="center">
+          <span class="eyebrow">{s.benefits.eyebrow}</span>
+          <h2>{s.benefits.heading}</h2>
+          <span class="bar"></span>
+        </div>
+        <ul class="checks benefit-grid">{s.benefits.items.map((i) => <li>{i}</li>)}</ul>
+        {s.benefits.note && <p class="center benefit-note">{s.benefits.note}</p>}
+      </div>
+    </section>
+  )}
+
   {s.video && (
     <section class="section">
       <div class="wrap split flip video-split">

@@ -454,3 +454,5 @@ a[href^="tel:"] { white-space: nowrap; }
 .media.duo .duo-inset { position: absolute; left: 0; bottom: 0; width: 42%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); border: 6px solid #fff; box-shadow: var(--shadow); background: #fff; }
 .split.flip .media.duo .duo-inset { left: auto; right: 0; }
 @media (max-width: 760px) { .media.duo .duo-inset { border-width: 4px; } }
+.benefit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .4rem 2.4rem; max-width: 980px; margin: 2rem auto 0; }
+.benefit-note { max-width: 640px; margin: 1.4rem auto 0; color: var(--muted); }

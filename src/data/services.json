@@ -519,7 +519,7 @@
     },
     {
      "q": "How many treatments will I need?",
-     "a": "Some clients see a difference after one treatment, and many choose a series of treatments spaced about 7 to 10 days apart. We'll recommend a plan at your consultation."
+     "a": "Some clients see a difference after one treatment, and a series of 3 to 5 treatments spaced 7 to 10 days apart gives the best results. We'll recommend a plan at your consultation."
     },
     {
      "q": "What does Renew Dermal Solution cost?",
@@ -535,7 +535,23 @@
     "url": "https://book.squareup.com/appointments/5fkgz5i43k8uia/location/A4MX4PPRN71DQ/services"
    }
   },
-  "interest": "Chemical Peel"
+  "interest": "Chemical Peel",
+  "benefits": {
+   "eyebrow": "Benefits",
+   "heading": "What RDS Does for Your Skin",
+   "items": [
+    "Softens the look of fine lines and wrinkles",
+    "Minimizes the look of enlarged pores",
+    "Fades dark spots and evens out skin tone",
+    "Smooths rough, uneven texture",
+    "Leaves skin with a fresh, luminous \"glass skin\" glow",
+    "Little to no peeling (some people see mild flaking)",
+    "Minimal downtime, so most clients go right back to their day",
+    "Made for all skin types, including sensitive skin",
+    "Can be done any time of year"
+   ],
+   "note": "Best results come from a series of 3 to 5 treatments, spaced 7 to 10 days apart. We'll make sure RDS is the right fit for your skin at your consultation."
+  }
  },
  {
   "slug": "dermaplaning",
