@@ -457,11 +457,3 @@ a[href^="tel:"] { white-space: nowrap; }
 .benefit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: .4rem 2.4rem; max-width: 980px; margin: 2rem auto 0; }
 .benefit-note { max-width: 640px; margin: 1.4rem auto 0; color: var(--muted); }
 
-/* Christmas banner (auto-hides after Dec 26, 2026) */
-.holiday-banner[hidden] { display: none !important; }
-.ny-banner { background: #1f1f1f; color: #fbf6f1; text-align: center; padding: .6rem 1rem; font-size: .95rem; line-height: 1.4; display: flex; justify-content: center; align-items: center; gap: .75rem; }
-.ny-banner strong { font-weight: 600; letter-spacing: .02em; }
-.xmas-banner { background: #2f4a3a; color: #fbf6f1; text-align: center; padding: .6rem 1rem; font-size: .95rem; line-height: 1.4; display: flex; justify-content: center; align-items: center; gap: .75rem; }
-.xmas-banner strong { font-weight: 600; letter-spacing: .02em; }
-.xmas-star { color: #d9b26f; font-size: 1rem; }
-@media (max-width: 700px) { .xmas-banner, .ny-banner { font-size: .85rem; } .xmas-sub { display: block; } .xmas-star { display: none; } }
