@@ -70,6 +70,12 @@ const business = {
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
   </head>
   <body>
+    <div class="xmas-banner" id="xmas-banner" role="note">
+      <span class="xmas-star" aria-hidden="true">&#10022;</span>
+      <span><strong>Merry Christmas from all of us at In Bloom!</strong> <span class="xmas-sub">Celebrating the birth of our Savior and wishing you peace, joy and rest this season.</span></span>
+      <span class="xmas-star" aria-hidden="true">&#10022;</span>
+    </div>
+    <script is:inline>(function(){var d=new Date();if(d>new Date(2026,11,27)){var b=document.getElementById("xmas-banner");if(b)b.remove();}})();</script>
     <Header bookButton={bookButton} />
     {hero && <Hero {...hero} />}
     <main id="main"><slot /></main>
